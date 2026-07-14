@@ -4,11 +4,7 @@ Causalpilot is a portfolio project for a production-aware agentic causal analyti
 
 The project is intentionally dependency-light so reviewers can inspect the full workflow quickly. The main runtime is LLM-first, but not LLM-only: OpenAI-backed formulation and strategy-planning agents generate structured artifacts, while local schema validation, causal guardrails, diagnostics, and estimators decide what the system is allowed to claim.
 
-## Resume-Ready Summary
 
-- Built **Causalpilot**, an AI-assisted causal analytics agent that turns ambiguous business questions into structured causal study plans with auditable reliability gates.
-- Implemented an agentic workflow with schema-constrained LLM calls, deterministic routing, warehouse discovery, ABT construction, diagnostics, and stakeholder reporting.
-- Supported multiple causal designs including experiments, DiD, matching, regression adjustment, synthetic control, and CausalImpact-style time-series analysis.
 
 ## Why This Project Exists
 
