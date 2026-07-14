@@ -1,0 +1,3056 @@
+{
+  "question": {
+    "raw_question": "Did the regional loyalty discount rollout increase weekly repeat purchase rate in the treated region?",
+    "treatment": "discount campaign exposure",
+    "outcome": "repeat_purchase_rate",
+    "unit": "analysis unit unknown",
+    "population": "eligible users or customers",
+    "decision": "decide whether to continue, revise, or stop",
+    "estimand": "ATT for treated aggregate unit"
+  },
+  "data_discovery": {
+    "row_count": 360,
+    "fields": [
+      "region_id",
+      "week",
+      "treated_region",
+      "post_period",
+      "repeat_purchase_rate",
+      "regional_ad_spend"
+    ],
+    "missingness": {
+      "region_id": 0.0,
+      "week": 0.0,
+      "treated_region": 0.0,
+      "post_period": 0.0,
+      "repeat_purchase_rate": 0.0,
+      "regional_ad_spend": 0.0
+    },
+    "candidate_treatment_fields": [
+      "treated_region"
+    ],
+    "candidate_outcome_fields": [
+      "repeat_purchase_rate"
+    ],
+    "candidate_time_fields": [
+      "week"
+    ],
+    "notes": [
+      "Detected fields: region_id, week, treated_region, post_period, repeat_purchase_rate, regional_ad_spend.",
+      "No missingness found in demo data."
+    ]
+  },
+  "abt": {
+    "rows": [
+      {
+        "region_id": "north",
+        "week": 1,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2317,
+        "regional_ad_spend": 8065.14
+      },
+      {
+        "region_id": "south",
+        "week": 1,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2517,
+        "regional_ad_spend": 8383.4
+      },
+      {
+        "region_id": "east",
+        "week": 1,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2555,
+        "regional_ad_spend": 8908.08
+      },
+      {
+        "region_id": "west",
+        "week": 1,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.259,
+        "regional_ad_spend": 9593.41
+      },
+      {
+        "region_id": "central",
+        "week": 1,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2901,
+        "regional_ad_spend": 9851.59
+      },
+      {
+        "region_id": "coastal",
+        "week": 1,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2978,
+        "regional_ad_spend": 10303.18
+      },
+      {
+        "region_id": "north",
+        "week": 2,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.249,
+        "regional_ad_spend": 8238.58
+      },
+      {
+        "region_id": "south",
+        "week": 2,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2507,
+        "regional_ad_spend": 8509.27
+      },
+      {
+        "region_id": "east",
+        "week": 2,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2668,
+        "regional_ad_spend": 8823.87
+      },
+      {
+        "region_id": "west",
+        "week": 2,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2827,
+        "regional_ad_spend": 9627.25
+      },
+      {
+        "region_id": "central",
+        "week": 2,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2827,
+        "regional_ad_spend": 10033.76
+      },
+      {
+        "region_id": "coastal",
+        "week": 2,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2999,
+        "regional_ad_spend": 10189.3
+      },
+      {
+        "region_id": "north",
+        "week": 3,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2473,
+        "regional_ad_spend": 8210.54
+      },
+      {
+        "region_id": "south",
+        "week": 3,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2574,
+        "regional_ad_spend": 8749.48
+      },
+      {
+        "region_id": "east",
+        "week": 3,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2647,
+        "regional_ad_spend": 9346.81
+      },
+      {
+        "region_id": "west",
+        "week": 3,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2757,
+        "regional_ad_spend": 9527.08
+      },
+      {
+        "region_id": "central",
+        "week": 3,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.298,
+        "regional_ad_spend": 9694.23
+      },
+      {
+        "region_id": "coastal",
+        "week": 3,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3059,
+        "regional_ad_spend": 10200.85
+      },
+      {
+        "region_id": "north",
+        "week": 4,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2472,
+        "regional_ad_spend": 8246.01
+      },
+      {
+        "region_id": "south",
+        "week": 4,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2783,
+        "regional_ad_spend": 9154.97
+      },
+      {
+        "region_id": "east",
+        "week": 4,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2766,
+        "regional_ad_spend": 9361.09
+      },
+      {
+        "region_id": "west",
+        "week": 4,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.294,
+        "regional_ad_spend": 9827.68
+      },
+      {
+        "region_id": "central",
+        "week": 4,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3083,
+        "regional_ad_spend": 10164.93
+      },
+      {
+        "region_id": "coastal",
+        "week": 4,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3073,
+        "regional_ad_spend": 10628.46
+      },
+      {
+        "region_id": "north",
+        "week": 5,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2452,
+        "regional_ad_spend": 8697.53
+      },
+      {
+        "region_id": "south",
+        "week": 5,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2681,
+        "regional_ad_spend": 8851.78
+      },
+      {
+        "region_id": "east",
+        "week": 5,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2896,
+        "regional_ad_spend": 9180.69
+      },
+      {
+        "region_id": "west",
+        "week": 5,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3045,
+        "regional_ad_spend": 9733.6
+      },
+      {
+        "region_id": "central",
+        "week": 5,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.311,
+        "regional_ad_spend": 10170.95
+      },
+      {
+        "region_id": "coastal",
+        "week": 5,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3161,
+        "regional_ad_spend": 11127.17
+      },
+      {
+        "region_id": "north",
+        "week": 6,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2754,
+        "regional_ad_spend": 8782.18
+      },
+      {
+        "region_id": "south",
+        "week": 6,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2767,
+        "regional_ad_spend": 9062.31
+      },
+      {
+        "region_id": "east",
+        "week": 6,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2937,
+        "regional_ad_spend": 9881.36
+      },
+      {
+        "region_id": "west",
+        "week": 6,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3097,
+        "regional_ad_spend": 9818.89
+      },
+      {
+        "region_id": "central",
+        "week": 6,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3083,
+        "regional_ad_spend": 9986.54
+      },
+      {
+        "region_id": "coastal",
+        "week": 6,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3217,
+        "regional_ad_spend": 10742.78
+      },
+      {
+        "region_id": "north",
+        "week": 7,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2551,
+        "regional_ad_spend": 8542.25
+      },
+      {
+        "region_id": "south",
+        "week": 7,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2825,
+        "regional_ad_spend": 9164.15
+      },
+      {
+        "region_id": "east",
+        "week": 7,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2914,
+        "regional_ad_spend": 9646.5
+      },
+      {
+        "region_id": "west",
+        "week": 7,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2956,
+        "regional_ad_spend": 10085.53
+      },
+      {
+        "region_id": "central",
+        "week": 7,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3155,
+        "regional_ad_spend": 10462.64
+      },
+      {
+        "region_id": "coastal",
+        "week": 7,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3206,
+        "regional_ad_spend": 10840.08
+      },
+      {
+        "region_id": "north",
+        "week": 8,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2669,
+        "regional_ad_spend": 9038.27
+      },
+      {
+        "region_id": "south",
+        "week": 8,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2864,
+        "regional_ad_spend": 9433.51
+      },
+      {
+        "region_id": "east",
+        "week": 8,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2909,
+        "regional_ad_spend": 9659.63
+      },
+      {
+        "region_id": "west",
+        "week": 8,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.292,
+        "regional_ad_spend": 9855.03
+      },
+      {
+        "region_id": "central",
+        "week": 8,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3124,
+        "regional_ad_spend": 10739.99
+      },
+      {
+        "region_id": "coastal",
+        "week": 8,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3317,
+        "regional_ad_spend": 10730.26
+      },
+      {
+        "region_id": "north",
+        "week": 9,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2558,
+        "regional_ad_spend": 8834.78
+      },
+      {
+        "region_id": "south",
+        "week": 9,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2709,
+        "regional_ad_spend": 9403.0
+      },
+      {
+        "region_id": "east",
+        "week": 9,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2834,
+        "regional_ad_spend": 9558.51
+      },
+      {
+        "region_id": "west",
+        "week": 9,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3045,
+        "regional_ad_spend": 10340.23
+      },
+      {
+        "region_id": "central",
+        "week": 9,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3081,
+        "regional_ad_spend": 11081.06
+      },
+      {
+        "region_id": "coastal",
+        "week": 9,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3214,
+        "regional_ad_spend": 11370.78
+      },
+      {
+        "region_id": "north",
+        "week": 10,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2566,
+        "regional_ad_spend": 9277.6
+      },
+      {
+        "region_id": "south",
+        "week": 10,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2612,
+        "regional_ad_spend": 9600.1
+      },
+      {
+        "region_id": "east",
+        "week": 10,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2827,
+        "regional_ad_spend": 9833.51
+      },
+      {
+        "region_id": "west",
+        "week": 10,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3012,
+        "regional_ad_spend": 10548.97
+      },
+      {
+        "region_id": "central",
+        "week": 10,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3015,
+        "regional_ad_spend": 10852.48
+      },
+      {
+        "region_id": "coastal",
+        "week": 10,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3273,
+        "regional_ad_spend": 11198.38
+      },
+      {
+        "region_id": "north",
+        "week": 11,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2719,
+        "regional_ad_spend": 9158.4
+      },
+      {
+        "region_id": "south",
+        "week": 11,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2677,
+        "regional_ad_spend": 9769.75
+      },
+      {
+        "region_id": "east",
+        "week": 11,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.285,
+        "regional_ad_spend": 10568.69
+      },
+      {
+        "region_id": "west",
+        "week": 11,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2996,
+        "regional_ad_spend": 10776.49
+      },
+      {
+        "region_id": "central",
+        "week": 11,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3055,
+        "regional_ad_spend": 10821.06
+      },
+      {
+        "region_id": "coastal",
+        "week": 11,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.328,
+        "regional_ad_spend": 11375.83
+      },
+      {
+        "region_id": "north",
+        "week": 12,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.264,
+        "regional_ad_spend": 9522.38
+      },
+      {
+        "region_id": "south",
+        "week": 12,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2754,
+        "regional_ad_spend": 9800.14
+      },
+      {
+        "region_id": "east",
+        "week": 12,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2797,
+        "regional_ad_spend": 10327.66
+      },
+      {
+        "region_id": "west",
+        "week": 12,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2911,
+        "regional_ad_spend": 10806.47
+      },
+      {
+        "region_id": "central",
+        "week": 12,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3117,
+        "regional_ad_spend": 11249.02
+      },
+      {
+        "region_id": "coastal",
+        "week": 12,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3092,
+        "regional_ad_spend": 11249.21
+      },
+      {
+        "region_id": "north",
+        "week": 13,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2574,
+        "regional_ad_spend": 9654.68
+      },
+      {
+        "region_id": "south",
+        "week": 13,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2665,
+        "regional_ad_spend": 9947.93
+      },
+      {
+        "region_id": "east",
+        "week": 13,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2703,
+        "regional_ad_spend": 10629.37
+      },
+      {
+        "region_id": "west",
+        "week": 13,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2904,
+        "regional_ad_spend": 10899.77
+      },
+      {
+        "region_id": "central",
+        "week": 13,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2989,
+        "regional_ad_spend": 11044.21
+      },
+      {
+        "region_id": "coastal",
+        "week": 13,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3108,
+        "regional_ad_spend": 11730.93
+      },
+      {
+        "region_id": "north",
+        "week": 14,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2483,
+        "regional_ad_spend": 9959.78
+      },
+      {
+        "region_id": "south",
+        "week": 14,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.262,
+        "regional_ad_spend": 9743.15
+      },
+      {
+        "region_id": "east",
+        "week": 14,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2773,
+        "regional_ad_spend": 10470.46
+      },
+      {
+        "region_id": "west",
+        "week": 14,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2862,
+        "regional_ad_spend": 11466.37
+      },
+      {
+        "region_id": "central",
+        "week": 14,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.302,
+        "regional_ad_spend": 10957.18
+      },
+      {
+        "region_id": "coastal",
+        "week": 14,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3115,
+        "regional_ad_spend": 11783.24
+      },
+      {
+        "region_id": "north",
+        "week": 15,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2466,
+        "regional_ad_spend": 10217.38
+      },
+      {
+        "region_id": "south",
+        "week": 15,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2606,
+        "regional_ad_spend": 10008.75
+      },
+      {
+        "region_id": "east",
+        "week": 15,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2673,
+        "regional_ad_spend": 10326.17
+      },
+      {
+        "region_id": "west",
+        "week": 15,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2839,
+        "regional_ad_spend": 11092.37
+      },
+      {
+        "region_id": "central",
+        "week": 15,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3001,
+        "regional_ad_spend": 11109.1
+      },
+      {
+        "region_id": "coastal",
+        "week": 15,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.312,
+        "regional_ad_spend": 11491.47
+      },
+      {
+        "region_id": "north",
+        "week": 16,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2411,
+        "regional_ad_spend": 10138.17
+      },
+      {
+        "region_id": "south",
+        "week": 16,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2502,
+        "regional_ad_spend": 10641.16
+      },
+      {
+        "region_id": "east",
+        "week": 16,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2775,
+        "regional_ad_spend": 10936.89
+      },
+      {
+        "region_id": "west",
+        "week": 16,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2754,
+        "regional_ad_spend": 11480.48
+      },
+      {
+        "region_id": "central",
+        "week": 16,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2961,
+        "regional_ad_spend": 11402.99
+      },
+      {
+        "region_id": "coastal",
+        "week": 16,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3112,
+        "regional_ad_spend": 11934.31
+      },
+      {
+        "region_id": "north",
+        "week": 17,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2561,
+        "regional_ad_spend": 9957.6
+      },
+      {
+        "region_id": "south",
+        "week": 17,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.257,
+        "regional_ad_spend": 10308.1
+      },
+      {
+        "region_id": "east",
+        "week": 17,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2716,
+        "regional_ad_spend": 11051.01
+      },
+      {
+        "region_id": "west",
+        "week": 17,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.274,
+        "regional_ad_spend": 11183.51
+      },
+      {
+        "region_id": "central",
+        "week": 17,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3048,
+        "regional_ad_spend": 11781.52
+      },
+      {
+        "region_id": "coastal",
+        "week": 17,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3064,
+        "regional_ad_spend": 12356.35
+      },
+      {
+        "region_id": "north",
+        "week": 18,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2444,
+        "regional_ad_spend": 10312.94
+      },
+      {
+        "region_id": "south",
+        "week": 18,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2613,
+        "regional_ad_spend": 10458.5
+      },
+      {
+        "region_id": "east",
+        "week": 18,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2582,
+        "regional_ad_spend": 10950.09
+      },
+      {
+        "region_id": "west",
+        "week": 18,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2869,
+        "regional_ad_spend": 11079.1
+      },
+      {
+        "region_id": "central",
+        "week": 18,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2948,
+        "regional_ad_spend": 12040.73
+      },
+      {
+        "region_id": "coastal",
+        "week": 18,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3014,
+        "regional_ad_spend": 12188.33
+      },
+      {
+        "region_id": "north",
+        "week": 19,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2493,
+        "regional_ad_spend": 9983.07
+      },
+      {
+        "region_id": "south",
+        "week": 19,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.265,
+        "regional_ad_spend": 10549.77
+      },
+      {
+        "region_id": "east",
+        "week": 19,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.275,
+        "regional_ad_spend": 11204.95
+      },
+      {
+        "region_id": "west",
+        "week": 19,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2834,
+        "regional_ad_spend": 11169.14
+      },
+      {
+        "region_id": "central",
+        "week": 19,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2923,
+        "regional_ad_spend": 11722.72
+      },
+      {
+        "region_id": "coastal",
+        "week": 19,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.306,
+        "regional_ad_spend": 12244.26
+      },
+      {
+        "region_id": "north",
+        "week": 20,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.26,
+        "regional_ad_spend": 10595.21
+      },
+      {
+        "region_id": "south",
+        "week": 20,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2692,
+        "regional_ad_spend": 10979.73
+      },
+      {
+        "region_id": "east",
+        "week": 20,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2737,
+        "regional_ad_spend": 11316.93
+      },
+      {
+        "region_id": "west",
+        "week": 20,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2895,
+        "regional_ad_spend": 11194.92
+      },
+      {
+        "region_id": "central",
+        "week": 20,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2974,
+        "regional_ad_spend": 12104.73
+      },
+      {
+        "region_id": "coastal",
+        "week": 20,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.308,
+        "regional_ad_spend": 12423.74
+      },
+      {
+        "region_id": "north",
+        "week": 21,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2561,
+        "regional_ad_spend": 10509.17
+      },
+      {
+        "region_id": "south",
+        "week": 21,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2632,
+        "regional_ad_spend": 10913.11
+      },
+      {
+        "region_id": "east",
+        "week": 21,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2992,
+        "regional_ad_spend": 11330.04
+      },
+      {
+        "region_id": "west",
+        "week": 21,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2868,
+        "regional_ad_spend": 11436.73
+      },
+      {
+        "region_id": "central",
+        "week": 21,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3041,
+        "regional_ad_spend": 11771.07
+      },
+      {
+        "region_id": "coastal",
+        "week": 21,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.308,
+        "regional_ad_spend": 12333.25
+      },
+      {
+        "region_id": "north",
+        "week": 22,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2588,
+        "regional_ad_spend": 10725.45
+      },
+      {
+        "region_id": "south",
+        "week": 22,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2704,
+        "regional_ad_spend": 10717.64
+      },
+      {
+        "region_id": "east",
+        "week": 22,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2832,
+        "regional_ad_spend": 11152.25
+      },
+      {
+        "region_id": "west",
+        "week": 22,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3034,
+        "regional_ad_spend": 11986.03
+      },
+      {
+        "region_id": "central",
+        "week": 22,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3183,
+        "regional_ad_spend": 12447.84
+      },
+      {
+        "region_id": "coastal",
+        "week": 22,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3246,
+        "regional_ad_spend": 12648.8
+      },
+      {
+        "region_id": "north",
+        "week": 23,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.254,
+        "regional_ad_spend": 10675.37
+      },
+      {
+        "region_id": "south",
+        "week": 23,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2761,
+        "regional_ad_spend": 11071.53
+      },
+      {
+        "region_id": "east",
+        "week": 23,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2892,
+        "regional_ad_spend": 11425.18
+      },
+      {
+        "region_id": "west",
+        "week": 23,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2989,
+        "regional_ad_spend": 12122.42
+      },
+      {
+        "region_id": "central",
+        "week": 23,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3151,
+        "regional_ad_spend": 12229.33
+      },
+      {
+        "region_id": "coastal",
+        "week": 23,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3237,
+        "regional_ad_spend": 12905.71
+      },
+      {
+        "region_id": "north",
+        "week": 24,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2726,
+        "regional_ad_spend": 11019.16
+      },
+      {
+        "region_id": "south",
+        "week": 24,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2816,
+        "regional_ad_spend": 11363.66
+      },
+      {
+        "region_id": "east",
+        "week": 24,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2963,
+        "regional_ad_spend": 11780.78
+      },
+      {
+        "region_id": "west",
+        "week": 24,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3003,
+        "regional_ad_spend": 11929.24
+      },
+      {
+        "region_id": "central",
+        "week": 24,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.321,
+        "regional_ad_spend": 12696.89
+      },
+      {
+        "region_id": "coastal",
+        "week": 24,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3191,
+        "regional_ad_spend": 12553.52
+      },
+      {
+        "region_id": "north",
+        "week": 25,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2822,
+        "regional_ad_spend": 10979.46
+      },
+      {
+        "region_id": "south",
+        "week": 25,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3016,
+        "regional_ad_spend": 11277.12
+      },
+      {
+        "region_id": "east",
+        "week": 25,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.304,
+        "regional_ad_spend": 11931.43
+      },
+      {
+        "region_id": "west",
+        "week": 25,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3104,
+        "regional_ad_spend": 12198.39
+      },
+      {
+        "region_id": "central",
+        "week": 25,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.325,
+        "regional_ad_spend": 12789.33
+      },
+      {
+        "region_id": "coastal",
+        "week": 25,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3321,
+        "regional_ad_spend": 12935.46
+      },
+      {
+        "region_id": "north",
+        "week": 26,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2925,
+        "regional_ad_spend": 11166.64
+      },
+      {
+        "region_id": "south",
+        "week": 26,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3006,
+        "regional_ad_spend": 11958.37
+      },
+      {
+        "region_id": "east",
+        "week": 26,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3123,
+        "regional_ad_spend": 12003.24
+      },
+      {
+        "region_id": "west",
+        "week": 26,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3195,
+        "regional_ad_spend": 12440.29
+      },
+      {
+        "region_id": "central",
+        "week": 26,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3351,
+        "regional_ad_spend": 12669.4
+      },
+      {
+        "region_id": "coastal",
+        "week": 26,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3537,
+        "regional_ad_spend": 13003.27
+      },
+      {
+        "region_id": "north",
+        "week": 27,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2927,
+        "regional_ad_spend": 11085.8
+      },
+      {
+        "region_id": "south",
+        "week": 27,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3008,
+        "regional_ad_spend": 11626.08
+      },
+      {
+        "region_id": "east",
+        "week": 27,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3175,
+        "regional_ad_spend": 11790.89
+      },
+      {
+        "region_id": "west",
+        "week": 27,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3287,
+        "regional_ad_spend": 12612.42
+      },
+      {
+        "region_id": "central",
+        "week": 27,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3435,
+        "regional_ad_spend": 12848.93
+      },
+      {
+        "region_id": "coastal",
+        "week": 27,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3334,
+        "regional_ad_spend": 12823.07
+      },
+      {
+        "region_id": "north",
+        "week": 28,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3035,
+        "regional_ad_spend": 11255.14
+      },
+      {
+        "region_id": "south",
+        "week": 28,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3062,
+        "regional_ad_spend": 11997.22
+      },
+      {
+        "region_id": "east",
+        "week": 28,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3125,
+        "regional_ad_spend": 12187.73
+      },
+      {
+        "region_id": "west",
+        "week": 28,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3369,
+        "regional_ad_spend": 12746.89
+      },
+      {
+        "region_id": "central",
+        "week": 28,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3517,
+        "regional_ad_spend": 12900.79
+      },
+      {
+        "region_id": "coastal",
+        "week": 28,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3566,
+        "regional_ad_spend": 13159.59
+      },
+      {
+        "region_id": "north",
+        "week": 29,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2931,
+        "regional_ad_spend": 11487.65
+      },
+      {
+        "region_id": "south",
+        "week": 29,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3241,
+        "regional_ad_spend": 11834.04
+      },
+      {
+        "region_id": "east",
+        "week": 29,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3332,
+        "regional_ad_spend": 12271.98
+      },
+      {
+        "region_id": "west",
+        "week": 29,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.338,
+        "regional_ad_spend": 12845.66
+      },
+      {
+        "region_id": "central",
+        "week": 29,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.343,
+        "regional_ad_spend": 13578.62
+      },
+      {
+        "region_id": "coastal",
+        "week": 29,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3712,
+        "regional_ad_spend": 13799.8
+      },
+      {
+        "region_id": "north",
+        "week": 30,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.307,
+        "regional_ad_spend": 11331.28
+      },
+      {
+        "region_id": "south",
+        "week": 30,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3091,
+        "regional_ad_spend": 12030.92
+      },
+      {
+        "region_id": "east",
+        "week": 30,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3465,
+        "regional_ad_spend": 12476.68
+      },
+      {
+        "region_id": "west",
+        "week": 30,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3418,
+        "regional_ad_spend": 12908.22
+      },
+      {
+        "region_id": "central",
+        "week": 30,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3674,
+        "regional_ad_spend": 13200.08
+      },
+      {
+        "region_id": "coastal",
+        "week": 30,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3799,
+        "regional_ad_spend": 13664.03
+      },
+      {
+        "region_id": "north",
+        "week": 31,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.314,
+        "regional_ad_spend": 12265.07
+      },
+      {
+        "region_id": "south",
+        "week": 31,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3105,
+        "regional_ad_spend": 11740.22
+      },
+      {
+        "region_id": "east",
+        "week": 31,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3411,
+        "regional_ad_spend": 12574.65
+      },
+      {
+        "region_id": "west",
+        "week": 31,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3496,
+        "regional_ad_spend": 12919.64
+      },
+      {
+        "region_id": "central",
+        "week": 31,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.358,
+        "regional_ad_spend": 13497.68
+      },
+      {
+        "region_id": "coastal",
+        "week": 31,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.363,
+        "regional_ad_spend": 13759.95
+      },
+      {
+        "region_id": "north",
+        "week": 32,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3095,
+        "regional_ad_spend": 11968.49
+      },
+      {
+        "region_id": "south",
+        "week": 32,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3229,
+        "regional_ad_spend": 12408.19
+      },
+      {
+        "region_id": "east",
+        "week": 32,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3331,
+        "regional_ad_spend": 12252.49
+      },
+      {
+        "region_id": "west",
+        "week": 32,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3452,
+        "regional_ad_spend": 12989.9
+      },
+      {
+        "region_id": "central",
+        "week": 32,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3666,
+        "regional_ad_spend": 13406.45
+      },
+      {
+        "region_id": "coastal",
+        "week": 32,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3706,
+        "regional_ad_spend": 13528.96
+      },
+      {
+        "region_id": "north",
+        "week": 33,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3097,
+        "regional_ad_spend": 11951.46
+      },
+      {
+        "region_id": "south",
+        "week": 33,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.322,
+        "regional_ad_spend": 12645.69
+      },
+      {
+        "region_id": "east",
+        "week": 33,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3516,
+        "regional_ad_spend": 12667.48
+      },
+      {
+        "region_id": "west",
+        "week": 33,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3424,
+        "regional_ad_spend": 13248.92
+      },
+      {
+        "region_id": "central",
+        "week": 33,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3579,
+        "regional_ad_spend": 13595.0
+      },
+      {
+        "region_id": "coastal",
+        "week": 33,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.379,
+        "regional_ad_spend": 13728.14
+      },
+      {
+        "region_id": "north",
+        "week": 34,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3124,
+        "regional_ad_spend": 12176.71
+      },
+      {
+        "region_id": "south",
+        "week": 34,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3255,
+        "regional_ad_spend": 12442.47
+      },
+      {
+        "region_id": "east",
+        "week": 34,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3383,
+        "regional_ad_spend": 12818.94
+      },
+      {
+        "region_id": "west",
+        "week": 34,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3516,
+        "regional_ad_spend": 13230.21
+      },
+      {
+        "region_id": "central",
+        "week": 34,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3745,
+        "regional_ad_spend": 13799.43
+      },
+      {
+        "region_id": "coastal",
+        "week": 34,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3705,
+        "regional_ad_spend": 13889.4
+      },
+      {
+        "region_id": "north",
+        "week": 35,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3129,
+        "regional_ad_spend": 12520.53
+      },
+      {
+        "region_id": "south",
+        "week": 35,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3323,
+        "regional_ad_spend": 12975.03
+      },
+      {
+        "region_id": "east",
+        "week": 35,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3381,
+        "regional_ad_spend": 12661.66
+      },
+      {
+        "region_id": "west",
+        "week": 35,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3643,
+        "regional_ad_spend": 13343.82
+      },
+      {
+        "region_id": "central",
+        "week": 35,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3613,
+        "regional_ad_spend": 13777.09
+      },
+      {
+        "region_id": "coastal",
+        "week": 35,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3707,
+        "regional_ad_spend": 14281.68
+      },
+      {
+        "region_id": "north",
+        "week": 36,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2999,
+        "regional_ad_spend": 12505.62
+      },
+      {
+        "region_id": "south",
+        "week": 36,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3258,
+        "regional_ad_spend": 12490.41
+      },
+      {
+        "region_id": "east",
+        "week": 36,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3333,
+        "regional_ad_spend": 13182.36
+      },
+      {
+        "region_id": "west",
+        "week": 36,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3436,
+        "regional_ad_spend": 13370.28
+      },
+      {
+        "region_id": "central",
+        "week": 36,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3568,
+        "regional_ad_spend": 13946.39
+      },
+      {
+        "region_id": "coastal",
+        "week": 36,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3718,
+        "regional_ad_spend": 14218.36
+      },
+      {
+        "region_id": "north",
+        "week": 37,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3097,
+        "regional_ad_spend": 12647.86
+      },
+      {
+        "region_id": "south",
+        "week": 37,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3236,
+        "regional_ad_spend": 12982.32
+      },
+      {
+        "region_id": "east",
+        "week": 37,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3373,
+        "regional_ad_spend": 13094.98
+      },
+      {
+        "region_id": "west",
+        "week": 37,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3506,
+        "regional_ad_spend": 13659.12
+      },
+      {
+        "region_id": "central",
+        "week": 37,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.352,
+        "regional_ad_spend": 13617.51
+      },
+      {
+        "region_id": "coastal",
+        "week": 37,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3582,
+        "regional_ad_spend": 13918.42
+      },
+      {
+        "region_id": "north",
+        "week": 38,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3046,
+        "regional_ad_spend": 12303.18
+      },
+      {
+        "region_id": "south",
+        "week": 38,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3187,
+        "regional_ad_spend": 12488.25
+      },
+      {
+        "region_id": "east",
+        "week": 38,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3316,
+        "regional_ad_spend": 13281.81
+      },
+      {
+        "region_id": "west",
+        "week": 38,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3471,
+        "regional_ad_spend": 13642.45
+      },
+      {
+        "region_id": "central",
+        "week": 38,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3528,
+        "regional_ad_spend": 13852.31
+      },
+      {
+        "region_id": "coastal",
+        "week": 38,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3687,
+        "regional_ad_spend": 14764.46
+      },
+      {
+        "region_id": "north",
+        "week": 39,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3087,
+        "regional_ad_spend": 12715.87
+      },
+      {
+        "region_id": "south",
+        "week": 39,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3141,
+        "regional_ad_spend": 13147.8
+      },
+      {
+        "region_id": "east",
+        "week": 39,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3184,
+        "regional_ad_spend": 13418.9
+      },
+      {
+        "region_id": "west",
+        "week": 39,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3459,
+        "regional_ad_spend": 13980.99
+      },
+      {
+        "region_id": "central",
+        "week": 39,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.357,
+        "regional_ad_spend": 14209.15
+      },
+      {
+        "region_id": "coastal",
+        "week": 39,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3585,
+        "regional_ad_spend": 14886.74
+      },
+      {
+        "region_id": "north",
+        "week": 40,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2941,
+        "regional_ad_spend": 12981.48
+      },
+      {
+        "region_id": "south",
+        "week": 40,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3108,
+        "regional_ad_spend": 12866.4
+      },
+      {
+        "region_id": "east",
+        "week": 40,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3227,
+        "regional_ad_spend": 14119.37
+      },
+      {
+        "region_id": "west",
+        "week": 40,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3414,
+        "regional_ad_spend": 13979.43
+      },
+      {
+        "region_id": "central",
+        "week": 40,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3423,
+        "regional_ad_spend": 14474.86
+      },
+      {
+        "region_id": "coastal",
+        "week": 40,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3681,
+        "regional_ad_spend": 14861.47
+      },
+      {
+        "region_id": "north",
+        "week": 41,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2957,
+        "regional_ad_spend": 12720.06
+      },
+      {
+        "region_id": "south",
+        "week": 41,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3082,
+        "regional_ad_spend": 13601.18
+      },
+      {
+        "region_id": "east",
+        "week": 41,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.328,
+        "regional_ad_spend": 13772.35
+      },
+      {
+        "region_id": "west",
+        "week": 41,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3328,
+        "regional_ad_spend": 14252.65
+      },
+      {
+        "region_id": "central",
+        "week": 41,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3488,
+        "regional_ad_spend": 14126.16
+      },
+      {
+        "region_id": "coastal",
+        "week": 41,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.352,
+        "regional_ad_spend": 15210.02
+      },
+      {
+        "region_id": "north",
+        "week": 42,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3038,
+        "regional_ad_spend": 13360.17
+      },
+      {
+        "region_id": "south",
+        "week": 42,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2973,
+        "regional_ad_spend": 13249.01
+      },
+      {
+        "region_id": "east",
+        "week": 42,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3266,
+        "regional_ad_spend": 13775.46
+      },
+      {
+        "region_id": "west",
+        "week": 42,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3214,
+        "regional_ad_spend": 14061.39
+      },
+      {
+        "region_id": "central",
+        "week": 42,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3363,
+        "regional_ad_spend": 14451.66
+      },
+      {
+        "region_id": "coastal",
+        "week": 42,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3539,
+        "regional_ad_spend": 15207.69
+      },
+      {
+        "region_id": "north",
+        "week": 43,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.2923,
+        "regional_ad_spend": 13243.62
+      },
+      {
+        "region_id": "south",
+        "week": 43,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3143,
+        "regional_ad_spend": 13633.51
+      },
+      {
+        "region_id": "east",
+        "week": 43,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3295,
+        "regional_ad_spend": 14103.63
+      },
+      {
+        "region_id": "west",
+        "week": 43,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3408,
+        "regional_ad_spend": 14375.53
+      },
+      {
+        "region_id": "central",
+        "week": 43,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3487,
+        "regional_ad_spend": 14866.7
+      },
+      {
+        "region_id": "coastal",
+        "week": 43,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3516,
+        "regional_ad_spend": 14986.62
+      },
+      {
+        "region_id": "north",
+        "week": 44,
+        "treated_region": 1,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3012,
+        "regional_ad_spend": 13160.86
+      },
+      {
+        "region_id": "south",
+        "week": 44,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3173,
+        "regional_ad_spend": 13814.42
+      },
+      {
+        "region_id": "east",
+        "week": 44,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3197,
+        "regional_ad_spend": 14046.72
+      },
+      {
+        "region_id": "west",
+        "week": 44,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.335,
+        "regional_ad_spend": 14666.76
+      },
+      {
+        "region_id": "central",
+        "week": 44,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3411,
+        "regional_ad_spend": 14781.65
+      },
+      {
+        "region_id": "coastal",
+        "week": 44,
+        "treated_region": 0,
+        "post_period": 0,
+        "repeat_purchase_rate": 0.3607,
+        "regional_ad_spend": 15568.59
+      },
+      {
+        "region_id": "north",
+        "week": 45,
+        "treated_region": 1,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3493,
+        "regional_ad_spend": 13195.94
+      },
+      {
+        "region_id": "south",
+        "week": 45,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3122,
+        "regional_ad_spend": 13644.89
+      },
+      {
+        "region_id": "east",
+        "week": 45,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3207,
+        "regional_ad_spend": 14295.58
+      },
+      {
+        "region_id": "west",
+        "week": 45,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3362,
+        "regional_ad_spend": 14539.01
+      },
+      {
+        "region_id": "central",
+        "week": 45,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3452,
+        "regional_ad_spend": 15005.14
+      },
+      {
+        "region_id": "coastal",
+        "week": 45,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3609,
+        "regional_ad_spend": 15596.17
+      },
+      {
+        "region_id": "north",
+        "week": 46,
+        "treated_region": 1,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3515,
+        "regional_ad_spend": 13329.2
+      },
+      {
+        "region_id": "south",
+        "week": 46,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3131,
+        "regional_ad_spend": 13811.66
+      },
+      {
+        "region_id": "east",
+        "week": 46,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3277,
+        "regional_ad_spend": 14279.66
+      },
+      {
+        "region_id": "west",
+        "week": 46,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3452,
+        "regional_ad_spend": 15140.2
+      },
+      {
+        "region_id": "central",
+        "week": 46,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3565,
+        "regional_ad_spend": 15121.25
+      },
+      {
+        "region_id": "coastal",
+        "week": 46,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3711,
+        "regional_ad_spend": 15522.42
+      },
+      {
+        "region_id": "north",
+        "week": 47,
+        "treated_region": 1,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3536,
+        "regional_ad_spend": 13367.92
+      },
+      {
+        "region_id": "south",
+        "week": 47,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3244,
+        "regional_ad_spend": 14320.2
+      },
+      {
+        "region_id": "east",
+        "week": 47,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.337,
+        "regional_ad_spend": 14473.93
+      },
+      {
+        "region_id": "west",
+        "week": 47,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3467,
+        "regional_ad_spend": 15030.08
+      },
+      {
+        "region_id": "central",
+        "week": 47,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3546,
+        "regional_ad_spend": 15076.33
+      },
+      {
+        "region_id": "coastal",
+        "week": 47,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3777,
+        "regional_ad_spend": 15848.84
+      },
+      {
+        "region_id": "north",
+        "week": 48,
+        "treated_region": 1,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3693,
+        "regional_ad_spend": 13556.36
+      },
+      {
+        "region_id": "south",
+        "week": 48,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.328,
+        "regional_ad_spend": 14458.76
+      },
+      {
+        "region_id": "east",
+        "week": 48,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3345,
+        "regional_ad_spend": 14793.88
+      },
+      {
+        "region_id": "west",
+        "week": 48,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3524,
+        "regional_ad_spend": 15094.78
+      },
+      {
+        "region_id": "central",
+        "week": 48,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3645,
+        "regional_ad_spend": 15315.5
+      },
+      {
+        "region_id": "coastal",
+        "week": 48,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3751,
+        "regional_ad_spend": 15909.32
+      },
+      {
+        "region_id": "north",
+        "week": 49,
+        "treated_region": 1,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3848,
+        "regional_ad_spend": 13837.48
+      },
+      {
+        "region_id": "south",
+        "week": 49,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3329,
+        "regional_ad_spend": 14487.63
+      },
+      {
+        "region_id": "east",
+        "week": 49,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3415,
+        "regional_ad_spend": 14746.0
+      },
+      {
+        "region_id": "west",
+        "week": 49,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3537,
+        "regional_ad_spend": 15083.57
+      },
+      {
+        "region_id": "central",
+        "week": 49,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3664,
+        "regional_ad_spend": 15315.3
+      },
+      {
+        "region_id": "coastal",
+        "week": 49,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3782,
+        "regional_ad_spend": 15956.55
+      },
+      {
+        "region_id": "north",
+        "week": 50,
+        "treated_region": 1,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3867,
+        "regional_ad_spend": 13812.15
+      },
+      {
+        "region_id": "south",
+        "week": 50,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3323,
+        "regional_ad_spend": 14421.07
+      },
+      {
+        "region_id": "east",
+        "week": 50,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.349,
+        "regional_ad_spend": 14973.17
+      },
+      {
+        "region_id": "west",
+        "week": 50,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.366,
+        "regional_ad_spend": 15091.74
+      },
+      {
+        "region_id": "central",
+        "week": 50,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3685,
+        "regional_ad_spend": 15484.5
+      },
+      {
+        "region_id": "coastal",
+        "week": 50,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3862,
+        "regional_ad_spend": 15854.42
+      },
+      {
+        "region_id": "north",
+        "week": 51,
+        "treated_region": 1,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3885,
+        "regional_ad_spend": 13775.64
+      },
+      {
+        "region_id": "south",
+        "week": 51,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3613,
+        "regional_ad_spend": 14684.24
+      },
+      {
+        "region_id": "east",
+        "week": 51,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3621,
+        "regional_ad_spend": 14800.04
+      },
+      {
+        "region_id": "west",
+        "week": 51,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3747,
+        "regional_ad_spend": 15645.14
+      },
+      {
+        "region_id": "central",
+        "week": 51,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3897,
+        "regional_ad_spend": 15628.25
+      },
+      {
+        "region_id": "coastal",
+        "week": 51,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3941,
+        "regional_ad_spend": 16149.23
+      },
+      {
+        "region_id": "north",
+        "week": 52,
+        "treated_region": 1,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.4056,
+        "regional_ad_spend": 14432.13
+      },
+      {
+        "region_id": "south",
+        "week": 52,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3532,
+        "regional_ad_spend": 14617.26
+      },
+      {
+        "region_id": "east",
+        "week": 52,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3627,
+        "regional_ad_spend": 15310.08
+      },
+      {
+        "region_id": "west",
+        "week": 52,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3737,
+        "regional_ad_spend": 15702.97
+      },
+      {
+        "region_id": "central",
+        "week": 52,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3895,
+        "regional_ad_spend": 15752.64
+      },
+      {
+        "region_id": "coastal",
+        "week": 52,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.4182,
+        "regional_ad_spend": 16447.01
+      },
+      {
+        "region_id": "north",
+        "week": 53,
+        "treated_region": 1,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.4105,
+        "regional_ad_spend": 14287.11
+      },
+      {
+        "region_id": "south",
+        "week": 53,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3483,
+        "regional_ad_spend": 14689.06
+      },
+      {
+        "region_id": "east",
+        "week": 53,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3698,
+        "regional_ad_spend": 15227.32
+      },
+      {
+        "region_id": "west",
+        "week": 53,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3852,
+        "regional_ad_spend": 15306.82
+      },
+      {
+        "region_id": "central",
+        "week": 53,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3977,
+        "regional_ad_spend": 16040.35
+      },
+      {
+        "region_id": "coastal",
+        "week": 53,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.4106,
+        "regional_ad_spend": 16085.0
+      },
+      {
+        "region_id": "north",
+        "week": 54,
+        "treated_region": 1,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.4094,
+        "regional_ad_spend": 14695.09
+      },
+      {
+        "region_id": "south",
+        "week": 54,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3694,
+        "regional_ad_spend": 14878.5
+      },
+      {
+        "region_id": "east",
+        "week": 54,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3693,
+        "regional_ad_spend": 15452.52
+      },
+      {
+        "region_id": "west",
+        "week": 54,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3906,
+        "regional_ad_spend": 15230.64
+      },
+      {
+        "region_id": "central",
+        "week": 54,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3948,
+        "regional_ad_spend": 16149.13
+      },
+      {
+        "region_id": "coastal",
+        "week": 54,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.4224,
+        "regional_ad_spend": 16269.1
+      },
+      {
+        "region_id": "north",
+        "week": 55,
+        "treated_region": 1,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.4124,
+        "regional_ad_spend": 14821.88
+      },
+      {
+        "region_id": "south",
+        "week": 55,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3664,
+        "regional_ad_spend": 15305.56
+      },
+      {
+        "region_id": "east",
+        "week": 55,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3842,
+        "regional_ad_spend": 15371.38
+      },
+      {
+        "region_id": "west",
+        "week": 55,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3968,
+        "regional_ad_spend": 15692.65
+      },
+      {
+        "region_id": "central",
+        "week": 55,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.4117,
+        "regional_ad_spend": 16151.75
+      },
+      {
+        "region_id": "coastal",
+        "week": 55,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.4105,
+        "regional_ad_spend": 16474.81
+      },
+      {
+        "region_id": "north",
+        "week": 56,
+        "treated_region": 1,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.4134,
+        "regional_ad_spend": 14273.94
+      },
+      {
+        "region_id": "south",
+        "week": 56,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3737,
+        "regional_ad_spend": 14746.63
+      },
+      {
+        "region_id": "east",
+        "week": 56,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3893,
+        "regional_ad_spend": 15766.29
+      },
+      {
+        "region_id": "west",
+        "week": 56,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3957,
+        "regional_ad_spend": 15968.64
+      },
+      {
+        "region_id": "central",
+        "week": 56,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.4257,
+        "regional_ad_spend": 16340.65
+      },
+      {
+        "region_id": "coastal",
+        "week": 56,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.428,
+        "regional_ad_spend": 16958.26
+      },
+      {
+        "region_id": "north",
+        "week": 57,
+        "treated_region": 1,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.4295,
+        "regional_ad_spend": 14723.49
+      },
+      {
+        "region_id": "south",
+        "week": 57,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3782,
+        "regional_ad_spend": 15541.27
+      },
+      {
+        "region_id": "east",
+        "week": 57,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3919,
+        "regional_ad_spend": 15791.28
+      },
+      {
+        "region_id": "west",
+        "week": 57,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.4015,
+        "regional_ad_spend": 16068.22
+      },
+      {
+        "region_id": "central",
+        "week": 57,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.4229,
+        "regional_ad_spend": 16548.29
+      },
+      {
+        "region_id": "coastal",
+        "week": 57,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.4301,
+        "regional_ad_spend": 16994.81
+      },
+      {
+        "region_id": "north",
+        "week": 58,
+        "treated_region": 1,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.4158,
+        "regional_ad_spend": 14658.82
+      },
+      {
+        "region_id": "south",
+        "week": 58,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.38,
+        "regional_ad_spend": 15347.31
+      },
+      {
+        "region_id": "east",
+        "week": 58,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3959,
+        "regional_ad_spend": 15822.43
+      },
+      {
+        "region_id": "west",
+        "week": 58,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.4046,
+        "regional_ad_spend": 16051.61
+      },
+      {
+        "region_id": "central",
+        "week": 58,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.4197,
+        "regional_ad_spend": 16446.01
+      },
+      {
+        "region_id": "coastal",
+        "week": 58,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.4178,
+        "regional_ad_spend": 16935.17
+      },
+      {
+        "region_id": "north",
+        "week": 59,
+        "treated_region": 1,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.4246,
+        "regional_ad_spend": 15052.35
+      },
+      {
+        "region_id": "south",
+        "week": 59,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3767,
+        "regional_ad_spend": 15509.77
+      },
+      {
+        "region_id": "east",
+        "week": 59,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3863,
+        "regional_ad_spend": 16089.93
+      },
+      {
+        "region_id": "west",
+        "week": 59,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3856,
+        "regional_ad_spend": 16051.89
+      },
+      {
+        "region_id": "central",
+        "week": 59,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.4096,
+        "regional_ad_spend": 16674.27
+      },
+      {
+        "region_id": "coastal",
+        "week": 59,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.4235,
+        "regional_ad_spend": 16683.68
+      },
+      {
+        "region_id": "north",
+        "week": 60,
+        "treated_region": 1,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.4202,
+        "regional_ad_spend": 14869.68
+      },
+      {
+        "region_id": "south",
+        "week": 60,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3796,
+        "regional_ad_spend": 15515.1
+      },
+      {
+        "region_id": "east",
+        "week": 60,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3848,
+        "regional_ad_spend": 15606.91
+      },
+      {
+        "region_id": "west",
+        "week": 60,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.3968,
+        "regional_ad_spend": 16124.38
+      },
+      {
+        "region_id": "central",
+        "week": 60,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.4129,
+        "regional_ad_spend": 16992.13
+      },
+      {
+        "region_id": "coastal",
+        "week": 60,
+        "treated_region": 0,
+        "post_period": 1,
+        "repeat_purchase_rate": 0.4324,
+        "regional_ad_spend": 17311.67
+      }
+    ],
+    "data_structure": "aggregate_panel",
+    "unit_key": "region_id",
+    "treatment_key": "treated_region",
+    "outcome_key": "repeat_purchase_rate",
+    "covariate_keys": [
+      "regional_ad_spend"
+    ],
+    "notes": [
+      "Constructed region-week aggregate panel for synthetic control.",
+      "One treated region is compared to a weighted synthetic donor pool."
+    ]
+  },
+  "strategy": {
+    "name": "Synthetic control",
+    "estimator": "synthetic_control",
+    "rationale": "Selected Synthetic control from ABT data structure aggregate_panel.",
+    "assumptions": [
+      "good pre-period fit",
+      "clean donor pool",
+      "no spillovers"
+    ],
+    "estimand": "ATT for treated aggregate unit"
+  },
+  "estimate": {
+    "effect": 0.034436907196994326,
+    "ci_low": 0.03082468499217625,
+    "ci_high": 0.038049129401812404,
+    "treated_units": 1,
+    "control_units": 5,
+    "details": {
+      "estimator": "synthetic_control",
+      "treated_unit": "north",
+      "donor_weights": {
+        "central": 0.06000583939583294,
+        "coastal": 0.042057802035001736,
+        "east": 0.19735925488040226,
+        "south": 0.5953960019947758,
+        "west": 0.10518110169398716
+      },
+      "pre_period_rmse": 0.022922274979137156,
+      "post_periods": 16
+    }
+  },
+  "diagnostics": {
+    "max_standardized_mean_difference": 0.022922274979137156,
+    "placebo_effect": 0.0034377358049886494,
+    "overlap_score": 5,
+    "pretrend_gap": 0.022922274979137156,
+    "passed": {
+      "pre_period_fit": true,
+      "placebo": true,
+      "donor_pool": true,
+      "pre_period_length": true
+    },
+    "notes": [
+      "Synthetic-control pre-period RMSE: 0.023.",
+      "Pre-period placebo drift: 0.003.",
+      "Donor pool size: 5.",
+      "Data structure: aggregate_panel."
+    ]
+  },
+  "reliability_gates": [
+    {
+      "label": "Problem formulation",
+      "passed": true,
+      "evidence": "Estimand is ATT for treated aggregate unit for eligible users or customers."
+    },
+    {
+      "label": "Data discovery",
+      "passed": true,
+      "evidence": "Profiled 360 rows across 6 fields."
+    },
+    {
+      "label": "ABT construction",
+      "passed": true,
+      "evidence": "Built 360 aggregate_panel rows with 1 covariates."
+    },
+    {
+      "label": "Identification strategy",
+      "passed": true,
+      "evidence": "Selected Synthetic control from ABT data structure aggregate_panel."
+    },
+    {
+      "label": "Diagnostics",
+      "passed": true,
+      "evidence": "Synthetic-control pre-period RMSE: 0.023.; Pre-period placebo drift: 0.003.; Donor pool size: 5.; Data structure: aggregate_panel."
+    },
+    {
+      "label": "Uncertainty communication",
+      "passed": true,
+      "evidence": "Bootstrap 95% interval: 0.031 to 0.038."
+    }
+  ],
+  "claim_strength": "causal, assumptions documented",
+  "stakeholder_report": "Causal conclusion\n\nQuestion: Did the regional loyalty discount rollout increase weekly repeat purchase rate in the treated region?\n\nDecision: decide whether to continue, revise, or stop.\n\nFinding: discount campaign exposure increased repeat_purchase_rate by 3.4 percentage points (95% interval: 3.1 to 3.8).\n\nDesign: Synthetic control. Selected Synthetic control from ABT data structure aggregate_panel.\n\nEstimator: synthetic_control.\n\nReliability: causal, assumptions documented. All required gates passed.\n\nKey diagnostics:\n- Max standardized mean difference: 0.023\n- Pretrend gap: 0.023\n- Placebo effect: 0.003\n- Overlap score: 5.000\n\nPost-estimation follow-up:\n- outcome_window_sensitivity: Test whether the selected outcome window is too short, too long, or misaligned with expected behavioral response.\n",
+  "post_estimation": {
+    "triggered": true,
+    "trigger_reasons": [
+      "Routine post-estimation review for supported follow-up analyses."
+    ],
+    "recommended_actions": [
+      {
+        "action": "outcome_window_sensitivity",
+        "trigger": "effect may vary across short- and longer-run outcome windows",
+        "rationale": "Test whether the selected outcome window is too short, too long, or misaligned with expected behavioral response.",
+        "required_fields": [
+          "region_id",
+          "treated_region",
+          "repeat_purchase_rate",
+          "week",
+          "post_period"
+        ],
+        "priority": 4,
+        "claim_limit": "Window sensitivity is exploratory unless the primary outcome window was pre-specified.",
+        "details": {
+          "candidate_windows": [
+            "7 days",
+            "14 days",
+            "30 days",
+            "90 days"
+          ],
+          "available_time_fields": [
+            "week",
+            "post_period"
+          ]
+        }
+      }
+    ],
+    "summary": "Triggered 1 follow-up action(s): outcome_window_sensitivity. These are hypotheses to test, not causal explanations."
+  }
+}

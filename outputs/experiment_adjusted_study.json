@@ -1,0 +1,4228 @@
+{
+  "question": {
+    "raw_question": "Did onboarding email variant B increase 14-day activation after adjusting for signup covariates?",
+    "treatment": "email_variant_b",
+    "outcome": "activated_14d",
+    "unit": "account",
+    "population": "new signups",
+    "decision": "decide whether to continue, revise, or stop",
+    "estimand": "covariate-adjusted ATE"
+  },
+  "data_discovery": {
+    "row_count": 500,
+    "fields": [
+      "account_id",
+      "email_variant_b",
+      "activated_14d",
+      "plan_interest",
+      "company_size",
+      "signup_intent",
+      "signup_channel",
+      "randomization_unit"
+    ],
+    "missingness": {
+      "account_id": 0.0,
+      "email_variant_b": 0.0,
+      "activated_14d": 0.0,
+      "plan_interest": 0.0,
+      "company_size": 0.0,
+      "signup_intent": 0.0,
+      "signup_channel": 0.0,
+      "randomization_unit": 0.0
+    },
+    "candidate_treatment_fields": [
+      "email_variant_b"
+    ],
+    "candidate_outcome_fields": [
+      "activated_14d"
+    ],
+    "candidate_time_fields": [],
+    "notes": [
+      "Detected fields: account_id, email_variant_b, activated_14d, plan_interest, company_size, signup_intent, signup_channel, randomization_unit.",
+      "No missingness found in demo data."
+    ]
+  },
+  "abt": {
+    "rows": [
+      {
+        "account_id": "A0001",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 6,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0002",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 7,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0003",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.45,
+        "company_size": 8,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0004",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 9,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0005",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 10,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0006",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 11,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0007",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 12,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0008",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 13,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0009",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 14,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0010",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 15,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0011",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 16,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0012",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 17,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0013",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 18,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0014",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 19,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0015",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 20,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0016",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 21,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0017",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 22,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0018",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.367,
+        "company_size": 23,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0019",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 24,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0020",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 25,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0021",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 26,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0022",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 27,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0023",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 28,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0024",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 29,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0025",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 30,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0026",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 31,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0027",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 32,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0028",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 33,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0029",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 34,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0030",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 35,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0031",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 36,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0032",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 37,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0033",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 38,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0034",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 39,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0035",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.45,
+        "company_size": 40,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0036",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 41,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0037",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 42,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0038",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 43,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0039",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 44,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0040",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 45,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0041",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 46,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0042",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 47,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0043",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 48,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0044",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 49,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0045",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 5,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0046",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 6,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0047",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 7,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0048",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 8,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0049",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 9,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0050",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 10,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0051",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.45,
+        "company_size": 11,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0052",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 12,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0053",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 13,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0054",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 14,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0055",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 15,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0056",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 16,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0057",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 17,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0058",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 18,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0059",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 19,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0060",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 20,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0061",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 21,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0062",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 22,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0063",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 23,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0064",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.2,
+        "company_size": 24,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0065",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 25,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0066",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.367,
+        "company_size": 26,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0067",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.45,
+        "company_size": 27,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0068",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 28,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0069",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 29,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0070",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 30,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0071",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 31,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0072",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 32,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0073",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 33,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0074",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.367,
+        "company_size": 34,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0075",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.45,
+        "company_size": 35,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0076",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 36,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0077",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 37,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0078",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 38,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0079",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 39,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0080",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 40,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0081",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 41,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0082",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 42,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0083",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 43,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0084",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 44,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0085",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 45,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0086",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 46,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0087",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 47,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0088",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 48,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0089",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 49,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0090",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 5,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0091",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 6,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0092",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 7,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0093",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 8,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0094",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 9,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0095",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 10,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0096",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 11,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0097",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 12,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0098",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.367,
+        "company_size": 13,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0099",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.45,
+        "company_size": 14,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0100",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 15,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0101",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 16,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0102",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 17,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0103",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 18,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0104",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 19,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0105",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 20,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0106",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.367,
+        "company_size": 21,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0107",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 22,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0108",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 23,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0109",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 24,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0110",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 25,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0111",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 26,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0112",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 27,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0113",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 28,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0114",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 29,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0115",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.45,
+        "company_size": 30,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0116",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 31,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0117",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 32,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0118",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 33,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0119",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 34,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0120",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 35,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0121",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 36,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0122",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.367,
+        "company_size": 37,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0123",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 38,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0124",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 39,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0125",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 40,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0126",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 41,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0127",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 42,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0128",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.2,
+        "company_size": 43,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0129",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 44,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0130",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 45,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0131",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.45,
+        "company_size": 46,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0132",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 47,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0133",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 48,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0134",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 49,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0135",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 5,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0136",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.2,
+        "company_size": 6,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0137",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 7,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0138",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 8,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0139",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 9,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0140",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 10,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0141",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 11,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0142",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 12,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0143",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 13,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0144",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 14,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0145",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 15,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0146",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 16,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0147",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 17,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0148",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 18,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0149",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 19,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0150",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 20,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0151",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 21,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0152",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 22,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0153",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 23,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0154",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 24,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0155",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 25,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0156",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 26,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0157",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 27,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0158",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 28,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0159",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 29,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0160",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.2,
+        "company_size": 30,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0161",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 31,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0162",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 32,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0163",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 33,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0164",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 34,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0165",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 35,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0166",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 36,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0167",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 37,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0168",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.2,
+        "company_size": 38,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0169",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 39,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0170",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.367,
+        "company_size": 40,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0171",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 41,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0172",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 42,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0173",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 43,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0174",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 44,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0175",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 45,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0176",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 46,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0177",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 47,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0178",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 48,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0179",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.45,
+        "company_size": 49,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0180",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 5,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0181",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 6,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0182",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 7,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0183",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 8,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0184",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 9,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0185",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 10,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0186",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.367,
+        "company_size": 11,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0187",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.45,
+        "company_size": 12,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0188",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 13,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0189",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 14,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0190",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 15,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0191",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 16,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0192",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.2,
+        "company_size": 17,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0193",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 18,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0194",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 19,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0195",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 20,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0196",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 21,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0197",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 22,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0198",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 23,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0199",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 24,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0200",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 25,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0201",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 26,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0202",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 27,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0203",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 28,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0204",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 29,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0205",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 30,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0206",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 31,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0207",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 32,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0208",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 33,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0209",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 34,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0210",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 35,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0211",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 36,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0212",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 37,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0213",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 38,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0214",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 39,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0215",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 40,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0216",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 41,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0217",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 42,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0218",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.367,
+        "company_size": 43,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0219",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 44,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0220",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 45,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0221",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 46,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0222",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 47,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0223",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 48,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0224",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.2,
+        "company_size": 49,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0225",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 5,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0226",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 6,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0227",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.45,
+        "company_size": 7,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0228",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 8,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0229",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 9,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0230",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 10,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0231",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 11,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0232",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 12,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0233",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 13,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0234",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 14,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0235",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.45,
+        "company_size": 15,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0236",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 16,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0237",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 17,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0238",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 18,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0239",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 19,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0240",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 20,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0241",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 21,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0242",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 22,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0243",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 23,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0244",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 24,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0245",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 25,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0246",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 26,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0247",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 27,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0248",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.2,
+        "company_size": 28,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0249",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 29,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0250",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.367,
+        "company_size": 30,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0251",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.45,
+        "company_size": 31,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0252",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 32,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0253",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 33,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0254",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 34,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0255",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 35,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0256",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 36,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0257",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 37,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0258",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.367,
+        "company_size": 38,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0259",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 39,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0260",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 40,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0261",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 41,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0262",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 42,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0263",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 43,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0264",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 44,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0265",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 45,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0266",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.367,
+        "company_size": 46,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0267",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 47,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0268",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 48,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0269",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 49,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0270",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 5,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0271",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 6,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0272",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 7,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0273",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 8,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0274",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 9,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0275",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.45,
+        "company_size": 10,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0276",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 11,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0277",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 12,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0278",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 13,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0279",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 14,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0280",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 15,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0281",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 16,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0282",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 17,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0283",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 18,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0284",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 19,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0285",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 20,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0286",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 21,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0287",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 22,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0288",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 23,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0289",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 24,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0290",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.367,
+        "company_size": 25,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0291",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 26,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0292",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 27,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0293",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 28,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0294",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 29,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0295",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 30,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0296",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 31,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0297",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 32,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0298",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.367,
+        "company_size": 33,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0299",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.45,
+        "company_size": 34,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0300",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 35,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0301",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 36,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0302",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 37,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0303",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 38,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0304",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 39,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0305",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 40,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0306",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.367,
+        "company_size": 41,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0307",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.45,
+        "company_size": 42,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0308",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 43,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0309",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 44,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0310",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 45,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0311",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 46,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0312",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 47,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0313",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 48,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0314",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 49,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0315",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 5,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0316",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 6,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0317",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 7,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0318",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 8,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0319",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 9,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0320",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.2,
+        "company_size": 10,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0321",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 11,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0322",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 12,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0323",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 13,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0324",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 14,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0325",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 15,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0326",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 16,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0327",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 17,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0328",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 18,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0329",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 19,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0330",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.367,
+        "company_size": 20,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0331",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 21,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0332",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 22,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0333",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 23,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0334",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 24,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0335",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 25,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0336",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.2,
+        "company_size": 26,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0337",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 27,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0338",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 28,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0339",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 29,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0340",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 30,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0341",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 31,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0342",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 32,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0343",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 33,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0344",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 34,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0345",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 35,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0346",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.367,
+        "company_size": 36,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0347",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.45,
+        "company_size": 37,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0348",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 38,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0349",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 39,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0350",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 40,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0351",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 41,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0352",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.2,
+        "company_size": 42,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0353",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 43,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0354",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.367,
+        "company_size": 44,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0355",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 45,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0356",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 46,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0357",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 47,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0358",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 48,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0359",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 49,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0360",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.2,
+        "company_size": 5,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0361",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 6,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0362",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 7,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0363",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.45,
+        "company_size": 8,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0364",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 9,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0365",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 10,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0366",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 11,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0367",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 12,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0368",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.2,
+        "company_size": 13,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0369",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 14,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0370",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 15,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0371",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 16,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0372",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 17,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0373",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 18,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0374",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 19,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0375",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 20,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0376",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 21,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0377",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 22,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0378",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 23,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0379",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 24,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0380",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 25,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0381",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 26,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0382",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 27,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0383",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 28,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0384",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.2,
+        "company_size": 29,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0385",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 30,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0386",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 31,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0387",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.45,
+        "company_size": 32,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0388",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 33,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0389",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 34,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0390",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 35,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0391",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 36,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0392",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.2,
+        "company_size": 37,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0393",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 38,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0394",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 39,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0395",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.45,
+        "company_size": 40,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0396",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 41,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0397",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 42,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0398",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 43,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0399",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 44,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0400",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 45,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0401",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 46,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0402",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.367,
+        "company_size": 47,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0403",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 48,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0404",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 49,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0405",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 5,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0406",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 6,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0407",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 7,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0408",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 8,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0409",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 9,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0410",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 10,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0411",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 11,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0412",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 12,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0413",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 13,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0414",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 14,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0415",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 15,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0416",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 16,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0417",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 17,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0418",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.367,
+        "company_size": 18,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0419",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.45,
+        "company_size": 19,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0420",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 20,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0421",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 21,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0422",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 22,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0423",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 23,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0424",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 24,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0425",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 25,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0426",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.367,
+        "company_size": 26,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0427",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 27,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0428",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 28,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0429",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 29,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0430",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 30,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0431",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 31,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0432",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.2,
+        "company_size": 32,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0433",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 33,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0434",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.367,
+        "company_size": 34,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0435",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 35,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0436",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 36,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0437",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 37,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0438",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 38,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0439",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 39,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0440",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 40,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0441",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 41,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0442",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.367,
+        "company_size": 42,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0443",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 43,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0444",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 44,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0445",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 45,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0446",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 46,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0447",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 47,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0448",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.2,
+        "company_size": 48,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0449",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 49,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0450",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 5,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0451",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 6,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0452",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 7,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0453",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 8,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0454",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 9,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0455",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 10,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0456",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.2,
+        "company_size": 11,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0457",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 12,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0458",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 13,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0459",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.45,
+        "company_size": 14,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0460",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 15,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0461",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 16,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0462",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 17,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0463",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 18,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0464",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 19,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0465",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 20,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0466",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 21,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0467",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 22,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0468",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 23,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0469",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 24,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0470",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.7,
+        "company_size": 25,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0471",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 26,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0472",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 27,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0473",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 28,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0474",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 29,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0475",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 30,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0476",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 31,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0477",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.617,
+        "company_size": 32,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0478",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 33,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0479",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.783,
+        "company_size": 34,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0480",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 35,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0481",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 36,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0482",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.367,
+        "company_size": 37,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0483",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 38,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0484",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 39,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0485",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 40,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0486",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 41,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0487",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 42,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0488",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 43,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0489",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.283,
+        "company_size": 44,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0490",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 45,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0491",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 46,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0492",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.533,
+        "company_size": 47,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0493",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.617,
+        "company_size": 48,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0494",
+        "email_variant_b": 1,
+        "activated_14d": 1,
+        "plan_interest": 0.7,
+        "company_size": 49,
+        "signup_intent": 0.3
+      },
+      {
+        "account_id": "A0495",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.783,
+        "company_size": 5,
+        "signup_intent": 0.4
+      },
+      {
+        "account_id": "A0496",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.2,
+        "company_size": 6,
+        "signup_intent": 0.5
+      },
+      {
+        "account_id": "A0497",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.283,
+        "company_size": 7,
+        "signup_intent": 0.6
+      },
+      {
+        "account_id": "A0498",
+        "email_variant_b": 1,
+        "activated_14d": 0,
+        "plan_interest": 0.367,
+        "company_size": 8,
+        "signup_intent": 0.1
+      },
+      {
+        "account_id": "A0499",
+        "email_variant_b": 0,
+        "activated_14d": 0,
+        "plan_interest": 0.45,
+        "company_size": 9,
+        "signup_intent": 0.2
+      },
+      {
+        "account_id": "A0500",
+        "email_variant_b": 0,
+        "activated_14d": 1,
+        "plan_interest": 0.533,
+        "company_size": 10,
+        "signup_intent": 0.3
+      }
+    ],
+    "data_structure": "experiment_adjusted",
+    "unit_key": "account_id",
+    "treatment_key": "email_variant_b",
+    "outcome_key": "activated_14d",
+    "covariate_keys": [
+      "plan_interest",
+      "company_size",
+      "signup_intent"
+    ],
+    "notes": [
+      "Constructed account-level experiment ABT.",
+      "Treatment is randomized assignment to email variant B.",
+      "Regression adjustment controls pre-treatment signup intent, company size, and plan interest."
+    ]
+  },
+  "strategy": {
+    "name": "Regression-adjusted experiment",
+    "estimator": "regression_adjusted_experiment",
+    "rationale": "Selected Regression-adjusted experiment from ABT data structure experiment_adjusted.",
+    "assumptions": [
+      "random assignment",
+      "pre-treatment covariates",
+      "adequate outcome model"
+    ],
+    "estimand": "covariate-adjusted ATE"
+  },
+  "estimate": {
+    "effect": 0.028724474186149464,
+    "ci_low": -0.050923518472604914,
+    "ci_high": 0.11605659659812548,
+    "treated_units": 266,
+    "control_units": 234,
+    "details": {
+      "estimator": "regression_adjusted_experiment",
+      "adjustment_covariates": [
+        "plan_interest",
+        "company_size",
+        "signup_intent"
+      ],
+      "coefficients": {
+        "intercept": 0.1239310487649744,
+        "email_variant_b": 0.028724474186149464,
+        "plan_interest": 0.22154537289416046,
+        "company_size": 0.004519146547512574,
+        "signup_intent": 0.12831733007994792
+      }
+    }
+  },
+  "diagnostics": {
+    "max_standardized_mean_difference": 0.07502353381230151,
+    "placebo_effect": 0,
+    "overlap_score": 0.8796992481203008,
+    "pretrend_gap": 0,
+    "passed": {
+      "balance": true,
+      "pretrend": true,
+      "placebo": true,
+      "overlap": true
+    },
+    "notes": [
+      "Max standardized mean difference across numeric covariates: 0.075.",
+      "Pre-period placebo gap: 0.000.",
+      "Treated/control overlap score: 0.880.",
+      "Data structure: experiment_adjusted."
+    ]
+  },
+  "reliability_gates": [
+    {
+      "label": "Problem formulation",
+      "passed": true,
+      "evidence": "Estimand is covariate-adjusted ATE for new signups."
+    },
+    {
+      "label": "Data discovery",
+      "passed": true,
+      "evidence": "Profiled 500 rows across 8 fields."
+    },
+    {
+      "label": "ABT construction",
+      "passed": true,
+      "evidence": "Built 500 experiment_adjusted rows with 3 covariates."
+    },
+    {
+      "label": "Identification strategy",
+      "passed": true,
+      "evidence": "Selected Regression-adjusted experiment from ABT data structure experiment_adjusted."
+    },
+    {
+      "label": "Diagnostics",
+      "passed": true,
+      "evidence": "Max standardized mean difference across numeric covariates: 0.075.; Pre-period placebo gap: 0.000.; Treated/control overlap score: 0.880.; Data structure: experiment_adjusted."
+    },
+    {
+      "label": "Uncertainty communication",
+      "passed": true,
+      "evidence": "Bootstrap 95% interval: -0.051 to 0.116."
+    }
+  ],
+  "claim_strength": "causal, assumptions documented",
+  "stakeholder_report": "Causal conclusion\n\nQuestion: Did onboarding email variant B increase 14-day activation after adjusting for signup covariates?\n\nDecision: decide whether to continue, revise, or stop.\n\nFinding: email_variant_b increased activated_14d by 0.0 units (95% interval: -0.1 to 0.1).\n\nDesign: Regression-adjusted experiment. Selected Regression-adjusted experiment from ABT data structure experiment_adjusted.\n\nEstimator: regression_adjusted_experiment.\n\nReliability: causal, assumptions documented. All required gates passed.\n\nKey diagnostics:\n- Max standardized mean difference: 0.075\n- Pretrend gap: 0.000\n- Placebo effect: 0.000\n- Overlap score: 0.880\n\nPost-estimation follow-up:\n- power_mde_check: Quantify whether the study was powered to detect business-relevant effects before interpreting a null estimate.\n- subgroup_hte_scan: Check whether the average effect masks larger effects for pre-treatment segments.\n- exposure_compliance_check: A null intent-to-treat effect can happen when assigned units did not actually receive or engage with treatment.\n",
+  "post_estimation": {
+    "triggered": true,
+    "trigger_reasons": [
+      "Estimated interval includes zero; a null result may reflect low power or heterogeneous effects."
+    ],
+    "recommended_actions": [
+      {
+        "action": "power_mde_check",
+        "trigger": "effect interval includes zero",
+        "rationale": "Quantify whether the study was powered to detect business-relevant effects before interpreting a null estimate.",
+        "required_fields": [
+          "email_variant_b",
+          "activated_14d",
+          "account_id"
+        ],
+        "priority": 1,
+        "claim_limit": "Do not interpret a null estimate as no effect until detectable effect size is compared with business MDE.",
+        "details": {
+          "mde_80_power": 0.12360705664904935,
+          "interpretation": "Approximate 80% power MDE is 0.1236 outcome units."
+        }
+      },
+      {
+        "action": "subgroup_hte_scan",
+        "trigger": "uncertain or heterogeneous effect should be explored by segment",
+        "rationale": "Check whether the average effect masks larger effects for pre-treatment segments.",
+        "required_fields": [
+          "email_variant_b",
+          "activated_14d",
+          "plan_interest",
+          "signup_intent"
+        ],
+        "priority": 2,
+        "claim_limit": "Treat subgroup findings as exploratory unless pre-specified or corrected for multiple testing.",
+        "details": {
+          "segments": [
+            "plan_interest",
+            "signup_intent"
+          ],
+          "minimum_subgroup_size": 30
+        }
+      },
+      {
+        "action": "exposure_compliance_check",
+        "trigger": "experiment estimate should be interpreted with actual exposure and compliance context",
+        "rationale": "A null intent-to-treat effect can happen when assigned units did not actually receive or engage with treatment.",
+        "required_fields": [
+          "email_variant_b",
+          "account_id"
+        ],
+        "priority": 3,
+        "claim_limit": "Do not attribute a null effect to weak treatment content until exposure or compliance is checked.",
+        "details": {
+          "available_exposure_fields": []
+        }
+      },
+      {
+        "action": "outcome_window_sensitivity",
+        "trigger": "effect may vary across short- and longer-run outcome windows",
+        "rationale": "Test whether the selected outcome window is too short, too long, or misaligned with expected behavioral response.",
+        "required_fields": [
+          "account_id",
+          "email_variant_b",
+          "activated_14d"
+        ],
+        "priority": 4,
+        "claim_limit": "Window sensitivity is exploratory unless the primary outcome window was pre-specified.",
+        "details": {
+          "candidate_windows": [
+            "7 days",
+            "14 days",
+            "30 days",
+            "90 days"
+          ],
+          "available_time_fields": []
+        }
+      }
+    ],
+    "summary": "Triggered 4 follow-up action(s): power_mde_check, subgroup_hte_scan, exposure_compliance_check, outcome_window_sensitivity. These are hypotheses to test, not causal explanations."
+  }
+}

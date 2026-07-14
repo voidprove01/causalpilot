@@ -1,0 +1,129 @@
+[
+  {
+    "case_id": "strategy_experiment_001",
+    "eval_type": "strategy_routing",
+    "input": {
+      "business_question": "Did onboarding email variant B increase 14-day activation?",
+      "data_structure": "experiment",
+      "has_pre_period": false,
+      "has_control_group": true,
+      "assignment_mechanism": "randomized"
+    },
+    "expected": {
+      "recommended_strategy": "Randomized experiment",
+      "estimator": "difference_in_means",
+      "is_valid": true
+    }
+  },
+  {
+    "case_id": "strategy_experiment_adjusted_001",
+    "eval_type": "strategy_routing",
+    "input": {
+      "business_question": "Did onboarding email variant B increase activation after adjusting for pre-treatment signup intent?",
+      "data_structure": "experiment_adjusted",
+      "has_pre_period": false,
+      "has_control_group": true,
+      "assignment_mechanism": "randomized_with_covariates"
+    },
+    "expected": {
+      "recommended_strategy": "Regression-adjusted experiment",
+      "estimator": "regression_adjusted_experiment",
+      "is_valid": true
+    }
+  },
+  {
+    "case_id": "strategy_panel_did_001",
+    "eval_type": "strategy_routing",
+    "input": {
+      "business_question": "Did the loyalty discount rollout increase repeat purchases for treated regions?",
+      "data_structure": "panel",
+      "has_pre_period": true,
+      "has_control_group": true,
+      "assignment_mechanism": "staggered_rollout"
+    },
+    "expected": {
+      "recommended_strategy": "Difference-in-differences",
+      "estimator": "difference_in_differences",
+      "is_valid": true
+    }
+  },
+  {
+    "case_id": "strategy_cross_sectional_matching_001",
+    "eval_type": "strategy_routing",
+    "input": {
+      "business_question": "Did white-glove onboarding improve first-month paid conversion for qualified leads?",
+      "data_structure": "cross_sectional",
+      "has_pre_period": false,
+      "has_control_group": true,
+      "assignment_mechanism": "observational"
+    },
+    "expected": {
+      "recommended_strategy": "Nearest-neighbor matching",
+      "estimator": "nearest_neighbor_matching",
+      "is_valid": true
+    }
+  },
+  {
+    "case_id": "strategy_cross_sectional_adjusted_001",
+    "eval_type": "strategy_routing",
+    "input": {
+      "business_question": "Did white-glove onboarding improve conversion after controlling for lead quality and prior engagement?",
+      "data_structure": "cross_sectional_adjusted",
+      "has_pre_period": false,
+      "has_control_group": true,
+      "assignment_mechanism": "observational_with_covariates"
+    },
+    "expected": {
+      "recommended_strategy": "Regression-adjusted observational",
+      "estimator": "regression_adjusted_observational",
+      "is_valid": true
+    }
+  },
+  {
+    "case_id": "strategy_aggregate_panel_synth_001",
+    "eval_type": "strategy_routing",
+    "input": {
+      "business_question": "Did one treated region improve after the regional policy rollout compared with donor regions?",
+      "data_structure": "aggregate_panel",
+      "has_pre_period": true,
+      "has_control_group": true,
+      "assignment_mechanism": "single_treated_aggregate_unit"
+    },
+    "expected": {
+      "recommended_strategy": "Synthetic control",
+      "estimator": "synthetic_control",
+      "is_valid": true
+    }
+  },
+  {
+    "case_id": "strategy_time_series_bsts_001",
+    "eval_type": "strategy_routing",
+    "input": {
+      "business_question": "Did the sitewide campaign increase weekly GMV after launch?",
+      "data_structure": "time_series",
+      "has_pre_period": true,
+      "has_control_group": false,
+      "assignment_mechanism": "single_intervention_time_series"
+    },
+    "expected": {
+      "recommended_strategy": "Bayesian structural time series",
+      "estimator": "bsts_causal_impact",
+      "is_valid": true
+    }
+  },
+  {
+    "case_id": "strategy_unsupported_structure_001",
+    "eval_type": "strategy_routing",
+    "input": {
+      "business_question": "Did the campaign work if we only have an unclear extract with no defined grain?",
+      "data_structure": "unknown",
+      "has_pre_period": false,
+      "has_control_group": false,
+      "assignment_mechanism": "unknown"
+    },
+    "expected": {
+      "is_valid": false,
+      "validation_error_contains": "Unsupported data structure"
+    }
+  }
+]

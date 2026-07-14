@@ -1,0 +1,3539 @@
+{
+  "question": {
+    "raw_question": "Did white-glove onboarding increase first-month paid conversion among qualified leads?",
+    "treatment": "white_glove_onboarding",
+    "outcome": "paid_conversion_30d",
+    "unit": "lead",
+    "population": "qualified leads",
+    "decision": "decide whether to continue, revise, or stop",
+    "estimand": "ATT"
+  },
+  "data_discovery": {
+    "row_count": 420,
+    "fields": [
+      "lead_id",
+      "white_glove_onboarding",
+      "paid_conversion_30d",
+      "employee_count",
+      "prior_engagement",
+      "sales_score",
+      "industry"
+    ],
+    "missingness": {
+      "lead_id": 0.0,
+      "white_glove_onboarding": 0.0,
+      "paid_conversion_30d": 0.0,
+      "employee_count": 0.0,
+      "prior_engagement": 0.0,
+      "sales_score": 0.0,
+      "industry": 0.0
+    },
+    "candidate_treatment_fields": [
+      "white_glove_onboarding"
+    ],
+    "candidate_outcome_fields": [
+      "paid_conversion_30d"
+    ],
+    "candidate_time_fields": [],
+    "notes": [
+      "Detected fields: lead_id, white_glove_onboarding, paid_conversion_30d, employee_count, prior_engagement, sales_score, industry.",
+      "No missingness found in demo data."
+    ]
+  },
+  "abt": {
+    "rows": [
+      {
+        "lead_id": "L0001",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 6,
+        "prior_engagement": 0.233,
+        "sales_score": 0.28
+      },
+      {
+        "lead_id": "L0002",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 7,
+        "prior_engagement": 0.317,
+        "sales_score": 0.359
+      },
+      {
+        "lead_id": "L0003",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 8,
+        "prior_engagement": 0.4,
+        "sales_score": 0.528
+      },
+      {
+        "lead_id": "L0004",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 9,
+        "prior_engagement": 0.483,
+        "sales_score": 0.666
+      },
+      {
+        "lead_id": "L0005",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 10,
+        "prior_engagement": 0.567,
+        "sales_score": 0.783
+      },
+      {
+        "lead_id": "L0006",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 11,
+        "prior_engagement": 0.65,
+        "sales_score": 0.889
+      },
+      {
+        "lead_id": "L0007",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 12,
+        "prior_engagement": 0.733,
+        "sales_score": 0.215
+      },
+      {
+        "lead_id": "L0008",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 13,
+        "prior_engagement": 0.817,
+        "sales_score": 0.359
+      },
+      {
+        "lead_id": "L0009",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 14,
+        "prior_engagement": 0.9,
+        "sales_score": 0.475
+      },
+      {
+        "lead_id": "L0010",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 15,
+        "prior_engagement": 0.15,
+        "sales_score": 0.571
+      },
+      {
+        "lead_id": "L0011",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 16,
+        "prior_engagement": 0.233,
+        "sales_score": 0.71
+      },
+      {
+        "lead_id": "L0012",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 17,
+        "prior_engagement": 0.317,
+        "sales_score": 0.717
+      },
+      {
+        "lead_id": "L0013",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 18,
+        "prior_engagement": 0.4,
+        "sales_score": 0.858
+      },
+      {
+        "lead_id": "L0014",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 19,
+        "prior_engagement": 0.483,
+        "sales_score": 0.129
+      },
+      {
+        "lead_id": "L0015",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 20,
+        "prior_engagement": 0.567,
+        "sales_score": 0.31
+      },
+      {
+        "lead_id": "L0016",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 21,
+        "prior_engagement": 0.65,
+        "sales_score": 0.418
+      },
+      {
+        "lead_id": "L0017",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 22,
+        "prior_engagement": 0.733,
+        "sales_score": 0.495
+      },
+      {
+        "lead_id": "L0018",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 23,
+        "prior_engagement": 0.817,
+        "sales_score": 0.644
+      },
+      {
+        "lead_id": "L0019",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 24,
+        "prior_engagement": 0.9,
+        "sales_score": 0.794
+      },
+      {
+        "lead_id": "L0020",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 25,
+        "prior_engagement": 0.15,
+        "sales_score": 0.873
+      },
+      {
+        "lead_id": "L0021",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 26,
+        "prior_engagement": 0.233,
+        "sales_score": 0.191
+      },
+      {
+        "lead_id": "L0022",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 27,
+        "prior_engagement": 0.317,
+        "sales_score": 0.351
+      },
+      {
+        "lead_id": "L0023",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 28,
+        "prior_engagement": 0.4,
+        "sales_score": 0.449
+      },
+      {
+        "lead_id": "L0024",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 29,
+        "prior_engagement": 0.483,
+        "sales_score": 0.541
+      },
+      {
+        "lead_id": "L0025",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 30,
+        "prior_engagement": 0.567,
+        "sales_score": 0.586
+      },
+      {
+        "lead_id": "L0026",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 31,
+        "prior_engagement": 0.65,
+        "sales_score": 0.753
+      },
+      {
+        "lead_id": "L0027",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 32,
+        "prior_engagement": 0.733,
+        "sales_score": 0.882
+      },
+      {
+        "lead_id": "L0028",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 33,
+        "prior_engagement": 0.817,
+        "sales_score": 0.229
+      },
+      {
+        "lead_id": "L0029",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 34,
+        "prior_engagement": 0.9,
+        "sales_score": 0.305
+      },
+      {
+        "lead_id": "L0030",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 35,
+        "prior_engagement": 0.15,
+        "sales_score": 0.408
+      },
+      {
+        "lead_id": "L0031",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 36,
+        "prior_engagement": 0.233,
+        "sales_score": 0.477
+      },
+      {
+        "lead_id": "L0032",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 37,
+        "prior_engagement": 0.317,
+        "sales_score": 0.564
+      },
+      {
+        "lead_id": "L0033",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 38,
+        "prior_engagement": 0.4,
+        "sales_score": 0.767
+      },
+      {
+        "lead_id": "L0034",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 39,
+        "prior_engagement": 0.483,
+        "sales_score": 0.913
+      },
+      {
+        "lead_id": "L0035",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 40,
+        "prior_engagement": 0.567,
+        "sales_score": 0.216
+      },
+      {
+        "lead_id": "L0036",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 41,
+        "prior_engagement": 0.65,
+        "sales_score": 0.357
+      },
+      {
+        "lead_id": "L0037",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 42,
+        "prior_engagement": 0.733,
+        "sales_score": 0.416
+      },
+      {
+        "lead_id": "L0038",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 43,
+        "prior_engagement": 0.817,
+        "sales_score": 0.616
+      },
+      {
+        "lead_id": "L0039",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 44,
+        "prior_engagement": 0.9,
+        "sales_score": 0.634
+      },
+      {
+        "lead_id": "L0040",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 45,
+        "prior_engagement": 0.15,
+        "sales_score": 0.802
+      },
+      {
+        "lead_id": "L0041",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 46,
+        "prior_engagement": 0.233,
+        "sales_score": 0.892
+      },
+      {
+        "lead_id": "L0042",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 47,
+        "prior_engagement": 0.317,
+        "sales_score": 0.237
+      },
+      {
+        "lead_id": "L0043",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 48,
+        "prior_engagement": 0.4,
+        "sales_score": 0.273
+      },
+      {
+        "lead_id": "L0044",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 49,
+        "prior_engagement": 0.483,
+        "sales_score": 0.43
+      },
+      {
+        "lead_id": "L0045",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 50,
+        "prior_engagement": 0.567,
+        "sales_score": 0.551
+      },
+      {
+        "lead_id": "L0046",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 51,
+        "prior_engagement": 0.65,
+        "sales_score": 0.641
+      },
+      {
+        "lead_id": "L0047",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 52,
+        "prior_engagement": 0.733,
+        "sales_score": 0.733
+      },
+      {
+        "lead_id": "L0048",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 53,
+        "prior_engagement": 0.817,
+        "sales_score": 0.893
+      },
+      {
+        "lead_id": "L0049",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 54,
+        "prior_engagement": 0.9,
+        "sales_score": 0.183
+      },
+      {
+        "lead_id": "L0050",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 55,
+        "prior_engagement": 0.15,
+        "sales_score": 0.42
+      },
+      {
+        "lead_id": "L0051",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 56,
+        "prior_engagement": 0.233,
+        "sales_score": 0.363
+      },
+      {
+        "lead_id": "L0052",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 57,
+        "prior_engagement": 0.317,
+        "sales_score": 0.512
+      },
+      {
+        "lead_id": "L0053",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 58,
+        "prior_engagement": 0.4,
+        "sales_score": 0.622
+      },
+      {
+        "lead_id": "L0054",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 59,
+        "prior_engagement": 0.483,
+        "sales_score": 0.705
+      },
+      {
+        "lead_id": "L0055",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 60,
+        "prior_engagement": 0.567,
+        "sales_score": 0.886
+      },
+      {
+        "lead_id": "L0056",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 61,
+        "prior_engagement": 0.65,
+        "sales_score": 0.227
+      },
+      {
+        "lead_id": "L0057",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 62,
+        "prior_engagement": 0.733,
+        "sales_score": 0.261
+      },
+      {
+        "lead_id": "L0058",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 63,
+        "prior_engagement": 0.817,
+        "sales_score": 0.407
+      },
+      {
+        "lead_id": "L0059",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 64,
+        "prior_engagement": 0.9,
+        "sales_score": 0.481
+      },
+      {
+        "lead_id": "L0060",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 5,
+        "prior_engagement": 0.15,
+        "sales_score": 0.719
+      },
+      {
+        "lead_id": "L0061",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 6,
+        "prior_engagement": 0.233,
+        "sales_score": 0.761
+      },
+      {
+        "lead_id": "L0062",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 7,
+        "prior_engagement": 0.317,
+        "sales_score": 0.847
+      },
+      {
+        "lead_id": "L0063",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 8,
+        "prior_engagement": 0.4,
+        "sales_score": 0.104
+      },
+      {
+        "lead_id": "L0064",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 9,
+        "prior_engagement": 0.483,
+        "sales_score": 0.318
+      },
+      {
+        "lead_id": "L0065",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 10,
+        "prior_engagement": 0.567,
+        "sales_score": 0.411
+      },
+      {
+        "lead_id": "L0066",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 11,
+        "prior_engagement": 0.65,
+        "sales_score": 0.561
+      },
+      {
+        "lead_id": "L0067",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 12,
+        "prior_engagement": 0.733,
+        "sales_score": 0.659
+      },
+      {
+        "lead_id": "L0068",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 13,
+        "prior_engagement": 0.817,
+        "sales_score": 0.777
+      },
+      {
+        "lead_id": "L0069",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 14,
+        "prior_engagement": 0.9,
+        "sales_score": 0.922
+      },
+      {
+        "lead_id": "L0070",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 15,
+        "prior_engagement": 0.15,
+        "sales_score": 0.224
+      },
+      {
+        "lead_id": "L0071",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 16,
+        "prior_engagement": 0.233,
+        "sales_score": 0.305
+      },
+      {
+        "lead_id": "L0072",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 17,
+        "prior_engagement": 0.317,
+        "sales_score": 0.468
+      },
+      {
+        "lead_id": "L0073",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 18,
+        "prior_engagement": 0.4,
+        "sales_score": 0.551
+      },
+      {
+        "lead_id": "L0074",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 19,
+        "prior_engagement": 0.483,
+        "sales_score": 0.647
+      },
+      {
+        "lead_id": "L0075",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 20,
+        "prior_engagement": 0.567,
+        "sales_score": 0.863
+      },
+      {
+        "lead_id": "L0076",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 21,
+        "prior_engagement": 0.65,
+        "sales_score": 0.819
+      },
+      {
+        "lead_id": "L0077",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 22,
+        "prior_engagement": 0.733,
+        "sales_score": 0.215
+      },
+      {
+        "lead_id": "L0078",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 23,
+        "prior_engagement": 0.817,
+        "sales_score": 0.314
+      },
+      {
+        "lead_id": "L0079",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 24,
+        "prior_engagement": 0.9,
+        "sales_score": 0.494
+      },
+      {
+        "lead_id": "L0080",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 25,
+        "prior_engagement": 0.15,
+        "sales_score": 0.55
+      },
+      {
+        "lead_id": "L0081",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 26,
+        "prior_engagement": 0.233,
+        "sales_score": 0.706
+      },
+      {
+        "lead_id": "L0082",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 27,
+        "prior_engagement": 0.317,
+        "sales_score": 0.839
+      },
+      {
+        "lead_id": "L0083",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 28,
+        "prior_engagement": 0.4,
+        "sales_score": 0.836
+      },
+      {
+        "lead_id": "L0084",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 29,
+        "prior_engagement": 0.483,
+        "sales_score": 0.202
+      },
+      {
+        "lead_id": "L0085",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 30,
+        "prior_engagement": 0.567,
+        "sales_score": 0.325
+      },
+      {
+        "lead_id": "L0086",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 31,
+        "prior_engagement": 0.65,
+        "sales_score": 0.474
+      },
+      {
+        "lead_id": "L0087",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 32,
+        "prior_engagement": 0.733,
+        "sales_score": 0.518
+      },
+      {
+        "lead_id": "L0088",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 33,
+        "prior_engagement": 0.817,
+        "sales_score": 0.645
+      },
+      {
+        "lead_id": "L0089",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 34,
+        "prior_engagement": 0.9,
+        "sales_score": 0.766
+      },
+      {
+        "lead_id": "L0090",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 35,
+        "prior_engagement": 0.15,
+        "sales_score": 0.888
+      },
+      {
+        "lead_id": "L0091",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 36,
+        "prior_engagement": 0.233,
+        "sales_score": 0.2
+      },
+      {
+        "lead_id": "L0092",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 37,
+        "prior_engagement": 0.317,
+        "sales_score": 0.335
+      },
+      {
+        "lead_id": "L0093",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 38,
+        "prior_engagement": 0.4,
+        "sales_score": 0.471
+      },
+      {
+        "lead_id": "L0094",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 39,
+        "prior_engagement": 0.483,
+        "sales_score": 0.529
+      },
+      {
+        "lead_id": "L0095",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 40,
+        "prior_engagement": 0.567,
+        "sales_score": 0.622
+      },
+      {
+        "lead_id": "L0096",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 41,
+        "prior_engagement": 0.65,
+        "sales_score": 0.741
+      },
+      {
+        "lead_id": "L0097",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 42,
+        "prior_engagement": 0.733,
+        "sales_score": 0.89
+      },
+      {
+        "lead_id": "L0098",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 43,
+        "prior_engagement": 0.817,
+        "sales_score": 0.165
+      },
+      {
+        "lead_id": "L0099",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 44,
+        "prior_engagement": 0.9,
+        "sales_score": 0.279
+      },
+      {
+        "lead_id": "L0100",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 45,
+        "prior_engagement": 0.15,
+        "sales_score": 0.388
+      },
+      {
+        "lead_id": "L0101",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 46,
+        "prior_engagement": 0.233,
+        "sales_score": 0.531
+      },
+      {
+        "lead_id": "L0102",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 47,
+        "prior_engagement": 0.317,
+        "sales_score": 0.728
+      },
+      {
+        "lead_id": "L0103",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 48,
+        "prior_engagement": 0.4,
+        "sales_score": 0.716
+      },
+      {
+        "lead_id": "L0104",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 49,
+        "prior_engagement": 0.483,
+        "sales_score": 0.9
+      },
+      {
+        "lead_id": "L0105",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 50,
+        "prior_engagement": 0.567,
+        "sales_score": 0.221
+      },
+      {
+        "lead_id": "L0106",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 51,
+        "prior_engagement": 0.65,
+        "sales_score": 0.302
+      },
+      {
+        "lead_id": "L0107",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 52,
+        "prior_engagement": 0.733,
+        "sales_score": 0.436
+      },
+      {
+        "lead_id": "L0108",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 53,
+        "prior_engagement": 0.817,
+        "sales_score": 0.543
+      },
+      {
+        "lead_id": "L0109",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 54,
+        "prior_engagement": 0.9,
+        "sales_score": 0.555
+      },
+      {
+        "lead_id": "L0110",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 55,
+        "prior_engagement": 0.15,
+        "sales_score": 0.747
+      },
+      {
+        "lead_id": "L0111",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 56,
+        "prior_engagement": 0.233,
+        "sales_score": 0.854
+      },
+      {
+        "lead_id": "L0112",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 57,
+        "prior_engagement": 0.317,
+        "sales_score": 0.18
+      },
+      {
+        "lead_id": "L0113",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 58,
+        "prior_engagement": 0.4,
+        "sales_score": 0.304
+      },
+      {
+        "lead_id": "L0114",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 59,
+        "prior_engagement": 0.483,
+        "sales_score": 0.457
+      },
+      {
+        "lead_id": "L0115",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 60,
+        "prior_engagement": 0.567,
+        "sales_score": 0.589
+      },
+      {
+        "lead_id": "L0116",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 61,
+        "prior_engagement": 0.65,
+        "sales_score": 0.624
+      },
+      {
+        "lead_id": "L0117",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 62,
+        "prior_engagement": 0.733,
+        "sales_score": 0.781
+      },
+      {
+        "lead_id": "L0118",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 63,
+        "prior_engagement": 0.817,
+        "sales_score": 0.93
+      },
+      {
+        "lead_id": "L0119",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 64,
+        "prior_engagement": 0.9,
+        "sales_score": 0.164
+      },
+      {
+        "lead_id": "L0120",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 5,
+        "prior_engagement": 0.15,
+        "sales_score": 0.306
+      },
+      {
+        "lead_id": "L0121",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 6,
+        "prior_engagement": 0.233,
+        "sales_score": 0.426
+      },
+      {
+        "lead_id": "L0122",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 7,
+        "prior_engagement": 0.317,
+        "sales_score": 0.519
+      },
+      {
+        "lead_id": "L0123",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 8,
+        "prior_engagement": 0.4,
+        "sales_score": 0.624
+      },
+      {
+        "lead_id": "L0124",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 9,
+        "prior_engagement": 0.483,
+        "sales_score": 0.84
+      },
+      {
+        "lead_id": "L0125",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 10,
+        "prior_engagement": 0.567,
+        "sales_score": 0.821
+      },
+      {
+        "lead_id": "L0126",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 11,
+        "prior_engagement": 0.65,
+        "sales_score": 0.286
+      },
+      {
+        "lead_id": "L0127",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 12,
+        "prior_engagement": 0.733,
+        "sales_score": 0.365
+      },
+      {
+        "lead_id": "L0128",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 13,
+        "prior_engagement": 0.817,
+        "sales_score": 0.4
+      },
+      {
+        "lead_id": "L0129",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 14,
+        "prior_engagement": 0.9,
+        "sales_score": 0.476
+      },
+      {
+        "lead_id": "L0130",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 15,
+        "prior_engagement": 0.15,
+        "sales_score": 0.592
+      },
+      {
+        "lead_id": "L0131",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 16,
+        "prior_engagement": 0.233,
+        "sales_score": 0.77
+      },
+      {
+        "lead_id": "L0132",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 17,
+        "prior_engagement": 0.317,
+        "sales_score": 0.839
+      },
+      {
+        "lead_id": "L0133",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 18,
+        "prior_engagement": 0.4,
+        "sales_score": 0.22
+      },
+      {
+        "lead_id": "L0134",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 19,
+        "prior_engagement": 0.483,
+        "sales_score": 0.241
+      },
+      {
+        "lead_id": "L0135",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 20,
+        "prior_engagement": 0.567,
+        "sales_score": 0.428
+      },
+      {
+        "lead_id": "L0136",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 21,
+        "prior_engagement": 0.65,
+        "sales_score": 0.463
+      },
+      {
+        "lead_id": "L0137",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 22,
+        "prior_engagement": 0.733,
+        "sales_score": 0.699
+      },
+      {
+        "lead_id": "L0138",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 23,
+        "prior_engagement": 0.817,
+        "sales_score": 0.746
+      },
+      {
+        "lead_id": "L0139",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 24,
+        "prior_engagement": 0.9,
+        "sales_score": 0.888
+      },
+      {
+        "lead_id": "L0140",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 25,
+        "prior_engagement": 0.15,
+        "sales_score": 0.196
+      },
+      {
+        "lead_id": "L0141",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 26,
+        "prior_engagement": 0.233,
+        "sales_score": 0.348
+      },
+      {
+        "lead_id": "L0142",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 27,
+        "prior_engagement": 0.317,
+        "sales_score": 0.43
+      },
+      {
+        "lead_id": "L0143",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 28,
+        "prior_engagement": 0.4,
+        "sales_score": 0.497
+      },
+      {
+        "lead_id": "L0144",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 29,
+        "prior_engagement": 0.483,
+        "sales_score": 0.632
+      },
+      {
+        "lead_id": "L0145",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 30,
+        "prior_engagement": 0.567,
+        "sales_score": 0.767
+      },
+      {
+        "lead_id": "L0146",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 31,
+        "prior_engagement": 0.65,
+        "sales_score": 0.825
+      },
+      {
+        "lead_id": "L0147",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 32,
+        "prior_engagement": 0.733,
+        "sales_score": 0.222
+      },
+      {
+        "lead_id": "L0148",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 33,
+        "prior_engagement": 0.817,
+        "sales_score": 0.279
+      },
+      {
+        "lead_id": "L0149",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 34,
+        "prior_engagement": 0.9,
+        "sales_score": 0.457
+      },
+      {
+        "lead_id": "L0150",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 35,
+        "prior_engagement": 0.15,
+        "sales_score": 0.492
+      },
+      {
+        "lead_id": "L0151",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 36,
+        "prior_engagement": 0.233,
+        "sales_score": 0.59
+      },
+      {
+        "lead_id": "L0152",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 37,
+        "prior_engagement": 0.317,
+        "sales_score": 0.795
+      },
+      {
+        "lead_id": "L0153",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 38,
+        "prior_engagement": 0.4,
+        "sales_score": 0.923
+      },
+      {
+        "lead_id": "L0154",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 39,
+        "prior_engagement": 0.483,
+        "sales_score": 0.249
+      },
+      {
+        "lead_id": "L0155",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 40,
+        "prior_engagement": 0.567,
+        "sales_score": 0.366
+      },
+      {
+        "lead_id": "L0156",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 41,
+        "prior_engagement": 0.65,
+        "sales_score": 0.348
+      },
+      {
+        "lead_id": "L0157",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 42,
+        "prior_engagement": 0.733,
+        "sales_score": 0.558
+      },
+      {
+        "lead_id": "L0158",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 43,
+        "prior_engagement": 0.817,
+        "sales_score": 0.682
+      },
+      {
+        "lead_id": "L0159",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 44,
+        "prior_engagement": 0.9,
+        "sales_score": 0.703
+      },
+      {
+        "lead_id": "L0160",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 45,
+        "prior_engagement": 0.15,
+        "sales_score": 0.814
+      },
+      {
+        "lead_id": "L0161",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 46,
+        "prior_engagement": 0.233,
+        "sales_score": 0.119
+      },
+      {
+        "lead_id": "L0162",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 47,
+        "prior_engagement": 0.317,
+        "sales_score": 0.36
+      },
+      {
+        "lead_id": "L0163",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 48,
+        "prior_engagement": 0.4,
+        "sales_score": 0.432
+      },
+      {
+        "lead_id": "L0164",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 49,
+        "prior_engagement": 0.483,
+        "sales_score": 0.567
+      },
+      {
+        "lead_id": "L0165",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 50,
+        "prior_engagement": 0.567,
+        "sales_score": 0.663
+      },
+      {
+        "lead_id": "L0166",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 51,
+        "prior_engagement": 0.65,
+        "sales_score": 0.794
+      },
+      {
+        "lead_id": "L0167",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 52,
+        "prior_engagement": 0.733,
+        "sales_score": 0.898
+      },
+      {
+        "lead_id": "L0168",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 53,
+        "prior_engagement": 0.817,
+        "sales_score": 0.264
+      },
+      {
+        "lead_id": "L0169",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 54,
+        "prior_engagement": 0.9,
+        "sales_score": 0.286
+      },
+      {
+        "lead_id": "L0170",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 55,
+        "prior_engagement": 0.15,
+        "sales_score": 0.408
+      },
+      {
+        "lead_id": "L0171",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 56,
+        "prior_engagement": 0.233,
+        "sales_score": 0.57
+      },
+      {
+        "lead_id": "L0172",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 57,
+        "prior_engagement": 0.317,
+        "sales_score": 0.612
+      },
+      {
+        "lead_id": "L0173",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 58,
+        "prior_engagement": 0.4,
+        "sales_score": 0.776
+      },
+      {
+        "lead_id": "L0174",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 59,
+        "prior_engagement": 0.483,
+        "sales_score": 0.916
+      },
+      {
+        "lead_id": "L0175",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 60,
+        "prior_engagement": 0.567,
+        "sales_score": 0.219
+      },
+      {
+        "lead_id": "L0176",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 61,
+        "prior_engagement": 0.65,
+        "sales_score": 0.303
+      },
+      {
+        "lead_id": "L0177",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 62,
+        "prior_engagement": 0.733,
+        "sales_score": 0.389
+      },
+      {
+        "lead_id": "L0178",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 63,
+        "prior_engagement": 0.817,
+        "sales_score": 0.55
+      },
+      {
+        "lead_id": "L0179",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 64,
+        "prior_engagement": 0.9,
+        "sales_score": 0.568
+      },
+      {
+        "lead_id": "L0180",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 5,
+        "prior_engagement": 0.15,
+        "sales_score": 0.764
+      },
+      {
+        "lead_id": "L0181",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 6,
+        "prior_engagement": 0.233,
+        "sales_score": 0.834
+      },
+      {
+        "lead_id": "L0182",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 7,
+        "prior_engagement": 0.317,
+        "sales_score": 0.219
+      },
+      {
+        "lead_id": "L0183",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 8,
+        "prior_engagement": 0.4,
+        "sales_score": 0.32
+      },
+      {
+        "lead_id": "L0184",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 9,
+        "prior_engagement": 0.483,
+        "sales_score": 0.467
+      },
+      {
+        "lead_id": "L0185",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 10,
+        "prior_engagement": 0.567,
+        "sales_score": 0.585
+      },
+      {
+        "lead_id": "L0186",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 11,
+        "prior_engagement": 0.65,
+        "sales_score": 0.679
+      },
+      {
+        "lead_id": "L0187",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 12,
+        "prior_engagement": 0.733,
+        "sales_score": 0.789
+      },
+      {
+        "lead_id": "L0188",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 13,
+        "prior_engagement": 0.817,
+        "sales_score": 0.81
+      },
+      {
+        "lead_id": "L0189",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 14,
+        "prior_engagement": 0.9,
+        "sales_score": 0.198
+      },
+      {
+        "lead_id": "L0190",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 15,
+        "prior_engagement": 0.15,
+        "sales_score": 0.26
+      },
+      {
+        "lead_id": "L0191",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 16,
+        "prior_engagement": 0.233,
+        "sales_score": 0.461
+      },
+      {
+        "lead_id": "L0192",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 17,
+        "prior_engagement": 0.317,
+        "sales_score": 0.558
+      },
+      {
+        "lead_id": "L0193",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 18,
+        "prior_engagement": 0.4,
+        "sales_score": 0.615
+      },
+      {
+        "lead_id": "L0194",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 19,
+        "prior_engagement": 0.483,
+        "sales_score": 0.702
+      },
+      {
+        "lead_id": "L0195",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 20,
+        "prior_engagement": 0.567,
+        "sales_score": 0.862
+      },
+      {
+        "lead_id": "L0196",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 21,
+        "prior_engagement": 0.65,
+        "sales_score": 0.187
+      },
+      {
+        "lead_id": "L0197",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 22,
+        "prior_engagement": 0.733,
+        "sales_score": 0.341
+      },
+      {
+        "lead_id": "L0198",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 23,
+        "prior_engagement": 0.817,
+        "sales_score": 0.406
+      },
+      {
+        "lead_id": "L0199",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 24,
+        "prior_engagement": 0.9,
+        "sales_score": 0.558
+      },
+      {
+        "lead_id": "L0200",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 25,
+        "prior_engagement": 0.15,
+        "sales_score": 0.74
+      },
+      {
+        "lead_id": "L0201",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 26,
+        "prior_engagement": 0.233,
+        "sales_score": 0.766
+      },
+      {
+        "lead_id": "L0202",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 27,
+        "prior_engagement": 0.317,
+        "sales_score": 0.907
+      },
+      {
+        "lead_id": "L0203",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 28,
+        "prior_engagement": 0.4,
+        "sales_score": 0.155
+      },
+      {
+        "lead_id": "L0204",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 29,
+        "prior_engagement": 0.483,
+        "sales_score": 0.339
+      },
+      {
+        "lead_id": "L0205",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 30,
+        "prior_engagement": 0.567,
+        "sales_score": 0.351
+      },
+      {
+        "lead_id": "L0206",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 31,
+        "prior_engagement": 0.65,
+        "sales_score": 0.533
+      },
+      {
+        "lead_id": "L0207",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 32,
+        "prior_engagement": 0.733,
+        "sales_score": 0.741
+      },
+      {
+        "lead_id": "L0208",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 33,
+        "prior_engagement": 0.817,
+        "sales_score": 0.688
+      },
+      {
+        "lead_id": "L0209",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 34,
+        "prior_engagement": 0.9,
+        "sales_score": 0.871
+      },
+      {
+        "lead_id": "L0210",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 35,
+        "prior_engagement": 0.15,
+        "sales_score": 0.248
+      },
+      {
+        "lead_id": "L0211",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 36,
+        "prior_engagement": 0.233,
+        "sales_score": 0.289
+      },
+      {
+        "lead_id": "L0212",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 37,
+        "prior_engagement": 0.317,
+        "sales_score": 0.394
+      },
+      {
+        "lead_id": "L0213",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 38,
+        "prior_engagement": 0.4,
+        "sales_score": 0.552
+      },
+      {
+        "lead_id": "L0214",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 39,
+        "prior_engagement": 0.483,
+        "sales_score": 0.694
+      },
+      {
+        "lead_id": "L0215",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 40,
+        "prior_engagement": 0.567,
+        "sales_score": 0.74
+      },
+      {
+        "lead_id": "L0216",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 41,
+        "prior_engagement": 0.65,
+        "sales_score": 0.899
+      },
+      {
+        "lead_id": "L0217",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 42,
+        "prior_engagement": 0.733,
+        "sales_score": 0.138
+      },
+      {
+        "lead_id": "L0218",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 43,
+        "prior_engagement": 0.817,
+        "sales_score": 0.296
+      },
+      {
+        "lead_id": "L0219",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 44,
+        "prior_engagement": 0.9,
+        "sales_score": 0.362
+      },
+      {
+        "lead_id": "L0220",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 45,
+        "prior_engagement": 0.15,
+        "sales_score": 0.508
+      },
+      {
+        "lead_id": "L0221",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 46,
+        "prior_engagement": 0.233,
+        "sales_score": 0.636
+      },
+      {
+        "lead_id": "L0222",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 47,
+        "prior_engagement": 0.317,
+        "sales_score": 0.782
+      },
+      {
+        "lead_id": "L0223",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 48,
+        "prior_engagement": 0.4,
+        "sales_score": 0.894
+      },
+      {
+        "lead_id": "L0224",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 49,
+        "prior_engagement": 0.483,
+        "sales_score": 0.188
+      },
+      {
+        "lead_id": "L0225",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 50,
+        "prior_engagement": 0.567,
+        "sales_score": 0.301
+      },
+      {
+        "lead_id": "L0226",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 51,
+        "prior_engagement": 0.65,
+        "sales_score": 0.46
+      },
+      {
+        "lead_id": "L0227",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 52,
+        "prior_engagement": 0.733,
+        "sales_score": 0.53
+      },
+      {
+        "lead_id": "L0228",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 53,
+        "prior_engagement": 0.817,
+        "sales_score": 0.646
+      },
+      {
+        "lead_id": "L0229",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 54,
+        "prior_engagement": 0.9,
+        "sales_score": 0.74
+      },
+      {
+        "lead_id": "L0230",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 55,
+        "prior_engagement": 0.15,
+        "sales_score": 0.86
+      },
+      {
+        "lead_id": "L0231",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 56,
+        "prior_engagement": 0.233,
+        "sales_score": 0.154
+      },
+      {
+        "lead_id": "L0232",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 57,
+        "prior_engagement": 0.317,
+        "sales_score": 0.343
+      },
+      {
+        "lead_id": "L0233",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 58,
+        "prior_engagement": 0.4,
+        "sales_score": 0.409
+      },
+      {
+        "lead_id": "L0234",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 59,
+        "prior_engagement": 0.483,
+        "sales_score": 0.52
+      },
+      {
+        "lead_id": "L0235",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 60,
+        "prior_engagement": 0.567,
+        "sales_score": 0.559
+      },
+      {
+        "lead_id": "L0236",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 61,
+        "prior_engagement": 0.65,
+        "sales_score": 0.764
+      },
+      {
+        "lead_id": "L0237",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 62,
+        "prior_engagement": 0.733,
+        "sales_score": 0.887
+      },
+      {
+        "lead_id": "L0238",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 63,
+        "prior_engagement": 0.817,
+        "sales_score": 0.243
+      },
+      {
+        "lead_id": "L0239",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 64,
+        "prior_engagement": 0.9,
+        "sales_score": 0.322
+      },
+      {
+        "lead_id": "L0240",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 5,
+        "prior_engagement": 0.15,
+        "sales_score": 0.464
+      },
+      {
+        "lead_id": "L0241",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 6,
+        "prior_engagement": 0.233,
+        "sales_score": 0.503
+      },
+      {
+        "lead_id": "L0242",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 7,
+        "prior_engagement": 0.317,
+        "sales_score": 0.655
+      },
+      {
+        "lead_id": "L0243",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 8,
+        "prior_engagement": 0.4,
+        "sales_score": 0.744
+      },
+      {
+        "lead_id": "L0244",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 9,
+        "prior_engagement": 0.483,
+        "sales_score": 0.908
+      },
+      {
+        "lead_id": "L0245",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 10,
+        "prior_engagement": 0.567,
+        "sales_score": 0.128
+      },
+      {
+        "lead_id": "L0246",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 11,
+        "prior_engagement": 0.65,
+        "sales_score": 0.287
+      },
+      {
+        "lead_id": "L0247",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 12,
+        "prior_engagement": 0.733,
+        "sales_score": 0.459
+      },
+      {
+        "lead_id": "L0248",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 13,
+        "prior_engagement": 0.817,
+        "sales_score": 0.518
+      },
+      {
+        "lead_id": "L0249",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 14,
+        "prior_engagement": 0.9,
+        "sales_score": 0.628
+      },
+      {
+        "lead_id": "L0250",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 15,
+        "prior_engagement": 0.15,
+        "sales_score": 0.814
+      },
+      {
+        "lead_id": "L0251",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 16,
+        "prior_engagement": 0.233,
+        "sales_score": 0.823
+      },
+      {
+        "lead_id": "L0252",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 17,
+        "prior_engagement": 0.317,
+        "sales_score": 0.192
+      },
+      {
+        "lead_id": "L0253",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 18,
+        "prior_engagement": 0.4,
+        "sales_score": 0.389
+      },
+      {
+        "lead_id": "L0254",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 19,
+        "prior_engagement": 0.483,
+        "sales_score": 0.467
+      },
+      {
+        "lead_id": "L0255",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 20,
+        "prior_engagement": 0.567,
+        "sales_score": 0.581
+      },
+      {
+        "lead_id": "L0256",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 21,
+        "prior_engagement": 0.65,
+        "sales_score": 0.634
+      },
+      {
+        "lead_id": "L0257",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 22,
+        "prior_engagement": 0.733,
+        "sales_score": 0.763
+      },
+      {
+        "lead_id": "L0258",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 23,
+        "prior_engagement": 0.817,
+        "sales_score": 0.834
+      },
+      {
+        "lead_id": "L0259",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 24,
+        "prior_engagement": 0.9,
+        "sales_score": 0.116
+      },
+      {
+        "lead_id": "L0260",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 25,
+        "prior_engagement": 0.15,
+        "sales_score": 0.361
+      },
+      {
+        "lead_id": "L0261",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 26,
+        "prior_engagement": 0.233,
+        "sales_score": 0.417
+      },
+      {
+        "lead_id": "L0262",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 27,
+        "prior_engagement": 0.317,
+        "sales_score": 0.556
+      },
+      {
+        "lead_id": "L0263",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 28,
+        "prior_engagement": 0.4,
+        "sales_score": 0.621
+      },
+      {
+        "lead_id": "L0264",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 29,
+        "prior_engagement": 0.483,
+        "sales_score": 0.762
+      },
+      {
+        "lead_id": "L0265",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 30,
+        "prior_engagement": 0.567,
+        "sales_score": 0.876
+      },
+      {
+        "lead_id": "L0266",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 31,
+        "prior_engagement": 0.65,
+        "sales_score": 0.241
+      },
+      {
+        "lead_id": "L0267",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 32,
+        "prior_engagement": 0.733,
+        "sales_score": 0.3
+      },
+      {
+        "lead_id": "L0268",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 33,
+        "prior_engagement": 0.817,
+        "sales_score": 0.433
+      },
+      {
+        "lead_id": "L0269",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 34,
+        "prior_engagement": 0.9,
+        "sales_score": 0.546
+      },
+      {
+        "lead_id": "L0270",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 35,
+        "prior_engagement": 0.15,
+        "sales_score": 0.636
+      },
+      {
+        "lead_id": "L0271",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 36,
+        "prior_engagement": 0.233,
+        "sales_score": 0.717
+      },
+      {
+        "lead_id": "L0272",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 37,
+        "prior_engagement": 0.317,
+        "sales_score": 0.846
+      },
+      {
+        "lead_id": "L0273",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 38,
+        "prior_engagement": 0.4,
+        "sales_score": 0.164
+      },
+      {
+        "lead_id": "L0274",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 39,
+        "prior_engagement": 0.483,
+        "sales_score": 0.259
+      },
+      {
+        "lead_id": "L0275",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 40,
+        "prior_engagement": 0.567,
+        "sales_score": 0.414
+      },
+      {
+        "lead_id": "L0276",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 41,
+        "prior_engagement": 0.65,
+        "sales_score": 0.566
+      },
+      {
+        "lead_id": "L0277",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 42,
+        "prior_engagement": 0.733,
+        "sales_score": 0.574
+      },
+      {
+        "lead_id": "L0278",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 43,
+        "prior_engagement": 0.817,
+        "sales_score": 0.736
+      },
+      {
+        "lead_id": "L0279",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 44,
+        "prior_engagement": 0.9,
+        "sales_score": 0.836
+      },
+      {
+        "lead_id": "L0280",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 45,
+        "prior_engagement": 0.15,
+        "sales_score": 0.247
+      },
+      {
+        "lead_id": "L0281",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 46,
+        "prior_engagement": 0.233,
+        "sales_score": 0.314
+      },
+      {
+        "lead_id": "L0282",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 47,
+        "prior_engagement": 0.317,
+        "sales_score": 0.425
+      },
+      {
+        "lead_id": "L0283",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 48,
+        "prior_engagement": 0.4,
+        "sales_score": 0.537
+      },
+      {
+        "lead_id": "L0284",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 49,
+        "prior_engagement": 0.483,
+        "sales_score": 0.64
+      },
+      {
+        "lead_id": "L0285",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 50,
+        "prior_engagement": 0.567,
+        "sales_score": 0.718
+      },
+      {
+        "lead_id": "L0286",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 51,
+        "prior_engagement": 0.65,
+        "sales_score": 0.876
+      },
+      {
+        "lead_id": "L0287",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 52,
+        "prior_engagement": 0.733,
+        "sales_score": 0.188
+      },
+      {
+        "lead_id": "L0288",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 53,
+        "prior_engagement": 0.817,
+        "sales_score": 0.279
+      },
+      {
+        "lead_id": "L0289",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 54,
+        "prior_engagement": 0.9,
+        "sales_score": 0.414
+      },
+      {
+        "lead_id": "L0290",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 55,
+        "prior_engagement": 0.15,
+        "sales_score": 0.561
+      },
+      {
+        "lead_id": "L0291",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 56,
+        "prior_engagement": 0.233,
+        "sales_score": 0.55
+      },
+      {
+        "lead_id": "L0292",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 57,
+        "prior_engagement": 0.317,
+        "sales_score": 0.762
+      },
+      {
+        "lead_id": "L0293",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 58,
+        "prior_engagement": 0.4,
+        "sales_score": 0.888
+      },
+      {
+        "lead_id": "L0294",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 59,
+        "prior_engagement": 0.483,
+        "sales_score": 0.235
+      },
+      {
+        "lead_id": "L0295",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 60,
+        "prior_engagement": 0.567,
+        "sales_score": 0.363
+      },
+      {
+        "lead_id": "L0296",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 61,
+        "prior_engagement": 0.65,
+        "sales_score": 0.435
+      },
+      {
+        "lead_id": "L0297",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 62,
+        "prior_engagement": 0.733,
+        "sales_score": 0.544
+      },
+      {
+        "lead_id": "L0298",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 63,
+        "prior_engagement": 0.817,
+        "sales_score": 0.652
+      },
+      {
+        "lead_id": "L0299",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 64,
+        "prior_engagement": 0.9,
+        "sales_score": 0.73
+      },
+      {
+        "lead_id": "L0300",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 5,
+        "prior_engagement": 0.15,
+        "sales_score": 0.853
+      },
+      {
+        "lead_id": "L0301",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 6,
+        "prior_engagement": 0.233,
+        "sales_score": 0.211
+      },
+      {
+        "lead_id": "L0302",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 7,
+        "prior_engagement": 0.317,
+        "sales_score": 0.288
+      },
+      {
+        "lead_id": "L0303",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 8,
+        "prior_engagement": 0.4,
+        "sales_score": 0.429
+      },
+      {
+        "lead_id": "L0304",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 9,
+        "prior_engagement": 0.483,
+        "sales_score": 0.562
+      },
+      {
+        "lead_id": "L0305",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 10,
+        "prior_engagement": 0.567,
+        "sales_score": 0.584
+      },
+      {
+        "lead_id": "L0306",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 11,
+        "prior_engagement": 0.65,
+        "sales_score": 0.743
+      },
+      {
+        "lead_id": "L0307",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 12,
+        "prior_engagement": 0.733,
+        "sales_score": 0.881
+      },
+      {
+        "lead_id": "L0308",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 13,
+        "prior_engagement": 0.817,
+        "sales_score": 0.225
+      },
+      {
+        "lead_id": "L0309",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 14,
+        "prior_engagement": 0.9,
+        "sales_score": 0.378
+      },
+      {
+        "lead_id": "L0310",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 15,
+        "prior_engagement": 0.15,
+        "sales_score": 0.36
+      },
+      {
+        "lead_id": "L0311",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 16,
+        "prior_engagement": 0.233,
+        "sales_score": 0.541
+      },
+      {
+        "lead_id": "L0312",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 17,
+        "prior_engagement": 0.317,
+        "sales_score": 0.581
+      },
+      {
+        "lead_id": "L0313",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 18,
+        "prior_engagement": 0.4,
+        "sales_score": 0.672
+      },
+      {
+        "lead_id": "L0314",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 19,
+        "prior_engagement": 0.483,
+        "sales_score": 0.836
+      },
+      {
+        "lead_id": "L0315",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 20,
+        "prior_engagement": 0.567,
+        "sales_score": 0.206
+      },
+      {
+        "lead_id": "L0316",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 21,
+        "prior_engagement": 0.65,
+        "sales_score": 0.304
+      },
+      {
+        "lead_id": "L0317",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 22,
+        "prior_engagement": 0.733,
+        "sales_score": 0.439
+      },
+      {
+        "lead_id": "L0318",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 23,
+        "prior_engagement": 0.817,
+        "sales_score": 0.548
+      },
+      {
+        "lead_id": "L0319",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 24,
+        "prior_engagement": 0.9,
+        "sales_score": 0.677
+      },
+      {
+        "lead_id": "L0320",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 25,
+        "prior_engagement": 0.15,
+        "sales_score": 0.769
+      },
+      {
+        "lead_id": "L0321",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 26,
+        "prior_engagement": 0.233,
+        "sales_score": 0.86
+      },
+      {
+        "lead_id": "L0322",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 27,
+        "prior_engagement": 0.317,
+        "sales_score": 0.159
+      },
+      {
+        "lead_id": "L0323",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 28,
+        "prior_engagement": 0.4,
+        "sales_score": 0.274
+      },
+      {
+        "lead_id": "L0324",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 29,
+        "prior_engagement": 0.483,
+        "sales_score": 0.469
+      },
+      {
+        "lead_id": "L0325",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 30,
+        "prior_engagement": 0.567,
+        "sales_score": 0.568
+      },
+      {
+        "lead_id": "L0326",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 31,
+        "prior_engagement": 0.65,
+        "sales_score": 0.583
+      },
+      {
+        "lead_id": "L0327",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 32,
+        "prior_engagement": 0.733,
+        "sales_score": 0.748
+      },
+      {
+        "lead_id": "L0328",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 33,
+        "prior_engagement": 0.817,
+        "sales_score": 0.849
+      },
+      {
+        "lead_id": "L0329",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 34,
+        "prior_engagement": 0.9,
+        "sales_score": 0.231
+      },
+      {
+        "lead_id": "L0330",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 35,
+        "prior_engagement": 0.15,
+        "sales_score": 0.309
+      },
+      {
+        "lead_id": "L0331",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 36,
+        "prior_engagement": 0.233,
+        "sales_score": 0.409
+      },
+      {
+        "lead_id": "L0332",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 37,
+        "prior_engagement": 0.317,
+        "sales_score": 0.517
+      },
+      {
+        "lead_id": "L0333",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 38,
+        "prior_engagement": 0.4,
+        "sales_score": 0.662
+      },
+      {
+        "lead_id": "L0334",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 39,
+        "prior_engagement": 0.483,
+        "sales_score": 0.765
+      },
+      {
+        "lead_id": "L0335",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 40,
+        "prior_engagement": 0.567,
+        "sales_score": 0.859
+      },
+      {
+        "lead_id": "L0336",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 41,
+        "prior_engagement": 0.65,
+        "sales_score": 0.264
+      },
+      {
+        "lead_id": "L0337",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 42,
+        "prior_engagement": 0.733,
+        "sales_score": 0.348
+      },
+      {
+        "lead_id": "L0338",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 43,
+        "prior_engagement": 0.817,
+        "sales_score": 0.452
+      },
+      {
+        "lead_id": "L0339",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 44,
+        "prior_engagement": 0.9,
+        "sales_score": 0.512
+      },
+      {
+        "lead_id": "L0340",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 45,
+        "prior_engagement": 0.15,
+        "sales_score": 0.678
+      },
+      {
+        "lead_id": "L0341",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 46,
+        "prior_engagement": 0.233,
+        "sales_score": 0.868
+      },
+      {
+        "lead_id": "L0342",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 47,
+        "prior_engagement": 0.317,
+        "sales_score": 0.831
+      },
+      {
+        "lead_id": "L0343",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 48,
+        "prior_engagement": 0.4,
+        "sales_score": 0.113
+      },
+      {
+        "lead_id": "L0344",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 49,
+        "prior_engagement": 0.483,
+        "sales_score": 0.327
+      },
+      {
+        "lead_id": "L0345",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 50,
+        "prior_engagement": 0.567,
+        "sales_score": 0.446
+      },
+      {
+        "lead_id": "L0346",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 51,
+        "prior_engagement": 0.65,
+        "sales_score": 0.486
+      },
+      {
+        "lead_id": "L0347",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 52,
+        "prior_engagement": 0.733,
+        "sales_score": 0.606
+      },
+      {
+        "lead_id": "L0348",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 53,
+        "prior_engagement": 0.817,
+        "sales_score": 0.81
+      },
+      {
+        "lead_id": "L0349",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 54,
+        "prior_engagement": 0.9,
+        "sales_score": 0.742
+      },
+      {
+        "lead_id": "L0350",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 55,
+        "prior_engagement": 0.15,
+        "sales_score": 0.229
+      },
+      {
+        "lead_id": "L0351",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 56,
+        "prior_engagement": 0.233,
+        "sales_score": 0.271
+      },
+      {
+        "lead_id": "L0352",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 57,
+        "prior_engagement": 0.317,
+        "sales_score": 0.4
+      },
+      {
+        "lead_id": "L0353",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 58,
+        "prior_engagement": 0.4,
+        "sales_score": 0.571
+      },
+      {
+        "lead_id": "L0354",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 59,
+        "prior_engagement": 0.483,
+        "sales_score": 0.592
+      },
+      {
+        "lead_id": "L0355",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 60,
+        "prior_engagement": 0.567,
+        "sales_score": 0.785
+      },
+      {
+        "lead_id": "L0356",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 61,
+        "prior_engagement": 0.65,
+        "sales_score": 0.815
+      },
+      {
+        "lead_id": "L0357",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 62,
+        "prior_engagement": 0.733,
+        "sales_score": 0.148
+      },
+      {
+        "lead_id": "L0358",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 63,
+        "prior_engagement": 0.817,
+        "sales_score": 0.308
+      },
+      {
+        "lead_id": "L0359",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 64,
+        "prior_engagement": 0.9,
+        "sales_score": 0.362
+      },
+      {
+        "lead_id": "L0360",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 5,
+        "prior_engagement": 0.15,
+        "sales_score": 0.565
+      },
+      {
+        "lead_id": "L0361",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 6,
+        "prior_engagement": 0.233,
+        "sales_score": 0.56
+      },
+      {
+        "lead_id": "L0362",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 7,
+        "prior_engagement": 0.317,
+        "sales_score": 0.725
+      },
+      {
+        "lead_id": "L0363",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 8,
+        "prior_engagement": 0.4,
+        "sales_score": 0.861
+      },
+      {
+        "lead_id": "L0364",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 9,
+        "prior_engagement": 0.483,
+        "sales_score": 0.176
+      },
+      {
+        "lead_id": "L0365",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 10,
+        "prior_engagement": 0.567,
+        "sales_score": 0.37
+      },
+      {
+        "lead_id": "L0366",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 11,
+        "prior_engagement": 0.65,
+        "sales_score": 0.456
+      },
+      {
+        "lead_id": "L0367",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 12,
+        "prior_engagement": 0.733,
+        "sales_score": 0.566
+      },
+      {
+        "lead_id": "L0368",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 13,
+        "prior_engagement": 0.817,
+        "sales_score": 0.683
+      },
+      {
+        "lead_id": "L0369",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 14,
+        "prior_engagement": 0.9,
+        "sales_score": 0.721
+      },
+      {
+        "lead_id": "L0370",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 15,
+        "prior_engagement": 0.15,
+        "sales_score": 0.815
+      },
+      {
+        "lead_id": "L0371",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 16,
+        "prior_engagement": 0.233,
+        "sales_score": 0.166
+      },
+      {
+        "lead_id": "L0372",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 17,
+        "prior_engagement": 0.317,
+        "sales_score": 0.278
+      },
+      {
+        "lead_id": "L0373",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 18,
+        "prior_engagement": 0.4,
+        "sales_score": 0.326
+      },
+      {
+        "lead_id": "L0374",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 19,
+        "prior_engagement": 0.483,
+        "sales_score": 0.576
+      },
+      {
+        "lead_id": "L0375",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 20,
+        "prior_engagement": 0.567,
+        "sales_score": 0.578
+      },
+      {
+        "lead_id": "L0376",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 21,
+        "prior_engagement": 0.65,
+        "sales_score": 0.834
+      },
+      {
+        "lead_id": "L0377",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 22,
+        "prior_engagement": 0.733,
+        "sales_score": 0.902
+      },
+      {
+        "lead_id": "L0378",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 23,
+        "prior_engagement": 0.817,
+        "sales_score": 0.237
+      },
+      {
+        "lead_id": "L0379",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 24,
+        "prior_engagement": 0.9,
+        "sales_score": 0.317
+      },
+      {
+        "lead_id": "L0380",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 25,
+        "prior_engagement": 0.15,
+        "sales_score": 0.38
+      },
+      {
+        "lead_id": "L0381",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 26,
+        "prior_engagement": 0.233,
+        "sales_score": 0.493
+      },
+      {
+        "lead_id": "L0382",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 27,
+        "prior_engagement": 0.317,
+        "sales_score": 0.612
+      },
+      {
+        "lead_id": "L0383",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 28,
+        "prior_engagement": 0.4,
+        "sales_score": 0.748
+      },
+      {
+        "lead_id": "L0384",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 29,
+        "prior_engagement": 0.483,
+        "sales_score": 0.885
+      },
+      {
+        "lead_id": "L0385",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 30,
+        "prior_engagement": 0.567,
+        "sales_score": 0.109
+      },
+      {
+        "lead_id": "L0386",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 31,
+        "prior_engagement": 0.65,
+        "sales_score": 0.265
+      },
+      {
+        "lead_id": "L0387",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 32,
+        "prior_engagement": 0.733,
+        "sales_score": 0.433
+      },
+      {
+        "lead_id": "L0388",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 33,
+        "prior_engagement": 0.817,
+        "sales_score": 0.474
+      },
+      {
+        "lead_id": "L0389",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 34,
+        "prior_engagement": 0.9,
+        "sales_score": 0.603
+      },
+      {
+        "lead_id": "L0390",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 35,
+        "prior_engagement": 0.15,
+        "sales_score": 0.764
+      },
+      {
+        "lead_id": "L0391",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 36,
+        "prior_engagement": 0.233,
+        "sales_score": 0.871
+      },
+      {
+        "lead_id": "L0392",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 37,
+        "prior_engagement": 0.317,
+        "sales_score": 0.158
+      },
+      {
+        "lead_id": "L0393",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 38,
+        "prior_engagement": 0.4,
+        "sales_score": 0.249
+      },
+      {
+        "lead_id": "L0394",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 39,
+        "prior_engagement": 0.483,
+        "sales_score": 0.399
+      },
+      {
+        "lead_id": "L0395",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 40,
+        "prior_engagement": 0.567,
+        "sales_score": 0.455
+      },
+      {
+        "lead_id": "L0396",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 41,
+        "prior_engagement": 0.65,
+        "sales_score": 0.606
+      },
+      {
+        "lead_id": "L0397",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 42,
+        "prior_engagement": 0.733,
+        "sales_score": 0.742
+      },
+      {
+        "lead_id": "L0398",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 43,
+        "prior_engagement": 0.817,
+        "sales_score": 0.799
+      },
+      {
+        "lead_id": "L0399",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 44,
+        "prior_engagement": 0.9,
+        "sales_score": 0.184
+      },
+      {
+        "lead_id": "L0400",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 45,
+        "prior_engagement": 0.15,
+        "sales_score": 0.302
+      },
+      {
+        "lead_id": "L0401",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 46,
+        "prior_engagement": 0.233,
+        "sales_score": 0.367
+      },
+      {
+        "lead_id": "L0402",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 47,
+        "prior_engagement": 0.317,
+        "sales_score": 0.502
+      },
+      {
+        "lead_id": "L0403",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 48,
+        "prior_engagement": 0.4,
+        "sales_score": 0.583
+      },
+      {
+        "lead_id": "L0404",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 49,
+        "prior_engagement": 0.483,
+        "sales_score": 0.766
+      },
+      {
+        "lead_id": "L0405",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 1,
+        "employee_count": 50,
+        "prior_engagement": 0.567,
+        "sales_score": 0.825
+      },
+      {
+        "lead_id": "L0406",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 51,
+        "prior_engagement": 0.65,
+        "sales_score": 0.216
+      },
+      {
+        "lead_id": "L0407",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 52,
+        "prior_engagement": 0.733,
+        "sales_score": 0.31
+      },
+      {
+        "lead_id": "L0408",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 53,
+        "prior_engagement": 0.817,
+        "sales_score": 0.438
+      },
+      {
+        "lead_id": "L0409",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 54,
+        "prior_engagement": 0.9,
+        "sales_score": 0.463
+      },
+      {
+        "lead_id": "L0410",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 55,
+        "prior_engagement": 0.15,
+        "sales_score": 0.58
+      },
+      {
+        "lead_id": "L0411",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 56,
+        "prior_engagement": 0.233,
+        "sales_score": 0.814
+      },
+      {
+        "lead_id": "L0412",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 57,
+        "prior_engagement": 0.317,
+        "sales_score": 0.889
+      },
+      {
+        "lead_id": "L0413",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 58,
+        "prior_engagement": 0.4,
+        "sales_score": 0.277
+      },
+      {
+        "lead_id": "L0414",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 59,
+        "prior_engagement": 0.483,
+        "sales_score": 0.334
+      },
+      {
+        "lead_id": "L0415",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 60,
+        "prior_engagement": 0.567,
+        "sales_score": 0.452
+      },
+      {
+        "lead_id": "L0416",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 61,
+        "prior_engagement": 0.65,
+        "sales_score": 0.552
+      },
+      {
+        "lead_id": "L0417",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 0,
+        "employee_count": 62,
+        "prior_engagement": 0.733,
+        "sales_score": 0.639
+      },
+      {
+        "lead_id": "L0418",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 63,
+        "prior_engagement": 0.817,
+        "sales_score": 0.858
+      },
+      {
+        "lead_id": "L0419",
+        "white_glove_onboarding": 1,
+        "paid_conversion_30d": 1,
+        "employee_count": 64,
+        "prior_engagement": 0.9,
+        "sales_score": 0.812
+      },
+      {
+        "lead_id": "L0420",
+        "white_glove_onboarding": 0,
+        "paid_conversion_30d": 0,
+        "employee_count": 5,
+        "prior_engagement": 0.15,
+        "sales_score": 0.284
+      }
+    ],
+    "data_structure": "cross_sectional",
+    "unit_key": "lead_id",
+    "treatment_key": "white_glove_onboarding",
+    "outcome_key": "paid_conversion_30d",
+    "covariate_keys": [
+      "employee_count",
+      "prior_engagement",
+      "sales_score"
+    ],
+    "notes": [
+      "Constructed lead-level observational ABT.",
+      "Treatment is observed, so matching diagnostics are required before causal language."
+    ]
+  },
+  "strategy": {
+    "name": "Nearest-neighbor matching",
+    "estimator": "nearest_neighbor_matching",
+    "rationale": "Selected Nearest-neighbor matching from ABT data structure cross_sectional.",
+    "assumptions": [
+      "observed confounding only",
+      "overlap",
+      "pre-treatment covariates"
+    ],
+    "estimand": "ATT"
+  },
+  "estimate": {
+    "effect": 0.008547008547008548,
+    "ci_low": -0.08547008547008547,
+    "ci_high": 0.08974358974358974,
+    "treated_units": 234,
+    "control_units": 117,
+    "details": {
+      "estimator": "nearest_neighbor_matching",
+      "matched_pairs": 234,
+      "mean_match_distance": 0.4320171818315295
+    }
+  },
+  "diagnostics": {
+    "max_standardized_mean_difference": 0.04014735801023085,
+    "placebo_effect": 0,
+    "overlap_score": 0.7948717948717948,
+    "pretrend_gap": 0,
+    "passed": {
+      "balance": true,
+      "pretrend": true,
+      "placebo": true,
+      "overlap": true
+    },
+    "notes": [
+      "Max standardized mean difference across numeric covariates: 0.040.",
+      "Pre-period placebo gap: 0.000.",
+      "Treated/control overlap score: 0.795.",
+      "Data structure: cross_sectional."
+    ]
+  },
+  "reliability_gates": [
+    {
+      "label": "Problem formulation",
+      "passed": true,
+      "evidence": "Estimand is ATT for qualified leads."
+    },
+    {
+      "label": "Data discovery",
+      "passed": true,
+      "evidence": "Profiled 420 rows across 7 fields."
+    },
+    {
+      "label": "ABT construction",
+      "passed": true,
+      "evidence": "Built 420 cross_sectional rows with 3 covariates."
+    },
+    {
+      "label": "Identification strategy",
+      "passed": true,
+      "evidence": "Selected Nearest-neighbor matching from ABT data structure cross_sectional."
+    },
+    {
+      "label": "Diagnostics",
+      "passed": true,
+      "evidence": "Max standardized mean difference across numeric covariates: 0.040.; Pre-period placebo gap: 0.000.; Treated/control overlap score: 0.795.; Data structure: cross_sectional."
+    },
+    {
+      "label": "Uncertainty communication",
+      "passed": true,
+      "evidence": "Bootstrap 95% interval: -0.085 to 0.090."
+    }
+  ],
+  "claim_strength": "causal, assumptions documented",
+  "stakeholder_report": "Causal conclusion\n\nQuestion: Did white-glove onboarding increase first-month paid conversion among qualified leads?\n\nDecision: decide whether to continue, revise, or stop.\n\nFinding: white_glove_onboarding increased paid_conversion_30d by 0.9 percentage points (95% interval: -8.5 to 9.0).\n\nDesign: Nearest-neighbor matching. Selected Nearest-neighbor matching from ABT data structure cross_sectional.\n\nEstimator: nearest_neighbor_matching.\n\nReliability: causal, assumptions documented. All required gates passed.\n\nKey diagnostics:\n- Max standardized mean difference: 0.040\n- Pretrend gap: 0.000\n- Placebo effect: 0.000\n- Overlap score: 0.795\n\nPost-estimation follow-up:\n- power_mde_check: Quantify whether the study was powered to detect business-relevant effects before interpreting a null estimate.\n- subgroup_hte_scan: Check whether the average effect masks larger effects for pre-treatment segments.\n",
+  "post_estimation": {
+    "triggered": true,
+    "trigger_reasons": [
+      "Estimated interval includes zero; a null result may reflect low power or heterogeneous effects.",
+      "Point estimate is near zero relative to the outcome scale."
+    ],
+    "recommended_actions": [
+      {
+        "action": "power_mde_check",
+        "trigger": "effect interval includes zero",
+        "rationale": "Quantify whether the study was powered to detect business-relevant effects before interpreting a null estimate.",
+        "required_fields": [
+          "white_glove_onboarding",
+          "paid_conversion_30d",
+          "lead_id"
+        ],
+        "priority": 1,
+        "claim_limit": "Do not interpret a null estimate as no effect until detectable effect size is compared with business MDE.",
+        "details": {
+          "mde_80_power": 0.13272653948250496,
+          "interpretation": "Approximate 80% power MDE is 0.1327 outcome units."
+        }
+      },
+      {
+        "action": "subgroup_hte_scan",
+        "trigger": "uncertain or heterogeneous effect should be explored by segment",
+        "rationale": "Check whether the average effect masks larger effects for pre-treatment segments.",
+        "required_fields": [
+          "white_glove_onboarding",
+          "paid_conversion_30d",
+          "prior_engagement"
+        ],
+        "priority": 2,
+        "claim_limit": "Treat subgroup findings as exploratory unless pre-specified or corrected for multiple testing.",
+        "details": {
+          "segments": [
+            "prior_engagement"
+          ],
+          "minimum_subgroup_size": 30
+        }
+      }
+    ],
+    "summary": "Triggered 2 follow-up action(s): power_mde_check, subgroup_hte_scan. These are hypotheses to test, not causal explanations."
+  }
+}

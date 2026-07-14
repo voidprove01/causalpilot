@@ -1,0 +1,931 @@
+{
+  "question": {
+    "raw_question": "Did the sitewide merchandising campaign increase weekly GMV after launch?",
+    "treatment": "candidate business intervention",
+    "outcome": "business success metric",
+    "unit": "analysis unit unknown",
+    "population": "eligible users or customers",
+    "decision": "decide whether to continue, revise, or stop",
+    "estimand": "post-intervention average impact"
+  },
+  "data_discovery": {
+    "row_count": 84,
+    "fields": [
+      "series_id",
+      "week",
+      "post_period",
+      "sitewide_campaign",
+      "weekly_gmv",
+      "search_interest_index",
+      "competitor_price_index"
+    ],
+    "missingness": {
+      "series_id": 0.0,
+      "week": 0.0,
+      "post_period": 0.0,
+      "sitewide_campaign": 0.0,
+      "weekly_gmv": 0.0,
+      "search_interest_index": 0.0,
+      "competitor_price_index": 0.0
+    },
+    "candidate_treatment_fields": [],
+    "candidate_outcome_fields": [
+      "weekly_gmv"
+    ],
+    "candidate_time_fields": [
+      "week"
+    ],
+    "notes": [
+      "Detected fields: series_id, week, post_period, sitewide_campaign, weekly_gmv, search_interest_index, competitor_price_index.",
+      "No missingness found in demo data."
+    ]
+  },
+  "abt": {
+    "rows": [
+      {
+        "series_id": "marketplace_total",
+        "week": 1,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 175619.02,
+        "search_interest_index": 55.526,
+        "competitor_price_index": 44.608
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 2,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 176118.0,
+        "search_interest_index": 54.914,
+        "competitor_price_index": 45.576
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 3,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 183006.0,
+        "search_interest_index": 56.375,
+        "competitor_price_index": 44.177
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 4,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 184878.33,
+        "search_interest_index": 57.693,
+        "competitor_price_index": 44.199
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 5,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 188577.1,
+        "search_interest_index": 58.127,
+        "competitor_price_index": 45.539
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 6,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 185975.26,
+        "search_interest_index": 57.551,
+        "competitor_price_index": 46.954
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 7,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 197138.2,
+        "search_interest_index": 59.514,
+        "competitor_price_index": 43.762
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 8,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 200937.76,
+        "search_interest_index": 59.978,
+        "competitor_price_index": 42.857
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 9,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 197881.48,
+        "search_interest_index": 60.427,
+        "competitor_price_index": 42.425
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 10,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 196057.39,
+        "search_interest_index": 58.58,
+        "competitor_price_index": 44.441
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 11,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 202697.63,
+        "search_interest_index": 60.028,
+        "competitor_price_index": 43.925
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 12,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 199362.84,
+        "search_interest_index": 59.694,
+        "competitor_price_index": 42.891
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 13,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 199027.04,
+        "search_interest_index": 59.121,
+        "competitor_price_index": 42.122
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 14,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 197143.63,
+        "search_interest_index": 59.579,
+        "competitor_price_index": 42.918
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 15,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 200845.25,
+        "search_interest_index": 59.264,
+        "competitor_price_index": 41.127
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 16,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 198073.64,
+        "search_interest_index": 56.284,
+        "competitor_price_index": 39.01
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 17,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 197866.99,
+        "search_interest_index": 56.881,
+        "competitor_price_index": 40.355
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 18,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 199285.52,
+        "search_interest_index": 55.659,
+        "competitor_price_index": 40.975
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 19,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 199899.17,
+        "search_interest_index": 57.67,
+        "competitor_price_index": 40.735
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 20,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 196998.08,
+        "search_interest_index": 55.808,
+        "competitor_price_index": 39.941
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 21,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 206260.96,
+        "search_interest_index": 54.631,
+        "competitor_price_index": 39.283
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 22,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 198717.39,
+        "search_interest_index": 55.599,
+        "competitor_price_index": 40.423
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 23,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 192759.84,
+        "search_interest_index": 53.389,
+        "competitor_price_index": 39.769
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 24,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 196499.21,
+        "search_interest_index": 53.634,
+        "competitor_price_index": 38.64
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 25,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 195884.91,
+        "search_interest_index": 53.354,
+        "competitor_price_index": 40.413
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 26,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 197786.92,
+        "search_interest_index": 52.17,
+        "competitor_price_index": 37.591
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 27,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 200478.28,
+        "search_interest_index": 54.216,
+        "competitor_price_index": 39.934
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 28,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 197966.16,
+        "search_interest_index": 53.089,
+        "competitor_price_index": 40.056
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 29,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 201908.19,
+        "search_interest_index": 53.03,
+        "competitor_price_index": 40.815
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 30,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 199722.3,
+        "search_interest_index": 53.488,
+        "competitor_price_index": 41.116
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 31,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 207701.28,
+        "search_interest_index": 55.377,
+        "competitor_price_index": 39.768
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 32,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 209666.07,
+        "search_interest_index": 55.55,
+        "competitor_price_index": 41.254
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 33,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 215388.59,
+        "search_interest_index": 55.873,
+        "competitor_price_index": 40.117
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 34,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 218044.08,
+        "search_interest_index": 58.365,
+        "competitor_price_index": 41.652
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 35,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 216628.84,
+        "search_interest_index": 55.902,
+        "competitor_price_index": 43.253
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 36,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 219098.07,
+        "search_interest_index": 57.041,
+        "competitor_price_index": 41.602
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 37,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 225583.15,
+        "search_interest_index": 57.554,
+        "competitor_price_index": 41.461
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 38,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 214502.65,
+        "search_interest_index": 57.717,
+        "competitor_price_index": 44.737
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 39,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 228114.08,
+        "search_interest_index": 59.795,
+        "competitor_price_index": 42.721
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 40,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 223374.61,
+        "search_interest_index": 60.241,
+        "competitor_price_index": 42.121
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 41,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 229174.44,
+        "search_interest_index": 59.481,
+        "competitor_price_index": 43.357
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 42,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 229435.05,
+        "search_interest_index": 61.886,
+        "competitor_price_index": 45.338
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 43,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 235248.05,
+        "search_interest_index": 63.41,
+        "competitor_price_index": 45.571
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 44,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 229822.58,
+        "search_interest_index": 61.409,
+        "competitor_price_index": 46.844
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 45,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 228278.99,
+        "search_interest_index": 63.215,
+        "competitor_price_index": 47.121
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 46,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 227780.07,
+        "search_interest_index": 60.025,
+        "competitor_price_index": 46.333
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 47,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 234077.66,
+        "search_interest_index": 62.557,
+        "competitor_price_index": 46.525
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 48,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 231520.38,
+        "search_interest_index": 62.234,
+        "competitor_price_index": 47.216
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 49,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 234602.31,
+        "search_interest_index": 65.24,
+        "competitor_price_index": 47.929
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 50,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 229446.75,
+        "search_interest_index": 62.615,
+        "competitor_price_index": 46.443
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 51,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 233267.89,
+        "search_interest_index": 61.037,
+        "competitor_price_index": 45.107
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 52,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 231203.98,
+        "search_interest_index": 62.594,
+        "competitor_price_index": 47.173
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 53,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 233938.07,
+        "search_interest_index": 61.477,
+        "competitor_price_index": 47.914
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 54,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 225878.22,
+        "search_interest_index": 61.757,
+        "competitor_price_index": 47.076
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 55,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 230430.41,
+        "search_interest_index": 61.211,
+        "competitor_price_index": 44.998
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 56,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 228253.17,
+        "search_interest_index": 60.214,
+        "competitor_price_index": 44.142
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 57,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 230086.29,
+        "search_interest_index": 60.066,
+        "competitor_price_index": 46.664
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 58,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 235170.3,
+        "search_interest_index": 58.961,
+        "competitor_price_index": 46.345
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 59,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 230179.02,
+        "search_interest_index": 56.551,
+        "competitor_price_index": 44.375
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 60,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 236625.82,
+        "search_interest_index": 58.994,
+        "competitor_price_index": 45.15
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 61,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 237191.39,
+        "search_interest_index": 58.327,
+        "competitor_price_index": 45.595
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 62,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 232141.68,
+        "search_interest_index": 55.528,
+        "competitor_price_index": 44.247
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 63,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 233934.93,
+        "search_interest_index": 55.868,
+        "competitor_price_index": 43.764
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 64,
+        "post_period": 0,
+        "sitewide_campaign": 0,
+        "weekly_gmv": 243899.51,
+        "search_interest_index": 56.194,
+        "competitor_price_index": 43.43
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 65,
+        "post_period": 1,
+        "sitewide_campaign": 1,
+        "weekly_gmv": 246368.55,
+        "search_interest_index": 55.398,
+        "competitor_price_index": 42.923
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 66,
+        "post_period": 1,
+        "sitewide_campaign": 1,
+        "weekly_gmv": 249019.89,
+        "search_interest_index": 56.341,
+        "competitor_price_index": 43.103
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 67,
+        "post_period": 1,
+        "sitewide_campaign": 1,
+        "weekly_gmv": 254225.23,
+        "search_interest_index": 57.302,
+        "competitor_price_index": 41.393
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 68,
+        "post_period": 1,
+        "sitewide_campaign": 1,
+        "weekly_gmv": 253003.35,
+        "search_interest_index": 55.328,
+        "competitor_price_index": 41.926
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 69,
+        "post_period": 1,
+        "sitewide_campaign": 1,
+        "weekly_gmv": 260148.99,
+        "search_interest_index": 57.434,
+        "competitor_price_index": 40.644
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 70,
+        "post_period": 1,
+        "sitewide_campaign": 1,
+        "weekly_gmv": 259817.84,
+        "search_interest_index": 58.855,
+        "competitor_price_index": 43.145
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 71,
+        "post_period": 1,
+        "sitewide_campaign": 1,
+        "weekly_gmv": 262323.19,
+        "search_interest_index": 56.607,
+        "competitor_price_index": 41.176
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 72,
+        "post_period": 1,
+        "sitewide_campaign": 1,
+        "weekly_gmv": 267608.85,
+        "search_interest_index": 59.207,
+        "competitor_price_index": 40.118
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 73,
+        "post_period": 1,
+        "sitewide_campaign": 1,
+        "weekly_gmv": 265702.34,
+        "search_interest_index": 58.85,
+        "competitor_price_index": 41.749
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 74,
+        "post_period": 1,
+        "sitewide_campaign": 1,
+        "weekly_gmv": 268809.14,
+        "search_interest_index": 59.259,
+        "competitor_price_index": 41.43
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 75,
+        "post_period": 1,
+        "sitewide_campaign": 1,
+        "weekly_gmv": 273765.4,
+        "search_interest_index": 62.481,
+        "competitor_price_index": 40.718
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 76,
+        "post_period": 1,
+        "sitewide_campaign": 1,
+        "weekly_gmv": 272131.64,
+        "search_interest_index": 61.898,
+        "competitor_price_index": 40.931
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 77,
+        "post_period": 1,
+        "sitewide_campaign": 1,
+        "weekly_gmv": 275656.55,
+        "search_interest_index": 62.299,
+        "competitor_price_index": 41.855
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 78,
+        "post_period": 1,
+        "sitewide_campaign": 1,
+        "weekly_gmv": 266910.38,
+        "search_interest_index": 61.038,
+        "competitor_price_index": 42.488
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 79,
+        "post_period": 1,
+        "sitewide_campaign": 1,
+        "weekly_gmv": 276967.07,
+        "search_interest_index": 64.512,
+        "competitor_price_index": 41.867
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 80,
+        "post_period": 1,
+        "sitewide_campaign": 1,
+        "weekly_gmv": 277410.79,
+        "search_interest_index": 63.87,
+        "competitor_price_index": 40.099
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 81,
+        "post_period": 1,
+        "sitewide_campaign": 1,
+        "weekly_gmv": 273810.29,
+        "search_interest_index": 64.65,
+        "competitor_price_index": 43.058
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 82,
+        "post_period": 1,
+        "sitewide_campaign": 1,
+        "weekly_gmv": 278281.47,
+        "search_interest_index": 63.807,
+        "competitor_price_index": 43.435
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 83,
+        "post_period": 1,
+        "sitewide_campaign": 1,
+        "weekly_gmv": 278853.92,
+        "search_interest_index": 66.073,
+        "competitor_price_index": 43.04
+      },
+      {
+        "series_id": "marketplace_total",
+        "week": 84,
+        "post_period": 1,
+        "sitewide_campaign": 1,
+        "weekly_gmv": 282099.64,
+        "search_interest_index": 66.42,
+        "competitor_price_index": 42.198
+      }
+    ],
+    "data_structure": "time_series",
+    "unit_key": "series_id",
+    "treatment_key": "sitewide_campaign",
+    "outcome_key": "weekly_gmv",
+    "covariate_keys": [
+      "search_interest_index",
+      "competitor_price_index"
+    ],
+    "notes": [
+      "Constructed sitewide aggregate time series for causal-impact style modeling.",
+      "Pre-period trend and control covariates predict the counterfactual post-period outcome."
+    ]
+  },
+  "strategy": {
+    "name": "Bayesian structural time series",
+    "estimator": "bsts_causal_impact",
+    "rationale": "Selected Bayesian structural time series from ABT data structure time_series.",
+    "assumptions": [
+      "stable pre-period relationship",
+      "unaffected controls",
+      "no concurrent shocks"
+    ],
+    "estimand": "post-intervention average impact"
+  },
+  "estimate": {
+    "effect": 11730.59223104791,
+    "ci_low": 10095.207361812312,
+    "ci_high": 13365.97710028351,
+    "treated_units": 1,
+    "control_units": 2,
+    "details": {
+      "estimator": "bsts_causal_impact",
+      "pre_period_residual_sd": 3731.4609561075554,
+      "post_periods": 20,
+      "coefficients": {
+        "intercept": 101483.90912083816,
+        "week": 850.6035182784892,
+        "search_interest_index": 2205.782670799903,
+        "competitor_price_index": -1028.746107602671
+      }
+    }
+  },
+  "diagnostics": {
+    "max_standardized_mean_difference": 0.017540391737586376,
+    "placebo_effect": 0.005777804974718015,
+    "overlap_score": 2,
+    "pretrend_gap": 0.017540391737586376,
+    "passed": {
+      "pre_period_length": true,
+      "post_period_length": true,
+      "pre_period_fit": true,
+      "control_covariates": true
+    },
+    "notes": [
+      "Pre-period residual scale: 0.018.",
+      "Pre-period rows: 64; post-period rows: 20.",
+      "Control covariates: search_interest_index, competitor_price_index.",
+      "Data structure: time_series."
+    ]
+  },
+  "reliability_gates": [
+    {
+      "label": "Problem formulation",
+      "passed": true,
+      "evidence": "Estimand is post-intervention average impact for eligible users or customers."
+    },
+    {
+      "label": "Data discovery",
+      "passed": true,
+      "evidence": "Profiled 84 rows across 7 fields."
+    },
+    {
+      "label": "ABT construction",
+      "passed": true,
+      "evidence": "Built 84 time_series rows with 2 covariates."
+    },
+    {
+      "label": "Identification strategy",
+      "passed": true,
+      "evidence": "Selected Bayesian structural time series from ABT data structure time_series."
+    },
+    {
+      "label": "Diagnostics",
+      "passed": true,
+      "evidence": "Pre-period residual scale: 0.018.; Pre-period rows: 64; post-period rows: 20.; Control covariates: search_interest_index, competitor_price_index.; Data structure: time_series."
+    },
+    {
+      "label": "Uncertainty communication",
+      "passed": true,
+      "evidence": "Bootstrap 95% interval: 10095.207 to 13365.977."
+    }
+  ],
+  "claim_strength": "causal, assumptions documented",
+  "stakeholder_report": "Causal conclusion\n\nQuestion: Did the sitewide merchandising campaign increase weekly GMV after launch?\n\nDecision: decide whether to continue, revise, or stop.\n\nFinding: candidate business intervention increased business success metric by 11,730.6 units (95% interval: 10,095.2 to 13,366.0).\n\nDesign: Bayesian structural time series. Selected Bayesian structural time series from ABT data structure time_series.\n\nEstimator: bsts_causal_impact.\n\nReliability: causal, assumptions documented. All required gates passed.\n\nKey diagnostics:\n- Max standardized mean difference: 0.018\n- Pretrend gap: 0.018\n- Placebo effect: 0.006\n- Overlap score: 2.000\n\nPost-estimation follow-up:\n- outcome_window_sensitivity: Test whether the selected outcome window is too short, too long, or misaligned with expected behavioral response.\n",
+  "post_estimation": {
+    "triggered": true,
+    "trigger_reasons": [
+      "Routine post-estimation review for supported follow-up analyses."
+    ],
+    "recommended_actions": [
+      {
+        "action": "outcome_window_sensitivity",
+        "trigger": "effect may vary across short- and longer-run outcome windows",
+        "rationale": "Test whether the selected outcome window is too short, too long, or misaligned with expected behavioral response.",
+        "required_fields": [
+          "series_id",
+          "sitewide_campaign",
+          "weekly_gmv",
+          "week",
+          "post_period"
+        ],
+        "priority": 4,
+        "claim_limit": "Window sensitivity is exploratory unless the primary outcome window was pre-specified.",
+        "details": {
+          "candidate_windows": [
+            "7 days",
+            "14 days",
+            "30 days",
+            "90 days"
+          ],
+          "available_time_fields": [
+            "week",
+            "post_period"
+          ]
+        }
+      }
+    ],
+    "summary": "Triggered 1 follow-up action(s): outcome_window_sensitivity. These are hypotheses to test, not causal explanations."
+  }
+}

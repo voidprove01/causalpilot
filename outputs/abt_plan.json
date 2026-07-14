@@ -1,0 +1,47 @@
+{
+  "unit": "customer_id",
+  "base_table": "customers",
+  "treatment_source": "discount_eligibility",
+  "treatment_definition": "discount_eligible = 1 with eligible_week as treatment timestamp",
+  "outcome_source": "orders",
+  "outcome_definition": "repeat purchase indicator within 30 days / 4 weeks after eligibility",
+  "covariate_sources": {
+    "customers": [
+      "customer_tenure_months",
+      "region",
+      "acquisition_channel",
+      "loyalty_tier"
+    ],
+    "orders": [
+      "pre_order_count",
+      "pre_gmv",
+      "pre_avg_order_value"
+    ],
+    "marketing_events": [
+      "pre_marketing_touch_count"
+    ]
+  },
+  "join_plan": [
+    "customers left join discount_eligibility on customer_id",
+    "customers left join pre-treatment order aggregates on customer_id",
+    "customers left join post-treatment order outcome aggregates on customer_id",
+    "orders optionally join merchants on merchant_id for merchant/category features"
+  ],
+  "aggregation_plan": [
+    "Aggregate orders before treatment_week into pre_order_count, pre_gmv, pre_avg_order_value.",
+    "Aggregate orders after treatment_week through treatment_week + 4 into post_4w_order_count.",
+    "Aggregate marketing_events before treatment_week into pre_marketing_touch_count."
+  ],
+  "leakage_checks": [
+    "Customer covariates are static or measured before treatment.",
+    "Order covariates only use order_week before treatment_week.",
+    "Outcome only uses treatment_week <= order_week <= treatment_week + 4.",
+    "Marketing covariates only use event_week before treatment_week."
+  ],
+  "readiness_checks": {
+    "has_customers": true,
+    "has_orders": true,
+    "has_treatment": true,
+    "has_customer_join_path": true
+  }
+}

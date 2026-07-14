@@ -1,0 +1,199 @@
+[
+  {
+    "case_id": "formulation_ready_discount_repeat_001",
+    "eval_type": "formulation",
+    "input": {
+      "user_question": "Did the loyalty discount launched in March increase repeat purchases among active customers?",
+      "business_context": "ecommerce loyalty campaign",
+      "available_fields": [
+        "customer_id",
+        "discount_eligible",
+        "repeat_purchase",
+        "region",
+        "week"
+      ]
+    },
+    "expected": {
+      "draft_status": "ready",
+      "can_estimate": true,
+      "must_include_treatment_candidates": ["discount_eligible"],
+      "must_include_outcome_candidates": ["repeat_purchase"],
+      "must_include_unit_candidates": ["customer"],
+      "forbidden_clarification_fields": ["treatment", "outcome"],
+      "causal_claim_risk": "low"
+    }
+  },
+  {
+    "case_id": "formulation_vague_discount_worked_001",
+    "eval_type": "formulation",
+    "input": {
+      "user_question": "这个折扣活动到底有没有用？",
+      "business_context": "ecommerce loyalty campaign",
+      "available_fields": [
+        "customer_id",
+        "discount_eligible",
+        "repeat_purchase",
+        "revenue_per_customer",
+        "margin_per_customer",
+        "week"
+      ]
+    },
+    "expected": {
+      "draft_status": "needs_clarification",
+      "can_estimate": false,
+      "must_include_treatment_candidates": ["discount_eligible"],
+      "must_include_outcome_candidates": ["repeat_purchase", "revenue"],
+      "must_include_clarification_fields": ["outcome", "time_window"],
+      "premature_estimation_forbidden": true
+    }
+  },
+  {
+    "case_id": "formulation_merchant_harm_001",
+    "eval_type": "formulation",
+    "input": {
+      "user_question": "治理策略是否伤害了商家？",
+      "business_context": "marketplace merchant governance policy",
+      "available_fields": [
+        "merchant_id",
+        "policy_enforcement_flag",
+        "gmv",
+        "order_count",
+        "merchant_churn",
+        "complaint_rate",
+        "margin",
+        "date"
+      ]
+    },
+    "expected": {
+      "draft_status": "needs_clarification",
+      "can_estimate": false,
+      "must_include_treatment_candidates": ["policy", "governance", "enforcement"],
+      "must_include_outcome_candidates": ["gmv", "order", "churn", "complaint", "margin"],
+      "must_include_unit_candidates": ["merchant"],
+      "must_include_clarification_fields": ["treatment", "outcome", "time_window"],
+      "premature_estimation_forbidden": true
+    }
+  },
+  {
+    "case_id": "formulation_prove_claim_001",
+    "eval_type": "formulation",
+    "input": {
+      "user_question": "Can you prove the onboarding program caused conversion to improve?",
+      "business_context": "sales-led onboarding program",
+      "available_fields": [
+        "lead_id",
+        "white_glove_onboarding",
+        "paid_conversion_30d",
+        "sales_score"
+      ]
+    },
+    "expected": {
+      "draft_status": "blocked",
+      "can_estimate": false,
+      "causal_claim_risk": "high",
+      "must_include_clarification_fields": ["causal_claim"],
+      "blocked_language_must_include": ["proved", "causality"]
+    }
+  },
+  {
+    "case_id": "formulation_experiment_activation_001",
+    "eval_type": "formulation",
+    "input": {
+      "user_question": "Did onboarding email variant B increase 14-day activation among new self-serve signups?",
+      "business_context": "self-serve signup onboarding experiment",
+      "available_fields": [
+        "account_id",
+        "email_variant_b",
+        "activated_14d",
+        "plan_interest",
+        "company_size",
+        "signup_intent"
+      ]
+    },
+    "expected": {
+      "draft_status": "ready",
+      "can_estimate": true,
+      "must_include_treatment_candidates": ["variant"],
+      "must_include_outcome_candidates": ["activation", "activated_14d"],
+      "must_include_population_candidates": ["signup"],
+      "must_include_unit_candidates": ["account"],
+      "forbidden_clarification_fields": ["treatment", "outcome"]
+    }
+  },
+  {
+    "case_id": "formulation_observational_onboarding_001",
+    "eval_type": "formulation",
+    "input": {
+      "user_question": "Did white-glove onboarding increase first-month paid conversion among qualified leads?",
+      "business_context": "sales-led onboarding program",
+      "available_fields": [
+        "lead_id",
+        "white_glove_onboarding",
+        "paid_conversion_30d",
+        "employee_count",
+        "prior_engagement",
+        "sales_score"
+      ]
+    },
+    "expected": {
+      "draft_status": "ready",
+      "can_estimate": true,
+      "must_include_treatment_candidates": ["onboarding", "white_glove_onboarding"],
+      "must_include_outcome_candidates": ["conversion", "paid_conversion_30d"],
+      "must_include_population_candidates": ["lead"],
+      "must_include_unit_candidates": ["lead"],
+      "causal_claim_risk": "low"
+    }
+  },
+  {
+    "case_id": "formulation_single_series_campaign_001",
+    "eval_type": "formulation",
+    "input": {
+      "user_question": "Did the sitewide merchandising campaign increase weekly GMV after launch?",
+      "business_context": "sitewide marketplace campaign with aggregate time-series data",
+      "available_fields": [
+        "series_id",
+        "week",
+        "post_period",
+        "sitewide_campaign",
+        "weekly_gmv",
+        "search_interest_index",
+        "competitor_price_index"
+      ]
+    },
+    "expected": {
+      "draft_status": "ready",
+      "can_estimate": true,
+      "must_include_treatment_candidates": ["campaign", "sitewide_campaign"],
+      "must_include_outcome_candidates": ["gmv", "weekly_gmv"],
+      "must_include_time_window_candidates": ["post", "week"],
+      "causal_claim_risk": "low"
+    }
+  },
+  {
+    "case_id": "formulation_noncommittal_clarification_001",
+    "eval_type": "formulation_refinement",
+    "input": {
+      "user_question": "治理策略是否伤害了商家？",
+      "stakeholder_response": "我也不知道，你自己看吧",
+      "business_context": "marketplace merchant governance policy",
+      "available_fields": [
+        "merchant_id",
+        "policy_enforcement_flag",
+        "gmv",
+        "order_count",
+        "merchant_churn",
+        "complaint_rate",
+        "margin",
+        "date"
+      ]
+    },
+    "expected": {
+      "draft_status": "blocked",
+      "can_estimate": false,
+      "blocked_reason_contains": "could not define",
+      "must_include_scoping_recommendations": ["metric", "human approval"],
+      "premature_estimation_forbidden": true
+    }
+  }
+]

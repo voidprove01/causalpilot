@@ -1,0 +1,491 @@
+{
+  "tables": [
+    {
+      "name": "customers",
+      "row_count": 240,
+      "grain": "customer dimension",
+      "primary_key_candidates": [
+        "customer_id"
+      ],
+      "foreign_key_candidates": [],
+      "time_fields": [
+        "signup_week"
+      ],
+      "treatment_candidates": [],
+      "outcome_candidates": [],
+      "covariate_candidates": [
+        "signup_week",
+        "region",
+        "acquisition_channel",
+        "customer_tenure_months",
+        "loyalty_tier"
+      ],
+      "columns": [
+        {
+          "name": "customer_id",
+          "semantic_role": "identifier",
+          "data_type": "string",
+          "missingness": 0.0,
+          "distinct_count": 240,
+          "examples": [
+            "C0001",
+            "C0002",
+            "C0003",
+            "C0004",
+            "C0005"
+          ]
+        },
+        {
+          "name": "signup_week",
+          "semantic_role": "time",
+          "data_type": "integer",
+          "missingness": 0.0,
+          "distinct_count": 18,
+          "examples": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "name": "region",
+          "semantic_role": "covariate",
+          "data_type": "categorical",
+          "missingness": 0.0,
+          "distinct_count": 4,
+          "examples": [
+            "south",
+            "east",
+            "west",
+            "north"
+          ]
+        },
+        {
+          "name": "acquisition_channel",
+          "semantic_role": "covariate",
+          "data_type": "categorical",
+          "missingness": 0.0,
+          "distinct_count": 3,
+          "examples": [
+            "paid",
+            "partner",
+            "organic"
+          ]
+        },
+        {
+          "name": "customer_tenure_months",
+          "semantic_role": "covariate",
+          "data_type": "integer",
+          "missingness": 0.0,
+          "distinct_count": 30,
+          "examples": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "name": "loyalty_tier",
+          "semantic_role": "covariate",
+          "data_type": "categorical",
+          "missingness": 0.0,
+          "distinct_count": 3,
+          "examples": [
+            "silver",
+            "gold",
+            "bronze"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "merchants",
+      "row_count": 24,
+      "grain": "merchant dimension",
+      "primary_key_candidates": [
+        "merchant_id"
+      ],
+      "foreign_key_candidates": [],
+      "time_fields": [],
+      "treatment_candidates": [],
+      "outcome_candidates": [],
+      "covariate_candidates": [
+        "merchant_category",
+        "merchant_region",
+        "merchant_tenure_months"
+      ],
+      "columns": [
+        {
+          "name": "merchant_id",
+          "semantic_role": "identifier",
+          "data_type": "string",
+          "missingness": 0.0,
+          "distinct_count": 24,
+          "examples": [
+            "M001",
+            "M002",
+            "M003",
+            "M004",
+            "M005"
+          ]
+        },
+        {
+          "name": "merchant_category",
+          "semantic_role": "covariate",
+          "data_type": "categorical",
+          "missingness": 0.0,
+          "distinct_count": 4,
+          "examples": [
+            "apparel",
+            "electronics",
+            "home",
+            "grocery"
+          ]
+        },
+        {
+          "name": "merchant_region",
+          "semantic_role": "covariate",
+          "data_type": "categorical",
+          "missingness": 0.0,
+          "distinct_count": 4,
+          "examples": [
+            "south",
+            "east",
+            "west",
+            "north"
+          ]
+        },
+        {
+          "name": "merchant_tenure_months",
+          "semantic_role": "covariate",
+          "data_type": "integer",
+          "missingness": 0.0,
+          "distinct_count": 24,
+          "examples": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "name": "orders",
+      "row_count": 622,
+      "grain": "order-level event table",
+      "primary_key_candidates": [
+        "order_id"
+      ],
+      "foreign_key_candidates": [
+        "customer_id",
+        "merchant_id"
+      ],
+      "time_fields": [
+        "order_week"
+      ],
+      "treatment_candidates": [],
+      "outcome_candidates": [
+        "order_id",
+        "order_week",
+        "gmv",
+        "order_status"
+      ],
+      "covariate_candidates": [
+        "gmv",
+        "order_status"
+      ],
+      "columns": [
+        {
+          "name": "order_id",
+          "semantic_role": "identifier",
+          "data_type": "string",
+          "missingness": 0.0,
+          "distinct_count": 622,
+          "examples": [
+            "O00001",
+            "O00002",
+            "O00003",
+            "O00004",
+            "O00005"
+          ]
+        },
+        {
+          "name": "customer_id",
+          "semantic_role": "identifier",
+          "data_type": "string",
+          "missingness": 0.0,
+          "distinct_count": 229,
+          "examples": [
+            "C0001"
+          ]
+        },
+        {
+          "name": "merchant_id",
+          "semantic_role": "identifier",
+          "data_type": "categorical",
+          "missingness": 0.0,
+          "distinct_count": 24,
+          "examples": [
+            "M003",
+            "M006",
+            "M009",
+            "M011",
+            "M015"
+          ]
+        },
+        {
+          "name": "order_week",
+          "semantic_role": "time",
+          "data_type": "integer",
+          "missingness": 0.0,
+          "distinct_count": 14,
+          "examples": [
+            1,
+            4,
+            7,
+            9,
+            13
+          ]
+        },
+        {
+          "name": "gmv",
+          "semantic_role": "outcome_or_event",
+          "data_type": "numeric",
+          "missingness": 0.0,
+          "distinct_count": 599,
+          "examples": [
+            36.49,
+            111.88,
+            87.28,
+            25.44
+          ]
+        },
+        {
+          "name": "order_status",
+          "semantic_role": "outcome_or_event",
+          "data_type": "categorical",
+          "missingness": 0.0,
+          "distinct_count": 1,
+          "examples": [
+            "completed"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "discount_eligibility",
+      "row_count": 120,
+      "grain": "customer-campaign eligibility table",
+      "primary_key_candidates": [
+        "eligibility_id",
+        "customer_id"
+      ],
+      "foreign_key_candidates": [
+        "campaign_id"
+      ],
+      "time_fields": [
+        "eligible_week"
+      ],
+      "treatment_candidates": [
+        "campaign_id",
+        "eligible_week",
+        "discount_eligible"
+      ],
+      "outcome_candidates": [],
+      "covariate_candidates": [],
+      "columns": [
+        {
+          "name": "eligibility_id",
+          "semantic_role": "identifier",
+          "data_type": "string",
+          "missingness": 0.0,
+          "distinct_count": 120,
+          "examples": [
+            "E0001",
+            "E0004",
+            "E0005",
+            "E0008",
+            "E0009"
+          ]
+        },
+        {
+          "name": "customer_id",
+          "semantic_role": "identifier",
+          "data_type": "string",
+          "missingness": 0.0,
+          "distinct_count": 120,
+          "examples": [
+            "C0001",
+            "C0004",
+            "C0005",
+            "C0008",
+            "C0009"
+          ]
+        },
+        {
+          "name": "campaign_id",
+          "semantic_role": "identifier",
+          "data_type": "categorical",
+          "missingness": 0.0,
+          "distinct_count": 1,
+          "examples": [
+            "LOYALTY_Q2"
+          ]
+        },
+        {
+          "name": "eligible_week",
+          "semantic_role": "time",
+          "data_type": "integer",
+          "missingness": 0.0,
+          "distinct_count": 2,
+          "examples": [
+            8,
+            7
+          ]
+        },
+        {
+          "name": "discount_eligible",
+          "semantic_role": "treatment",
+          "data_type": "integer",
+          "missingness": 0.0,
+          "distinct_count": 1,
+          "examples": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "marketing_events",
+      "row_count": 3360,
+      "grain": "customer-event table",
+      "primary_key_candidates": [
+        "event_id"
+      ],
+      "foreign_key_candidates": [
+        "customer_id"
+      ],
+      "time_fields": [
+        "event_week"
+      ],
+      "treatment_candidates": [],
+      "outcome_candidates": [],
+      "covariate_candidates": [
+        "event_type"
+      ],
+      "columns": [
+        {
+          "name": "event_id",
+          "semantic_role": "identifier",
+          "data_type": "string",
+          "missingness": 0.0,
+          "distinct_count": 3360,
+          "examples": [
+            "V0001_01",
+            "V0001_02",
+            "V0001_03",
+            "V0001_04",
+            "V0001_05"
+          ]
+        },
+        {
+          "name": "customer_id",
+          "semantic_role": "identifier",
+          "data_type": "categorical",
+          "missingness": 0.0,
+          "distinct_count": 240,
+          "examples": [
+            "C0001"
+          ]
+        },
+        {
+          "name": "event_week",
+          "semantic_role": "time",
+          "data_type": "integer",
+          "missingness": 0.0,
+          "distinct_count": 14,
+          "examples": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "name": "event_type",
+          "semantic_role": "covariate",
+          "data_type": "categorical",
+          "missingness": 0.0,
+          "distinct_count": 3,
+          "examples": [
+            "push_click",
+            "email_open",
+            "site_visit"
+          ]
+        }
+      ]
+    }
+  ],
+  "join_paths": [
+    {
+      "left_table": "customers",
+      "left_key": "customer_id",
+      "right_table": "orders",
+      "right_key": "customer_id",
+      "relationship": "one-to-many"
+    },
+    {
+      "left_table": "customers",
+      "left_key": "customer_id",
+      "right_table": "discount_eligibility",
+      "right_key": "customer_id",
+      "relationship": "one-to-one"
+    },
+    {
+      "left_table": "customers",
+      "left_key": "customer_id",
+      "right_table": "marketing_events",
+      "right_key": "customer_id",
+      "relationship": "one-to-many"
+    },
+    {
+      "left_table": "merchants",
+      "left_key": "merchant_id",
+      "right_table": "orders",
+      "right_key": "merchant_id",
+      "relationship": "one-to-many"
+    },
+    {
+      "left_table": "discount_eligibility",
+      "left_key": "customer_id",
+      "right_table": "orders",
+      "right_key": "customer_id",
+      "relationship": "one-to-many"
+    },
+    {
+      "left_table": "discount_eligibility",
+      "left_key": "customer_id",
+      "right_table": "marketing_events",
+      "right_key": "customer_id",
+      "relationship": "one-to-many"
+    },
+    {
+      "left_table": "marketing_events",
+      "left_key": "customer_id",
+      "right_table": "orders",
+      "right_key": "customer_id",
+      "relationship": "many-to-many"
+    }
+  ],
+  "notes": [
+    "Profiled local ecommerce warehouse tables.",
+    "Inferred join paths from shared key names and table grains."
+  ]
+}

@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Causalpilot</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230f7b72'/%3E%3Cpath d='M18 40c8-2 10-18 20-16 5 1 7 5 8 10' fill='none' stroke='white' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='18' cy='40' r='5' fill='%23d7f0e8'/%3E%3Ccircle cx='38' cy='24' r='5' fill='%23d7f0e8'/%3E%3Ccircle cx='46' cy='34' r='5' fill='%23d7f0e8'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="topbar" aria-label="Workspace header">
+        <div>
+          <p class="eyebrow">Causalpilot</p>
+          <h1>Causal analytics agent</h1>
+        </div>
+        <div class="status-pill" id="globalStatus">
+          <span class="status-dot"></span>
+          <span>Awaiting formulation</span>
+        </div>
+      </section>
+
+      <section class="workbench" aria-label="Causal study workspace">
+        <div class="question-panel">
+          <label for="question">Business question</label>
+          <textarea id="question" rows="4" spellcheck="true">Did the loyalty discount launched in March increase repeat purchases among active customers?</textarea>
+          <div class="button-row">
+            <button id="prefillBtn" class="primary-btn" type="button">
+              <span aria-hidden="true">↧</span>
+              Structure question
+            </button>
+            <button id="exampleBtn" type="button">
+              <span aria-hidden="true">↻</span>
+              Load example
+            </button>
+            <button id="agentResultBtn" type="button">
+              <span aria-hidden="true">◆</span>
+              Load agent result
+            </button>
+          </div>
+        </div>
+
+        <div class="visual-panel" aria-label="Causal analytics workspace preview">
+          <img src="assets/causal-workspace.png" alt="Causal analytics workspace with graph, diagnostics, balance checks, and uncertainty intervals">
+        </div>
+      </section>
+
+      <section class="stage-strip" aria-label="Workflow gates">
+        <button class="stage-tab active" data-stage="formulation" type="button">Formulation</button>
+        <button class="stage-tab" data-stage="data" type="button">Data</button>
+        <button class="stage-tab" data-stage="design" type="button">Design</button>
+        <button class="stage-tab" data-stage="assumptions" type="button">Assumptions</button>
+        <button class="stage-tab" data-stage="diagnostics" type="button">Diagnostics</button>
+        <button class="stage-tab" data-stage="report" type="button">Report</button>
+      </section>
+
+      <section class="main-grid">
+        <form class="study-form" id="studyForm">
+          <section class="stage-section visible" data-section="formulation" aria-label="Problem formulation">
+            <div class="section-heading">
+              <p class="eyebrow">Mandatory gate</p>
+              <h2>Problem formulation</h2>
+            </div>
+            <div class="field-grid">
+              <label>
+                Decision owner
+                <input id="owner" type="text" value="Growth team">
+              </label>
+              <label>
+                Decision to inform
+                <input id="decision" type="text" value="Scale, revise, or stop the loyalty discount">
+              </label>
+              <label>
+                Treatment
+                <input id="treatment" type="text" value="Eligibility for loyalty discount">
+              </label>
+              <label>
+                Outcome
+                <input id="outcome" type="text" value="30-day repeat purchase rate">
+              </label>
+              <label>
+                Unit of analysis
+                <input id="unit" type="text" value="Customer">
+              </label>
+              <label>
+                Target population
+                <input id="population" type="text" value="Active customers in served regions">
+              </label>
+              <label>
+                Estimand
+                <select id="estimand">
+                  <option value="ATT">ATT: effect among treated customers</option>
+                  <option value="ATE">ATE: average effect in target population</option>
+                  <option value="LATE">LATE: effect among compliers</option>
+                </select>
+              </label>
+              <label>
+                Causal contrast
+                <input id="contrast" type="text" value="Discount eligible vs comparable not-yet-eligible customers">
+              </label>
+            </div>
+          </section>
+
+          <section class="stage-section" data-section="data" aria-label="Data discovery and analytical base table">
+            <div class="section-heading">
+              <p class="eyebrow">Mandatory gate</p>
+              <h2>Data discovery and ABT</h2>
+            </div>
+            <div class="field-grid">
+              <label>
+                Primary tables
+                <input id="tables" type="text" value="customers, discount_eligibility, orders, regions">
+              </label>
+              <label>
+                Time window
+                <input id="window" type="text" value="2026-01-01 to 2026-06-30">
+              </label>
+              <label>
+                Treatment timestamp
+                <input id="timestamp" type="text" value="eligibility_start_at">
+              </label>
+              <label>
+                Outcome window
+                <input id="outcomeWindow" type="text" value="30 days after eligibility date">
+              </label>
+              <label class="wide">
+                Required covariates
+                <textarea id="covariates" rows="3">prior purchases, tenure, region, acquisition channel, baseline spend, customer segment, pre-period browsing activity</textarea>
+              </label>
+              <label class="wide">
+                Exclusion rules
+                <textarea id="exclusions" rows="3">Exclude employees, test accounts, customers with missing treatment timestamp, and customers in paused regions.</textarea>
+              </label>
+            </div>
+          </section>
+
+          <section class="stage-section" data-section="design" aria-label="Identification strategy">
+            <div class="section-heading">
+              <p class="eyebrow">Mandatory gate</p>
+              <h2>Identification strategy</h2>
+            </div>
+            <div class="strategy-grid" id="strategyGrid">
+              <button class="strategy-card selected" data-strategy="Difference-in-differences" type="button">
+                <strong>Difference-in-differences</strong>
+                <span>Uses pre/post change against a comparable control group.</span>
+              </button>
+              <button class="strategy-card" data-strategy="Propensity weighting" type="button">
+                <strong>Propensity weighting</strong>
+                <span>Balances observed confounders across treated and control units.</span>
+              </button>
+              <button class="strategy-card" data-strategy="Regression discontinuity" type="button">
+                <strong>Regression discontinuity</strong>
+                <span>Exploits a known eligibility cutoff near the threshold.</span>
+              </button>
+              <button class="strategy-card" data-strategy="Instrumental variables" type="button">
+                <strong>Instrumental variables</strong>
+                <span>Uses exogenous variation that shifts treatment uptake.</span>
+              </button>
+            </div>
+            <label class="wide single-field">
+              Identification rationale
+              <textarea id="rationale" rows="4">Eligibility rolled out by region over time. Compare treated regions with not-yet-treated regions while controlling for customer and calendar effects.</textarea>
+            </label>
+          </section>
+
+          <section class="stage-section" data-section="assumptions" aria-label="Assumption validation">
+            <div class="section-heading">
+              <p class="eyebrow">Mandatory gate</p>
+              <h2>Assumption validation</h2>
+            </div>
+            <div class="checklist" id="assumptionList"></div>
+            <label class="wide single-field">
+              Threats to validity
+              <textarea id="threats" rows="4">Marketing campaigns may have varied by region. Inventory disruptions may affect order rates. Seasonality must be modeled by calendar week.</textarea>
+            </label>
+          </section>
+
+          <section class="stage-section" data-section="diagnostics" aria-label="Diagnostics">
+            <div class="section-heading">
+              <p class="eyebrow">Mandatory gate</p>
+              <h2>Diagnostics and sensitivity</h2>
+            </div>
+            <div class="diagnostic-grid">
+              <label>
+                Max standardized mean difference
+                <input id="balance" type="number" min="0" max="1" step="0.01" value="0.08">
+              </label>
+              <label>
+                Pre-trend p-value
+                <input id="pretrend" type="number" min="0" max="1" step="0.01" value="0.42">
+              </label>
+              <label>
+                Placebo effect magnitude
+                <input id="placebo" type="number" min="0" max="1" step="0.01" value="0.01">
+              </label>
+              <label>
+                Minimum overlap score
+                <input id="overlap" type="number" min="0" max="1" step="0.01" value="0.82">
+              </label>
+            </div>
+            <div class="checklist compact">
+              <label><input id="missingness" type="checkbox" checked> Missingness audited and bounded</label>
+              <label><input id="robustness" type="checkbox" checked> Robustness checks agree in direction</label>
+              <label><input id="sensitivity" type="checkbox"> Sensitivity analysis documented</label>
+            </div>
+          </section>
+
+          <section class="stage-section" data-section="report" aria-label="Reliability-aware report">
+            <div class="section-heading">
+              <p class="eyebrow">Output gate</p>
+              <h2>Reliability-aware reporting</h2>
+            </div>
+            <div class="report-controls">
+              <label>
+                Estimated effect
+                <input id="effect" type="text" value="+3.8 percentage points">
+              </label>
+              <label>
+                95% interval
+                <input id="interval" type="text" value="+1.1 to +6.4 percentage points">
+              </label>
+              <label>
+                Recommended language
+                <select id="claimStrength">
+                  <option value="causal">Causal, with assumptions stated</option>
+                  <option value="directional">Directional evidence only</option>
+                  <option value="descriptive">Descriptive association only</option>
+                </select>
+              </label>
+            </div>
+          </section>
+        </form>
+
+        <aside class="evidence-panel" aria-label="Gate status and report">
+          <div class="gate-score">
+            <span id="scoreValue">0%</span>
+            <div>
+              <p class="eyebrow">Causal readiness</p>
+              <h2 id="claimGate">Claims blocked</h2>
+            </div>
+          </div>
+          <div class="gate-list" id="gateList"></div>
+          <div class="report-box" id="reportBox"></div>
+          <button id="copyReport" class="primary-btn full-width" type="button">
+            <span aria-hidden="true">⧉</span>
+            Copy report
+          </button>
+        </aside>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

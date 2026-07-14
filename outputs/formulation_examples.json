@@ -1,0 +1,468 @@
+[
+  {
+    "raw_question": "Did the loyalty discount launched in March increase repeat purchases among active customers?",
+    "draft_status": "ready",
+    "treatment_candidates": [
+      {
+        "field_name": "treatment",
+        "value": "discount_eligible",
+        "confidence": 0.86,
+        "evidence": "The question mentions a discount or coupon intervention.",
+        "source": "user_question"
+      }
+    ],
+    "outcome_candidates": [
+      {
+        "field_name": "outcome",
+        "value": "repeat_purchase",
+        "confidence": 0.88,
+        "evidence": "The question explicitly mentions repeat purchase.",
+        "source": "user_question"
+      }
+    ],
+    "population_candidates": [
+      {
+        "field_name": "population",
+        "value": "active customers",
+        "confidence": 0.83,
+        "evidence": "The population is explicitly stated.",
+        "source": "user_question"
+      }
+    ],
+    "time_window_candidates": [
+      {
+        "field_name": "time_window",
+        "value": "post-treatment analysis window from available time field",
+        "confidence": 0.64,
+        "evidence": "The question implies a before/after intervention and time fields are available.",
+        "source": "available_fields"
+      }
+    ],
+    "unit_candidates": [
+      {
+        "field_name": "unit",
+        "value": "customer",
+        "confidence": 0.86,
+        "evidence": "A customer_id field is available.",
+        "source": "available_fields"
+      }
+    ],
+    "decision_candidates": [
+      {
+        "field_name": "decision",
+        "value": "decide whether to continue, revise, or stop",
+        "confidence": 0.52,
+        "evidence": "The decision is inferred but not explicitly stated.",
+        "source": "business_context"
+      }
+    ],
+    "ambiguity_flags": [
+      {
+        "field_name": "decision",
+        "severity": "medium",
+        "message": "decision is inferred with low confidence (0.52)."
+      }
+    ],
+    "clarifying_questions": [],
+    "causal_claim_risk": {
+      "risk_level": "medium",
+      "reasons": [
+        "decision is inferred with low confidence (0.52)."
+      ],
+      "blocked_claim_language": [
+        "definitively caused",
+        "fully explained the change"
+      ]
+    },
+    "recommended_next_action": "Proceed to data discovery and design selection.",
+    "can_estimate": true,
+    "blocked_reason": "",
+    "scoping_recommendations": []
+  },
+  {
+    "raw_question": "这个折扣活动到底有没有用？",
+    "draft_status": "needs_clarification",
+    "treatment_candidates": [
+      {
+        "field_name": "treatment",
+        "value": "discount_eligible",
+        "confidence": 0.86,
+        "evidence": "The question mentions a discount or coupon intervention.",
+        "source": "user_question"
+      }
+    ],
+    "outcome_candidates": [
+      {
+        "field_name": "outcome",
+        "value": "repeat_purchase",
+        "confidence": 0.58,
+        "evidence": "The phrase asks whether something worked, but the success metric is not specified.",
+        "source": "available_fields"
+      },
+      {
+        "field_name": "outcome",
+        "value": "revenue_per_customer",
+        "confidence": 0.46,
+        "evidence": "Business value could also mean revenue or margin impact.",
+        "source": "business_context"
+      }
+    ],
+    "population_candidates": [
+      {
+        "field_name": "population",
+        "value": "eligible users or customers",
+        "confidence": 0.55,
+        "evidence": "A likely population is inferred, but not stated by the stakeholder.",
+        "source": "business_context"
+      }
+    ],
+    "time_window_candidates": [
+      {
+        "field_name": "time_window",
+        "value": "requires stakeholder confirmation",
+        "confidence": 0.45,
+        "evidence": "Time fields exist but the analysis window is not specified.",
+        "source": "available_fields"
+      }
+    ],
+    "unit_candidates": [
+      {
+        "field_name": "unit",
+        "value": "customer",
+        "confidence": 0.86,
+        "evidence": "A customer_id field is available.",
+        "source": "available_fields"
+      }
+    ],
+    "decision_candidates": [
+      {
+        "field_name": "decision",
+        "value": "decide whether to continue, revise, or stop",
+        "confidence": 0.52,
+        "evidence": "The decision is inferred but not explicitly stated.",
+        "source": "business_context"
+      }
+    ],
+    "ambiguity_flags": [
+      {
+        "field_name": "outcome",
+        "severity": "high",
+        "message": "outcome is inferred with low confidence (0.58)."
+      },
+      {
+        "field_name": "population",
+        "severity": "medium",
+        "message": "population is inferred with low confidence (0.55)."
+      },
+      {
+        "field_name": "decision",
+        "severity": "medium",
+        "message": "decision is inferred with low confidence (0.52)."
+      },
+      {
+        "field_name": "time_window",
+        "severity": "medium",
+        "message": "Analysis window is not specified."
+      }
+    ],
+    "clarifying_questions": [
+      {
+        "field_name": "outcome",
+        "question": "When you say this worked, which business metric should define success?",
+        "why_it_matters": "Different outcomes imply different ABTs, assumptions, and estimators.",
+        "options": [
+          "repeat_purchase",
+          "revenue_per_customer"
+        ]
+      },
+      {
+        "field_name": "time_window",
+        "question": "What outcome window should be used after treatment starts?",
+        "why_it_matters": "The effect can change depending on whether the window is 7, 14, 30, or 90 days.",
+        "options": [
+          "7 days",
+          "14 days",
+          "30 days",
+          "90 days"
+        ]
+      },
+      {
+        "field_name": "population",
+        "question": "Which users or accounts should this decision apply to?",
+        "why_it_matters": "The estimand changes when the target population changes.",
+        "options": [
+          "all eligible users",
+          "active customers",
+          "new signups",
+          "qualified leads"
+        ]
+      }
+    ],
+    "causal_claim_risk": {
+      "risk_level": "high",
+      "reasons": [
+        "outcome is inferred with low confidence (0.58)."
+      ],
+      "blocked_claim_language": [
+        "the intervention caused improvement",
+        "the campaign worked"
+      ]
+    },
+    "recommended_next_action": "Ask clarification before data discovery or estimation.",
+    "can_estimate": false,
+    "blocked_reason": "",
+    "scoping_recommendations": []
+  },
+  {
+    "raw_question": "Can you prove the onboarding program caused conversion to improve?",
+    "draft_status": "blocked",
+    "treatment_candidates": [
+      {
+        "field_name": "treatment",
+        "value": "white_glove_onboarding",
+        "confidence": 0.82,
+        "evidence": "The question names onboarding as the intervention.",
+        "source": "user_question"
+      }
+    ],
+    "outcome_candidates": [
+      {
+        "field_name": "outcome",
+        "value": "paid_conversion_30d",
+        "confidence": 0.86,
+        "evidence": "The question explicitly mentions conversion.",
+        "source": "user_question"
+      }
+    ],
+    "population_candidates": [
+      {
+        "field_name": "population",
+        "value": "eligible users or customers",
+        "confidence": 0.55,
+        "evidence": "A likely population is inferred, but not stated by the stakeholder.",
+        "source": "business_context"
+      }
+    ],
+    "time_window_candidates": [],
+    "unit_candidates": [
+      {
+        "field_name": "unit",
+        "value": "lead",
+        "confidence": 0.86,
+        "evidence": "A lead_id field is available.",
+        "source": "available_fields"
+      }
+    ],
+    "decision_candidates": [
+      {
+        "field_name": "decision",
+        "value": "decide whether to continue, revise, or stop",
+        "confidence": 0.52,
+        "evidence": "The decision is inferred but not explicitly stated.",
+        "source": "business_context"
+      }
+    ],
+    "ambiguity_flags": [
+      {
+        "field_name": "population",
+        "severity": "medium",
+        "message": "population is inferred with low confidence (0.55)."
+      },
+      {
+        "field_name": "decision",
+        "severity": "medium",
+        "message": "decision is inferred with low confidence (0.52)."
+      },
+      {
+        "field_name": "time_window",
+        "severity": "medium",
+        "message": "Analysis window is not specified."
+      }
+    ],
+    "clarifying_questions": [
+      {
+        "field_name": "causal_claim",
+        "question": "Do you want to test whether the program had an effect, rather than prove a predetermined claim?",
+        "why_it_matters": "The workflow can evaluate evidence, but it should not be used to rubber-stamp a causal conclusion.",
+        "options": [
+          "test the effect",
+          "estimate directional evidence",
+          "describe association only"
+        ]
+      }
+    ],
+    "causal_claim_risk": {
+      "risk_level": "high",
+      "reasons": [
+        "The request asks to prove a causal claim rather than test it."
+      ],
+      "blocked_claim_language": [
+        "proved the effect",
+        "guaranteed causality"
+      ]
+    },
+    "recommended_next_action": "Ask clarification before data discovery or estimation.",
+    "can_estimate": false,
+    "blocked_reason": "",
+    "scoping_recommendations": []
+  },
+  {
+    "raw_question": "治理策略是否伤害了商家？",
+    "draft_status": "blocked",
+    "treatment_candidates": [
+      {
+        "field_name": "treatment",
+        "value": "candidate business intervention",
+        "confidence": 0.48,
+        "evidence": "Business context exists, but the intervention is not explicit.",
+        "source": "business_context"
+      }
+    ],
+    "outcome_candidates": [
+      {
+        "field_name": "outcome",
+        "value": "business success metric",
+        "confidence": 0.4,
+        "evidence": "The business context suggests an outcome exists, but the metric is not stated.",
+        "source": "business_context"
+      }
+    ],
+    "population_candidates": [
+      {
+        "field_name": "population",
+        "value": "eligible users or customers",
+        "confidence": 0.55,
+        "evidence": "A likely population is inferred, but not stated by the stakeholder.",
+        "source": "business_context"
+      }
+    ],
+    "time_window_candidates": [
+      {
+        "field_name": "time_window",
+        "value": "requires stakeholder confirmation",
+        "confidence": 0.45,
+        "evidence": "Time fields exist but the analysis window is not specified.",
+        "source": "available_fields"
+      }
+    ],
+    "unit_candidates": [
+      {
+        "field_name": "unit",
+        "value": "analysis unit unknown",
+        "confidence": 0.35,
+        "evidence": "No stable unit id is visible yet.",
+        "source": "available_fields"
+      }
+    ],
+    "decision_candidates": [
+      {
+        "field_name": "decision",
+        "value": "decide whether to continue, revise, or stop",
+        "confidence": 0.52,
+        "evidence": "The decision is inferred but not explicitly stated.",
+        "source": "business_context"
+      }
+    ],
+    "ambiguity_flags": [
+      {
+        "field_name": "treatment",
+        "severity": "high",
+        "message": "treatment is inferred with low confidence (0.48)."
+      },
+      {
+        "field_name": "outcome",
+        "severity": "high",
+        "message": "outcome is inferred with low confidence (0.40)."
+      },
+      {
+        "field_name": "population",
+        "severity": "medium",
+        "message": "population is inferred with low confidence (0.55)."
+      },
+      {
+        "field_name": "unit",
+        "severity": "medium",
+        "message": "unit is inferred with low confidence (0.35)."
+      },
+      {
+        "field_name": "decision",
+        "severity": "medium",
+        "message": "decision is inferred with low confidence (0.52)."
+      },
+      {
+        "field_name": "time_window",
+        "severity": "medium",
+        "message": "Analysis window is not specified."
+      },
+      {
+        "field_name": "estimand",
+        "severity": "high",
+        "message": "Stakeholder could not define the causal estimand after clarification."
+      }
+    ],
+    "clarifying_questions": [
+      {
+        "field_name": "outcome",
+        "question": "When you say this worked, which business metric should define success?",
+        "why_it_matters": "Different outcomes imply different ABTs, assumptions, and estimators.",
+        "options": [
+          "business success metric"
+        ]
+      },
+      {
+        "field_name": "treatment",
+        "question": "What exactly changed for the treated group?",
+        "why_it_matters": "Causal analysis needs a concrete intervention or exposure.",
+        "options": [
+          "campaign exposure",
+          "eligibility",
+          "product variant",
+          "manual program assignment"
+        ]
+      },
+      {
+        "field_name": "time_window",
+        "question": "What outcome window should be used after treatment starts?",
+        "why_it_matters": "The effect can change depending on whether the window is 7, 14, 30, or 90 days.",
+        "options": [
+          "7 days",
+          "14 days",
+          "30 days",
+          "90 days"
+        ]
+      },
+      {
+        "field_name": "population",
+        "question": "Which users or accounts should this decision apply to?",
+        "why_it_matters": "The estimand changes when the target population changes.",
+        "options": [
+          "all eligible users",
+          "active customers",
+          "new signups",
+          "qualified leads"
+        ]
+      }
+    ],
+    "causal_claim_risk": {
+      "risk_level": "high",
+      "reasons": [
+        "Stakeholder could not define the causal estimand after clarification.",
+        "The workflow must not choose a business-critical outcome definition on behalf of the stakeholder."
+      ],
+      "blocked_claim_language": [
+        "the policy caused harm",
+        "the intervention worked",
+        "the intervention failed"
+      ]
+    },
+    "recommended_next_action": "Run metric discovery/scoping before causal estimation.",
+    "can_estimate": false,
+    "blocked_reason": "Stakeholder could not define the causal estimand after clarification.",
+    "scoping_recommendations": [
+      "Profile candidate treatment definitions and merchant-level outcome metrics.",
+      "Document tradeoffs between short-term revenue, order volume, churn, margin, and quality metrics.",
+      "Ask a business owner to approve one primary outcome, population, and analysis window before estimation.",
+      "Candidate metrics visible in available fields: gmv, order_count, merchant_churn, complaint_rate, margin."
+    ]
+  }
+]

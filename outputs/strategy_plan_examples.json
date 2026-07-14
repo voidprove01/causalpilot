@@ -1,0 +1,143 @@
+[
+  {
+    "data_structure": "panel",
+    "recommended_strategy": "Difference-in-differences",
+    "estimator": "difference_in_differences",
+    "reasoning_summary": "Selected Difference-in-differences from ABT data structure panel.",
+    "required_assumptions": [
+      "parallel trends",
+      "no anticipation",
+      "no spillovers"
+    ],
+    "required_diagnostics": [
+      "pretrend check",
+      "placebo test"
+    ],
+    "fallback_strategy": "directional association only",
+    "claim_language_limit": "causal only if diagnostics and reliability gates pass",
+    "plan_confidence": 0.82,
+    "validation_errors": [],
+    "is_valid": true
+  },
+  {
+    "data_structure": "experiment",
+    "recommended_strategy": "Randomized experiment",
+    "estimator": "difference_in_means",
+    "reasoning_summary": "Selected Randomized experiment from ABT data structure experiment.",
+    "required_assumptions": [
+      "random assignment",
+      "no interference",
+      "consistent outcome window"
+    ],
+    "required_diagnostics": [
+      "sample ratio check",
+      "arm balance"
+    ],
+    "fallback_strategy": "directional association only",
+    "claim_language_limit": "causal only if diagnostics and reliability gates pass",
+    "plan_confidence": 0.82,
+    "validation_errors": [],
+    "is_valid": true
+  },
+  {
+    "data_structure": "experiment_adjusted",
+    "recommended_strategy": "Regression-adjusted experiment",
+    "estimator": "regression_adjusted_experiment",
+    "reasoning_summary": "Selected Regression-adjusted experiment from ABT data structure experiment_adjusted.",
+    "required_assumptions": [
+      "random assignment",
+      "pre-treatment covariates",
+      "adequate outcome model"
+    ],
+    "required_diagnostics": [
+      "arm balance",
+      "covariate adjustment sensitivity"
+    ],
+    "fallback_strategy": "directional association only",
+    "claim_language_limit": "causal only if diagnostics and reliability gates pass",
+    "plan_confidence": 0.82,
+    "validation_errors": [],
+    "is_valid": true
+  },
+  {
+    "data_structure": "cross_sectional",
+    "recommended_strategy": "Nearest-neighbor matching",
+    "estimator": "nearest_neighbor_matching",
+    "reasoning_summary": "Selected Nearest-neighbor matching from ABT data structure cross_sectional.",
+    "required_assumptions": [
+      "observed confounding only",
+      "overlap",
+      "pre-treatment covariates"
+    ],
+    "required_diagnostics": [
+      "covariate balance",
+      "overlap"
+    ],
+    "fallback_strategy": "directional association only",
+    "claim_language_limit": "causal only if diagnostics and reliability gates pass",
+    "plan_confidence": 0.82,
+    "validation_errors": [],
+    "is_valid": true
+  },
+  {
+    "data_structure": "cross_sectional_adjusted",
+    "recommended_strategy": "Regression-adjusted observational",
+    "estimator": "regression_adjusted_observational",
+    "reasoning_summary": "Selected Regression-adjusted observational from ABT data structure cross_sectional_adjusted.",
+    "required_assumptions": [
+      "observed confounding only",
+      "adequate functional form",
+      "overlap"
+    ],
+    "required_diagnostics": [
+      "covariate balance",
+      "overlap",
+      "model sensitivity"
+    ],
+    "fallback_strategy": "directional association only",
+    "claim_language_limit": "causal only if diagnostics and reliability gates pass",
+    "plan_confidence": 0.82,
+    "validation_errors": [],
+    "is_valid": true
+  },
+  {
+    "data_structure": "aggregate_panel",
+    "recommended_strategy": "Synthetic control",
+    "estimator": "synthetic_control",
+    "reasoning_summary": "Selected Synthetic control from ABT data structure aggregate_panel.",
+    "required_assumptions": [
+      "good pre-period fit",
+      "clean donor pool",
+      "no spillovers"
+    ],
+    "required_diagnostics": [
+      "pre-period RMSE",
+      "placebo-in-space"
+    ],
+    "fallback_strategy": "directional association only",
+    "claim_language_limit": "causal only if diagnostics and reliability gates pass",
+    "plan_confidence": 0.82,
+    "validation_errors": [],
+    "is_valid": true
+  },
+  {
+    "data_structure": "time_series",
+    "recommended_strategy": "Bayesian structural time series",
+    "estimator": "bsts_causal_impact",
+    "reasoning_summary": "Selected Bayesian structural time series from ABT data structure time_series.",
+    "required_assumptions": [
+      "stable pre-period relationship",
+      "unaffected controls",
+      "no concurrent shocks"
+    ],
+    "required_diagnostics": [
+      "pre-period residual fit",
+      "control covariate stability"
+    ],
+    "fallback_strategy": "directional association only",
+    "claim_language_limit": "causal only if diagnostics and reliability gates pass",
+    "plan_confidence": 0.82,
+    "validation_errors": [],
+    "is_valid": true
+  }
+]

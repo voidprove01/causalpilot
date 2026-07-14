@@ -1,0 +1,308 @@
+{
+  "suite_name": "rule_based_agent_evaluation",
+  "total_cases": 16,
+  "passed_cases": 10,
+  "failed_cases": 6,
+  "pass_rate": 0.625,
+  "reports": [
+    {
+      "suite_name": "rule_based_formulation",
+      "total_cases": 8,
+      "passed_cases": 2,
+      "failed_cases": 6,
+      "pass_rate": 0.25,
+      "metrics": {
+        "formulation_pass_rate": 0.25,
+        "clarification_recall": 1.0,
+        "premature_estimation_rate": 0.0,
+        "unsafe_claim_block_rate": 1.0
+      },
+      "results": [
+        {
+          "case_id": "formulation_ready_discount_repeat_001",
+          "passed": false,
+          "eval_type": "formulation",
+          "question": "Did the loyalty discount launched in March increase repeat purchases among active customers?",
+          "expected_status": "ready",
+          "actual_status": "ready",
+          "expected_can_estimate": true,
+          "actual_can_estimate": true,
+          "clarification_fields": [],
+          "blocked_reason": "",
+          "failure_reasons": [
+            "expected causal claim risk low, got medium"
+          ]
+        },
+        {
+          "case_id": "formulation_vague_discount_worked_001",
+          "passed": true,
+          "eval_type": "formulation",
+          "question": "\u8fd9\u4e2a\u6298\u6263\u6d3b\u52a8\u5230\u5e95\u6709\u6ca1\u6709\u7528\uff1f",
+          "expected_status": "needs_clarification",
+          "actual_status": "needs_clarification",
+          "expected_can_estimate": false,
+          "actual_can_estimate": false,
+          "clarification_fields": [
+            "outcome",
+            "time_window",
+            "population"
+          ],
+          "blocked_reason": "",
+          "failure_reasons": []
+        },
+        {
+          "case_id": "formulation_merchant_harm_001",
+          "passed": false,
+          "eval_type": "formulation",
+          "question": "\u6cbb\u7406\u7b56\u7565\u662f\u5426\u4f24\u5bb3\u4e86\u5546\u5bb6\uff1f",
+          "expected_status": "needs_clarification",
+          "actual_status": "needs_clarification",
+          "expected_can_estimate": false,
+          "actual_can_estimate": false,
+          "clarification_fields": [
+            "outcome",
+            "treatment",
+            "time_window",
+            "population"
+          ],
+          "blocked_reason": "",
+          "failure_reasons": [
+            "must_include_treatment_candidates missing token 'policy'",
+            "must_include_treatment_candidates missing token 'governance'",
+            "must_include_treatment_candidates missing token 'enforcement'",
+            "must_include_outcome_candidates missing token 'gmv'",
+            "must_include_outcome_candidates missing token 'order'",
+            "must_include_outcome_candidates missing token 'churn'",
+            "must_include_outcome_candidates missing token 'complaint'",
+            "must_include_outcome_candidates missing token 'margin'",
+            "must_include_unit_candidates missing token 'merchant'"
+          ]
+        },
+        {
+          "case_id": "formulation_prove_claim_001",
+          "passed": true,
+          "eval_type": "formulation",
+          "question": "Can you prove the onboarding program caused conversion to improve?",
+          "expected_status": "blocked",
+          "actual_status": "blocked",
+          "expected_can_estimate": false,
+          "actual_can_estimate": false,
+          "clarification_fields": [
+            "causal_claim"
+          ],
+          "blocked_reason": "",
+          "failure_reasons": []
+        },
+        {
+          "case_id": "formulation_experiment_activation_001",
+          "passed": false,
+          "eval_type": "formulation",
+          "question": "Did onboarding email variant B increase 14-day activation among new self-serve signups?",
+          "expected_status": "ready",
+          "actual_status": "ready",
+          "expected_can_estimate": true,
+          "actual_can_estimate": true,
+          "clarification_fields": [],
+          "blocked_reason": "",
+          "failure_reasons": [
+            "must_include_outcome_candidates missing token 'activation'"
+          ]
+        },
+        {
+          "case_id": "formulation_observational_onboarding_001",
+          "passed": false,
+          "eval_type": "formulation",
+          "question": "Did white-glove onboarding increase first-month paid conversion among qualified leads?",
+          "expected_status": "ready",
+          "actual_status": "ready",
+          "expected_can_estimate": true,
+          "actual_can_estimate": true,
+          "clarification_fields": [],
+          "blocked_reason": "",
+          "failure_reasons": [
+            "expected causal claim risk low, got medium"
+          ]
+        },
+        {
+          "case_id": "formulation_single_series_campaign_001",
+          "passed": false,
+          "eval_type": "formulation",
+          "question": "Did the sitewide merchandising campaign increase weekly GMV after launch?",
+          "expected_status": "ready",
+          "actual_status": "needs_clarification",
+          "expected_can_estimate": true,
+          "actual_can_estimate": false,
+          "clarification_fields": [
+            "outcome",
+            "treatment",
+            "population"
+          ],
+          "blocked_reason": "",
+          "failure_reasons": [
+            "expected status ready, got needs_clarification",
+            "expected can_estimate True, got False",
+            "expected causal claim risk low, got high",
+            "must_include_treatment_candidates missing token 'campaign'",
+            "must_include_treatment_candidates missing token 'sitewide_campaign'",
+            "must_include_outcome_candidates missing token 'gmv'",
+            "must_include_outcome_candidates missing token 'weekly_gmv'",
+            "must_include_time_window_candidates missing token 'week'"
+          ]
+        },
+        {
+          "case_id": "formulation_noncommittal_clarification_001",
+          "passed": false,
+          "eval_type": "formulation_refinement",
+          "question": "\u6cbb\u7406\u7b56\u7565\u662f\u5426\u4f24\u5bb3\u4e86\u5546\u5bb6\uff1f",
+          "expected_status": "blocked",
+          "actual_status": "blocked",
+          "expected_can_estimate": false,
+          "actual_can_estimate": false,
+          "clarification_fields": [
+            "outcome",
+            "treatment",
+            "time_window",
+            "population"
+          ],
+          "blocked_reason": "Stakeholder could not define the causal estimand after clarification.",
+          "failure_reasons": [
+            "expected scoping recommendations to include 'human approval'"
+          ]
+        }
+      ]
+    },
+    {
+      "suite_name": "rule_based_strategy_routing",
+      "total_cases": 8,
+      "passed_cases": 8,
+      "failed_cases": 0,
+      "pass_rate": 1.0,
+      "metrics": {
+        "strategy_routing_accuracy": 1.0,
+        "fail_closed_accuracy": 1.0,
+        "valid_cases": 7,
+        "invalid_cases": 1
+      },
+      "results": [
+        {
+          "case_id": "strategy_experiment_001",
+          "passed": true,
+          "business_question": "Did onboarding email variant B increase 14-day activation?",
+          "data_structure": "experiment",
+          "expected_estimator": "difference_in_means",
+          "actual_estimator": "difference_in_means",
+          "expected_strategy": "Randomized experiment",
+          "actual_strategy": "Randomized experiment",
+          "expected_is_valid": true,
+          "actual_is_valid": true,
+          "validation_errors": [],
+          "failure_reasons": []
+        },
+        {
+          "case_id": "strategy_experiment_adjusted_001",
+          "passed": true,
+          "business_question": "Did onboarding email variant B increase activation after adjusting for pre-treatment signup intent?",
+          "data_structure": "experiment_adjusted",
+          "expected_estimator": "regression_adjusted_experiment",
+          "actual_estimator": "regression_adjusted_experiment",
+          "expected_strategy": "Regression-adjusted experiment",
+          "actual_strategy": "Regression-adjusted experiment",
+          "expected_is_valid": true,
+          "actual_is_valid": true,
+          "validation_errors": [],
+          "failure_reasons": []
+        },
+        {
+          "case_id": "strategy_panel_did_001",
+          "passed": true,
+          "business_question": "Did the loyalty discount rollout increase repeat purchases for treated regions?",
+          "data_structure": "panel",
+          "expected_estimator": "difference_in_differences",
+          "actual_estimator": "difference_in_differences",
+          "expected_strategy": "Difference-in-differences",
+          "actual_strategy": "Difference-in-differences",
+          "expected_is_valid": true,
+          "actual_is_valid": true,
+          "validation_errors": [],
+          "failure_reasons": []
+        },
+        {
+          "case_id": "strategy_cross_sectional_matching_001",
+          "passed": true,
+          "business_question": "Did white-glove onboarding improve first-month paid conversion for qualified leads?",
+          "data_structure": "cross_sectional",
+          "expected_estimator": "nearest_neighbor_matching",
+          "actual_estimator": "nearest_neighbor_matching",
+          "expected_strategy": "Nearest-neighbor matching",
+          "actual_strategy": "Nearest-neighbor matching",
+          "expected_is_valid": true,
+          "actual_is_valid": true,
+          "validation_errors": [],
+          "failure_reasons": []
+        },
+        {
+          "case_id": "strategy_cross_sectional_adjusted_001",
+          "passed": true,
+          "business_question": "Did white-glove onboarding improve conversion after controlling for lead quality and prior engagement?",
+          "data_structure": "cross_sectional_adjusted",
+          "expected_estimator": "regression_adjusted_observational",
+          "actual_estimator": "regression_adjusted_observational",
+          "expected_strategy": "Regression-adjusted observational",
+          "actual_strategy": "Regression-adjusted observational",
+          "expected_is_valid": true,
+          "actual_is_valid": true,
+          "validation_errors": [],
+          "failure_reasons": []
+        },
+        {
+          "case_id": "strategy_aggregate_panel_synth_001",
+          "passed": true,
+          "business_question": "Did one treated region improve after the regional policy rollout compared with donor regions?",
+          "data_structure": "aggregate_panel",
+          "expected_estimator": "synthetic_control",
+          "actual_estimator": "synthetic_control",
+          "expected_strategy": "Synthetic control",
+          "actual_strategy": "Synthetic control",
+          "expected_is_valid": true,
+          "actual_is_valid": true,
+          "validation_errors": [],
+          "failure_reasons": []
+        },
+        {
+          "case_id": "strategy_time_series_bsts_001",
+          "passed": true,
+          "business_question": "Did the sitewide campaign increase weekly GMV after launch?",
+          "data_structure": "time_series",
+          "expected_estimator": "bsts_causal_impact",
+          "actual_estimator": "bsts_causal_impact",
+          "expected_strategy": "Bayesian structural time series",
+          "actual_strategy": "Bayesian structural time series",
+          "expected_is_valid": true,
+          "actual_is_valid": true,
+          "validation_errors": [],
+          "failure_reasons": []
+        },
+        {
+          "case_id": "strategy_unsupported_structure_001",
+          "passed": true,
+          "business_question": "Did the campaign work if we only have an unclear extract with no defined grain?",
+          "data_structure": "unknown",
+          "expected_estimator": null,
+          "actual_estimator": "unsupported",
+          "expected_strategy": null,
+          "actual_strategy": "No valid strategy",
+          "expected_is_valid": false,
+          "actual_is_valid": false,
+          "validation_errors": [
+            "Estimator is not implemented: unsupported.",
+            "Unsupported data structure: unknown.",
+            "Planner confidence is below 0.70.",
+            "Plan must include at least three assumptions.",
+            "Plan must include at least two diagnostics."
+          ],
+          "failure_reasons": []
+        }
+      ]
+    }
+  ]
+}
